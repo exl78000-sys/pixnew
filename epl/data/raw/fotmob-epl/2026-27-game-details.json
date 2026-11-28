@@ -219092,10 +219092,1856 @@
      }
     ]
    }
+  },
+  "NFO|CHE": {
+   "key": "NFO|CHE",
+   "season": "2026-27",
+   "date": "2026-11-27",
+   "matchId": "5795533",
+   "home": "NFO",
+   "away": "CHE",
+   "score": [
+    3,
+    2
+   ],
+   "providerScore": [
+    3,
+    2
+   ],
+   "teamStats": {
+    "NFO": {
+     "possession": 35,
+     "shots": 10,
+     "shotsOn": 7,
+     "shotsOff": 1,
+     "blockedShots": 2,
+     "blocksMade": 3,
+     "corners": 1,
+     "offsides": 1,
+     "fouls": 15,
+     "saves": 1,
+     "passes": 324,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.36
+    },
+    "CHE": {
+     "possession": 65,
+     "shots": 9,
+     "shotsOn": 3,
+     "shotsOff": 3,
+     "blockedShots": 3,
+     "blocksMade": 2,
+     "corners": 2,
+     "offsides": 0,
+     "fouls": 11,
+     "saves": 4,
+     "passes": 598,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.19
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "physical_metrics_distance_covered",
+    "physical_metrics_running",
+    "physical_metrics_sprinting",
+    "physical_metrics_number_of_sprints",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "NFO": {
+     "touches_opp_box": 9,
+     "big_chance": 2,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 4,
+     "shots_outside_box": 6,
+     "expected_goals_open_play": 0.39,
+     "expected_goals_set_play": 0.18,
+     "expected_goals_non_penalty": 0.57,
+     "expected_goals_on_target": 2.69,
+     "physical_metrics_distance_covered": 121816,
+     "physical_metrics_running": 27077,
+     "physical_metrics_sprinting": 2336,
+     "physical_metrics_number_of_sprints": 112,
+     "own_half_passes": 141,
+     "opposition_half_passes": 109,
+     "long_balls_accurate": 27,
+     "long_balls_accurate_pct": 46,
+     "accurate_crosses": 1,
+     "accurate_crosses_pct": 14,
+     "player_throws": 14,
+     "matchstats.headers.tackles": 21,
+     "interceptions": 3,
+     "clearances": 32,
+     "duel_won": 49,
+     "ground_duels_won": 35,
+     "ground_duels_won_pct": 45,
+     "aerials_won": 14,
+     "aerials_won_pct": 61,
+     "dribbles_succeeded": 5,
+     "dribbles_succeeded_pct": 45,
+     "red_cards": 0
+    },
+    "CHE": {
+     "touches_opp_box": 16,
+     "big_chance": 2,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 5,
+     "shots_outside_box": 4,
+     "expected_goals_open_play": 1,
+     "expected_goals_set_play": 0.19,
+     "expected_goals_non_penalty": 1.19,
+     "expected_goals_on_target": 1.72,
+     "physical_metrics_distance_covered": 116680,
+     "physical_metrics_running": 25531,
+     "physical_metrics_sprinting": 2344,
+     "physical_metrics_number_of_sprints": 116,
+     "own_half_passes": 323,
+     "opposition_half_passes": 195,
+     "long_balls_accurate": 25,
+     "long_balls_accurate_pct": 42,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 24,
+     "player_throws": 19,
+     "matchstats.headers.tackles": 15,
+     "interceptions": 11,
+     "clearances": 12,
+     "duel_won": 51,
+     "ground_duels_won": 42,
+     "ground_duels_won_pct": 55,
+     "aerials_won": 9,
+     "aerials_won_pct": 39,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 52,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     35,
+     65
+    ],
+    "h1": [
+     34,
+     66
+    ],
+    "h2": [
+     36,
+     64
+    ]
+   },
+   "events": [
+    {
+     "minute": 5,
+     "extra": null,
+     "team": "NFO",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Igor Jesus"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "CHE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Emanuel Emegha",
+     "injured": false
+    },
+    {
+     "minute": 49,
+     "extra": null,
+     "team": "CHE",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Wesley Fofana"
+    },
+    {
+     "minute": 51,
+     "extra": null,
+     "team": "NFO",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Morgan Gibbs-White"
+    },
+    {
+     "minute": 54,
+     "extra": null,
+     "team": "CHE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Emanuel Emegha"
+    },
+    {
+     "minute": 56,
+     "extra": 0,
+     "team": "CHE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Levi Colwill",
+     "injured": false
+    },
+    {
+     "minute": 61,
+     "extra": null,
+     "team": "CHE",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Jordan Henderson"
+    },
+    {
+     "minute": 70,
+     "extra": null,
+     "team": "CHE",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Xabi Alonso"
+    },
+    {
+     "minute": 71,
+     "extra": null,
+     "team": "CHE",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Pedro Neto"
+    },
+    {
+     "minute": 72,
+     "extra": 0,
+     "team": "NFO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Dan Ndoye",
+     "injured": false
+    },
+    {
+     "minute": 72,
+     "extra": null,
+     "team": "NFO",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Morgan Gibbs-White"
+    },
+    {
+     "minute": 80,
+     "extra": null,
+     "team": "NFO",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Liam Delap"
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "NFO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ibrahim Sangaré",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "NFO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Chris Wood",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": 0,
+     "team": "CHE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Geovany Quenda",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": 0,
+     "team": "CHE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Marco Palestra",
+     "injured": false
+    },
+    {
+     "minute": 89,
+     "extra": null,
+     "team": "CHE",
+     "type": "Goal",
+     "detail": "Header",
+     "player": "Emanuel Emegha"
+    },
+    {
+     "minute": 90,
+     "extra": 3,
+     "team": "NFO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ryan Yates",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 3,
+     "team": "NFO",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Ibrahim Sangaré"
+    }
+   ],
+   "shots": [
+    {
+     "min": 2,
+     "extra": null,
+     "team": "NFO",
+     "player": "Liam Delap",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.11,
+     "xgot": 0.17,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86,
+     "y": 37.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 5,
+     "extra": null,
+     "team": "NFO",
+     "player": "Igor Jesus",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.081,
+     "xgot": 0.7,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.5,
+     "y": 36.9,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 9,
+     "extra": null,
+     "team": "NFO",
+     "player": "Morgan Gibbs-White",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77,
+     "y": 36.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 22,
+     "extra": null,
+     "team": "CHE",
+     "player": "Morgan Rogers",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.019,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.8,
+     "y": 41.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "CHE",
+     "player": "Roméo Lavia",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.064,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.7,
+     "y": 21.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "NFO",
+     "player": "Morgan Gibbs-White",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.021,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.9,
+     "y": 41.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "NFO",
+     "player": "Morgan Gibbs-White",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.026,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.6,
+     "y": 26.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "NFO",
+     "player": "Morgan Gibbs-White",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.807,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 53,
+     "extra": null,
+     "team": "NFO",
+     "player": "James McAtee",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.058,
+     "xgot": 0.112,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.5,
+     "y": 33,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "CHE",
+     "player": "Pedro Neto",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.3,
+     "y": 30.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "CHE",
+     "player": "Emanuel Emegha",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.723,
+     "xgot": 0.924,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 36.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "NFO",
+     "player": "James McAtee",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.096,
+     "xgot": 0.24,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 30.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 62,
+     "extra": null,
+     "team": "NFO",
+     "player": "Murillo",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.011,
+     "xgot": 0.131,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.7,
+     "y": 44.4,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "team": "CHE",
+     "player": "Morgan Rogers",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.1,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.1,
+     "y": 28.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "team": "NFO",
+     "player": "Morgan Gibbs-White",
+     "type": "Goal",
+     "situation": "SetPiece",
+     "xg": 0.132,
+     "xgot": 0.532,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.4,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "team": "CHE",
+     "player": "Roméo Lavia",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.023,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.5,
+     "y": 25.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "team": "CHE",
+     "player": "Roméo Lavia",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.072,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.3,
+     "y": 27.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "team": "CHE",
+     "player": "Emanuel Emegha",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.1,
+     "xgot": 0.382,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.8,
+     "y": 36.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "CHE",
+     "player": "Geovany Quenda",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.059,
+     "xgot": 0.418,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 38.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     16
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     27
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     65
+    ],
+    [
+     6,
+     43
+    ],
+    [
+     7,
+     35
+    ],
+    [
+     8,
+     -19
+    ],
+    [
+     9,
+     -19
+    ],
+    [
+     10,
+     -11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     15,
+     -22
+    ],
+    [
+     16,
+     -38
+    ],
+    [
+     17,
+     -54
+    ],
+    [
+     18,
+     -49
+    ],
+    [
+     19,
+     -38
+    ],
+    [
+     20,
+     -33
+    ],
+    [
+     21,
+     -27
+    ],
+    [
+     22,
+     -27
+    ],
+    [
+     23,
+     -11
+    ],
+    [
+     24,
+     -14
+    ],
+    [
+     25,
+     -8
+    ],
+    [
+     26,
+     -8
+    ],
+    [
+     27,
+     19
+    ],
+    [
+     28,
+     19
+    ],
+    [
+     29,
+     14
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     31,
+     -5
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     34,
+     49
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     36,
+     -16
+    ],
+    [
+     37,
+     -33
+    ],
+    [
+     38,
+     -11
+    ],
+    [
+     39,
+     -5
+    ],
+    [
+     40,
+     -16
+    ],
+    [
+     41,
+     -11
+    ],
+    [
+     42,
+     -16
+    ],
+    [
+     43,
+     -5
+    ],
+    [
+     44,
+     -27
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     45.5,
+     14
+    ],
+    [
+     46,
+     -5
+    ],
+    [
+     47,
+     0
+    ],
+    [
+     48,
+     8
+    ],
+    [
+     49,
+     14
+    ],
+    [
+     50,
+     8
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     52,
+     0
+    ],
+    [
+     53,
+     5
+    ],
+    [
+     54,
+     5
+    ],
+    [
+     55,
+     5
+    ],
+    [
+     56,
+     0
+    ],
+    [
+     57,
+     5
+    ],
+    [
+     58,
+     19
+    ],
+    [
+     59,
+     68
+    ],
+    [
+     60,
+     52
+    ],
+    [
+     61,
+     43
+    ],
+    [
+     62,
+     -16
+    ],
+    [
+     63,
+     -8
+    ],
+    [
+     64,
+     -30
+    ],
+    [
+     65,
+     -38
+    ],
+    [
+     66,
+     -24
+    ],
+    [
+     67,
+     -8
+    ],
+    [
+     68,
+     11
+    ],
+    [
+     69,
+     -19
+    ],
+    [
+     70,
+     -19
+    ],
+    [
+     71,
+     -19
+    ],
+    [
+     72,
+     24
+    ],
+    [
+     73,
+     24
+    ],
+    [
+     74,
+     24
+    ],
+    [
+     75,
+     -22
+    ],
+    [
+     76,
+     -43
+    ],
+    [
+     77,
+     -38
+    ],
+    [
+     78,
+     -11
+    ],
+    [
+     79,
+     16
+    ],
+    [
+     80,
+     11
+    ],
+    [
+     81,
+     -16
+    ],
+    [
+     82,
+     -54
+    ],
+    [
+     83,
+     -60
+    ],
+    [
+     84,
+     -100
+    ],
+    [
+     85,
+     -100
+    ],
+    [
+     86,
+     -100
+    ],
+    [
+     87,
+     -5
+    ],
+    [
+     88,
+     -11
+    ],
+    [
+     89,
+     -92
+    ],
+    [
+     90,
+     -65
+    ],
+    [
+     90.5,
+     -39
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "NFO": {
+     "team": "NFO",
+     "formation": "3-4-2-1",
+     "coach": "Oliver Glasner",
+     "xi": [
+      {
+       "name": "Matz Sels",
+       "shirt": 26,
+       "pos": "G"
+      },
+      {
+       "name": "Jair Cunha",
+       "shirt": 23,
+       "pos": "D"
+      },
+      {
+       "name": "Nikola Milenković",
+       "shirt": 31,
+       "pos": "D"
+      },
+      {
+       "name": "Murillo",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Daniel Muñoz",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "James McAtee",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Xaver Schlager",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Neco Williams",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Igor Jesus",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Morgan Gibbs-White",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Liam Delap",
+       "shirt": 19,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Dan Ndoye",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Ibrahim Sangaré",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Chris Wood",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Ryan Yates",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "John Victor",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Ousmane Diomande",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Luca Netz",
+       "shirt": 25,
+       "pos": "?"
+      },
+      {
+       "name": "Arnaud Kalimuendo-Muinga",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Callum Hudson-Odoi",
+       "shirt": 7,
+       "pos": "?"
+      }
+     ]
+    },
+    "CHE": {
+     "team": "CHE",
+     "formation": "4-2-3-1",
+     "coach": "Xabi Alonso",
+     "xi": [
+      {
+       "name": "Emiliano Martínez",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Josh Acheampong",
+       "shirt": 34,
+       "pos": "D"
+      },
+      {
+       "name": "Wesley Fofana",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Moisés Caicedo",
+       "shirt": 25,
+       "pos": "D"
+      },
+      {
+       "name": "Pep Chavarría",
+       "shirt": 29,
+       "pos": "D"
+      },
+      {
+       "name": "Roméo Lavia",
+       "shirt": 45,
+       "pos": "?"
+      },
+      {
+       "name": "Jordan Henderson",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Pedro Neto",
+       "shirt": 7,
+       "pos": "M"
+      },
+      {
+       "name": "Cole Palmer",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Morgan Rogers",
+       "shirt": 17,
+       "pos": "M"
+      },
+      {
+       "name": "Danny Welbeck",
+       "shirt": 18,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Emanuel Emegha",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "Levi Colwill",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Marco Palestra",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Geovany Quenda",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Mike Penders",
+       "shirt": 39,
+       "pos": "?"
+      },
+      {
+       "name": "Malo Gusto",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Mahdi Nicoll-Jazuli",
+       "shirt": 32,
+       "pos": "?"
+      },
+      {
+       "name": "Valentín Barco",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Estêvão",
+       "shirt": 41,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": {
+    "team": {
+     "distance": [
+      121816,
+      116680
+     ],
+     "sprintDistance": [
+      2336,
+      2344
+     ],
+     "sprints": [
+      112,
+      116
+     ],
+     "walking": [
+      null,
+      null
+     ],
+     "running": [
+      27077,
+      25531
+     ]
+    },
+    "players": [
+     {
+      "team": "NFO",
+      "name": "Matz Sels",
+      "shirt": 26,
+      "distance": 5395,
+      "topSpeed": 22.299999237060547,
+      "rating": 6.5
+     },
+     {
+      "team": "NFO",
+      "name": "Jair Cunha",
+      "shirt": 23,
+      "distance": 11081,
+      "topSpeed": 33.5,
+      "rating": 7.7
+     },
+     {
+      "team": "NFO",
+      "name": "Nikola Milenković",
+      "shirt": 31,
+      "distance": 10970,
+      "topSpeed": 29.799999237060547,
+      "rating": 6.7
+     },
+     {
+      "team": "NFO",
+      "name": "Murillo",
+      "shirt": 5,
+      "distance": 10991,
+      "topSpeed": 33.20000076293945,
+      "rating": 7
+     },
+     {
+      "team": "NFO",
+      "name": "Daniel Muñoz",
+      "shirt": 27,
+      "distance": 11912,
+      "topSpeed": 30,
+      "rating": 7.6
+     },
+     {
+      "team": "NFO",
+      "name": "James McAtee",
+      "shirt": 24,
+      "distance": 11790,
+      "topSpeed": 32,
+      "rating": 7.9
+     },
+     {
+      "team": "NFO",
+      "name": "Xaver Schlager",
+      "shirt": 21,
+      "distance": 10802,
+      "topSpeed": 32.20000076293945,
+      "rating": 7.3
+     },
+     {
+      "team": "NFO",
+      "name": "Neco Williams",
+      "shirt": 3,
+      "distance": 11028,
+      "topSpeed": 32.099998474121094,
+      "rating": 6.8
+     },
+     {
+      "team": "NFO",
+      "name": "Igor Jesus",
+      "shirt": 11,
+      "distance": 9260,
+      "topSpeed": 29.700000762939453,
+      "rating": 8.1
+     },
+     {
+      "team": "NFO",
+      "name": "Morgan Gibbs-White",
+      "shirt": 10,
+      "distance": 11454,
+      "topSpeed": 31,
+      "rating": 8.9
+     },
+     {
+      "team": "NFO",
+      "name": "Liam Delap",
+      "shirt": 19,
+      "distance": 10260,
+      "topSpeed": 31.100000381469727,
+      "rating": 7.6
+     },
+     {
+      "team": "NFO",
+      "name": "Dan Ndoye",
+      "shirt": 14,
+      "distance": 3044,
+      "topSpeed": 31.299999237060547,
+      "rating": 6.2
+     },
+     {
+      "team": "NFO",
+      "name": "Ibrahim Sangaré",
+      "shirt": 6,
+      "distance": 1675,
+      "topSpeed": 24.799999237060547,
+      "rating": null
+     },
+     {
+      "team": "NFO",
+      "name": "Chris Wood",
+      "shirt": 9,
+      "distance": 1687,
+      "topSpeed": 27.299999237060547,
+      "rating": null
+     },
+     {
+      "team": "NFO",
+      "name": "Ryan Yates",
+      "shirt": 22,
+      "distance": 461,
+      "topSpeed": 26,
+      "rating": null
+     },
+     {
+      "team": "CHE",
+      "name": "Emiliano Martínez",
+      "shirt": 1,
+      "distance": 5661,
+      "topSpeed": 23,
+      "rating": 6.7
+     },
+     {
+      "team": "CHE",
+      "name": "Josh Acheampong",
+      "shirt": 34,
+      "distance": 9575,
+      "topSpeed": 31.5,
+      "rating": 7.3
+     },
+     {
+      "team": "CHE",
+      "name": "Wesley Fofana",
+      "shirt": 3,
+      "distance": 5727,
+      "topSpeed": 31.799999237060547,
+      "rating": 6
+     },
+     {
+      "team": "CHE",
+      "name": "Moisés Caicedo",
+      "shirt": 25,
+      "distance": 9806,
+      "topSpeed": 27.700000762939453,
+      "rating": 7.4
+     },
+     {
+      "team": "CHE",
+      "name": "Pep Chavarría",
+      "shirt": 29,
+      "distance": 11958,
+      "topSpeed": 30,
+      "rating": 6.3
+     },
+     {
+      "team": "CHE",
+      "name": "Roméo Lavia",
+      "shirt": 45,
+      "distance": 10818,
+      "topSpeed": 29.100000381469727,
+      "rating": 6.3
+     },
+     {
+      "team": "CHE",
+      "name": "Jordan Henderson",
+      "shirt": 14,
+      "distance": 10527,
+      "topSpeed": 29.399999618530273,
+      "rating": 6.4
+     },
+     {
+      "team": "CHE",
+      "name": "Pedro Neto",
+      "shirt": 7,
+      "distance": 10270,
+      "topSpeed": 34.29999923706055,
+      "rating": 8
+     },
+     {
+      "team": "CHE",
+      "name": "Cole Palmer",
+      "shirt": 10,
+      "distance": 11810,
+      "topSpeed": 30.399999618530273,
+      "rating": 7
+     },
+     {
+      "team": "CHE",
+      "name": "Morgan Rogers",
+      "shirt": 17,
+      "distance": 11498,
+      "topSpeed": 31.899999618530273,
+      "rating": 6.1
+     },
+     {
+      "team": "CHE",
+      "name": "Danny Welbeck",
+      "shirt": 18,
+      "distance": 5381,
+      "topSpeed": 29.5,
+      "rating": 5.8
+     },
+     {
+      "team": "CHE",
+      "name": "Emanuel Emegha",
+      "shirt": 22,
+      "distance": 5926,
+      "topSpeed": 34.79999923706055,
+      "rating": 8.5
+     },
+     {
+      "team": "CHE",
+      "name": "Levi Colwill",
+      "shirt": 6,
+      "distance": 4458,
+      "topSpeed": 26.5,
+      "rating": 6.5
+     },
+     {
+      "team": "CHE",
+      "name": "Marco Palestra",
+      "shirt": 2,
+      "distance": 1642,
+      "topSpeed": 27.600000381469727,
+      "rating": null
+     },
+     {
+      "team": "CHE",
+      "name": "Geovany Quenda",
+      "shirt": 23,
+      "distance": 1616,
+      "topSpeed": 27.299999237060547,
+      "rating": null
+     }
+    ]
+   },
+   "zones": {
+    "home": {
+     "total": {
+      "left": 24,
+      "center": 31,
+      "right": 45
+     },
+     "firstHalf": {
+      "left": 19,
+      "center": 33,
+      "right": 48
+     },
+     "secondHalf": {
+      "left": 31,
+      "center": 28,
+      "right": 41
+     }
+    },
+    "away": {
+     "total": {
+      "left": 37,
+      "center": 26,
+      "right": 37
+     },
+     "firstHalf": {
+      "left": 36,
+      "center": 22,
+      "right": 42
+     },
+     "secondHalf": {
+      "left": 37,
+      "center": 29,
+      "right": 34
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 5,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:18.561Z",
+   "heat": {
+    "gridX": 6,
+    "gridY": 4,
+    "players": [
+     {
+      "team": "NFO",
+      "name": "James McAtee",
+      "n": 68,
+      "cx": 55.6,
+      "cy": 42.6,
+      "spread": 25.5,
+      "grid": "0,4,3,1,0,0,1,2,2,5,1,0,0,3,7,8,4,1,0,3,4,8,9,2"
+     },
+     {
+      "team": "NFO",
+      "name": "Matz Sels",
+      "n": 35,
+      "cx": 10.2,
+      "cy": 35.1,
+      "spread": 9.7,
+      "grid": "0,2,0,0,0,0,9,2,0,0,0,0,19,2,0,0,0,0,1,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Jordan Henderson",
+      "n": 78,
+      "cx": 52.3,
+      "cy": 25.9,
+      "spread": 25.4,
+      "grid": "0,2,8,11,3,3,0,4,12,9,0,0,3,3,7,5,1,0,0,0,1,4,2,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Jair Cunha",
+      "n": 83,
+      "cx": 35.1,
+      "cy": 51.4,
+      "spread": 23.2,
+      "grid": "0,0,0,0,0,0,2,2,2,0,2,1,5,11,4,6,1,0,10,17,10,8,2,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Igor Jesus",
+      "n": 51,
+      "cx": 58.4,
+      "cy": 50.1,
+      "spread": 25.2,
+      "grid": "0,0,0,0,0,0,1,1,2,2,0,1,2,0,6,8,5,1,1,0,8,6,3,4"
+     },
+     {
+      "team": "NFO",
+      "name": "Daniel Muñoz",
+      "n": 54,
+      "cx": 56.7,
+      "cy": 59.5,
+      "spread": 24.8,
+      "grid": "0,0,0,0,0,0,0,0,1,0,0,0,3,0,1,0,2,0,1,4,14,15,8,5"
+     },
+     {
+      "team": "CHE",
+      "name": "Moisés Caicedo",
+      "n": 143,
+      "cx": 36.4,
+      "cy": 32,
+      "spread": 21.6,
+      "grid": "6,7,3,4,0,0,9,22,24,6,0,0,1,13,18,10,1,0,4,5,9,1,0,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Murillo",
+      "n": 66,
+      "cx": 35.5,
+      "cy": 19.6,
+      "spread": 22.6,
+      "grid": "5,12,10,3,0,0,5,8,9,5,1,0,0,3,1,0,1,0,0,0,2,0,0,1"
+     },
+     {
+      "team": "NFO",
+      "name": "Morgan Gibbs-White",
+      "n": 55,
+      "cx": 61.1,
+      "cy": 22.4,
+      "spread": 24,
+      "grid": "0,1,9,6,4,3,1,1,7,4,5,0,0,0,1,2,7,2,0,0,1,0,1,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Josh Acheampong",
+      "n": 63,
+      "cx": 47.7,
+      "cy": 56.5,
+      "spread": 24.5,
+      "grid": "0,0,0,0,0,0,0,0,1,0,0,0,3,1,6,2,1,2,5,12,7,16,6,1"
+     },
+     {
+      "team": "CHE",
+      "name": "Emiliano Martínez",
+      "n": 71,
+      "cx": 13,
+      "cy": 34.5,
+      "spread": 12.9,
+      "grid": "0,0,0,0,0,0,25,5,4,0,0,0,29,5,0,1,0,0,2,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Wesley Fofana",
+      "n": 71,
+      "cx": 34.8,
+      "cy": 44,
+      "spread": 18.1,
+      "grid": "0,1,0,0,0,0,1,4,4,2,0,0,6,14,18,3,0,0,5,5,4,4,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Roméo Lavia",
+      "n": 78,
+      "cx": 49.1,
+      "cy": 36.2,
+      "spread": 22.3,
+      "grid": "0,3,0,2,1,0,1,5,12,9,1,0,3,4,10,8,5,2,1,1,5,5,0,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Liam Delap",
+      "n": 44,
+      "cx": 65.7,
+      "cy": 35.2,
+      "spread": 24.1,
+      "grid": "0,1,2,2,2,1,0,0,4,1,6,2,0,0,0,11,1,0,0,0,4,1,4,2"
+     },
+     {
+      "team": "CHE",
+      "name": "Pedro Neto",
+      "n": 72,
+      "cx": 61.5,
+      "cy": 59,
+      "spread": 24.7,
+      "grid": "0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,3,2,0,4,4,10,21,18,8"
+     },
+     {
+      "team": "NFO",
+      "name": "Neco Williams",
+      "n": 42,
+      "cx": 47.7,
+      "cy": 7.9,
+      "spread": 24.9,
+      "grid": "3,9,9,8,6,2,0,2,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Morgan Rogers",
+      "n": 67,
+      "cx": 63,
+      "cy": 20.2,
+      "spread": 28.4,
+      "grid": "3,2,4,8,11,4,1,1,6,6,5,4,0,0,1,2,1,3,0,0,2,0,2,1"
+     },
+     {
+      "team": "NFO",
+      "name": "Nikola Milenković",
+      "n": 49,
+      "cx": 32.1,
+      "cy": 37.7,
+      "spread": 23.2,
+      "grid": "0,2,0,2,0,0,1,7,3,1,0,0,7,10,5,1,0,1,1,2,4,2,0,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Xaver Schlager",
+      "n": 40,
+      "cx": 47.6,
+      "cy": 32.7,
+      "spread": 22.7,
+      "grid": "0,3,1,2,0,0,0,2,4,7,0,0,1,6,2,5,2,0,0,0,3,1,1,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Pep Chavarría",
+      "n": 88,
+      "cx": 44.7,
+      "cy": 9.5,
+      "spread": 22.6,
+      "grid": "6,21,23,15,8,2,0,4,1,4,1,1,0,0,2,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Cole Palmer",
+      "n": 54,
+      "cx": 63.8,
+      "cy": 37.6,
+      "spread": 23.9,
+      "grid": "0,0,0,2,6,1,0,1,2,3,6,0,0,3,3,10,7,0,0,1,3,3,3,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Danny Welbeck",
+      "n": 9,
+      "cx": 63.1,
+      "cy": 27.2,
+      "spread": 25.2,
+      "grid": "0,0,1,1,0,0,0,1,1,0,1,1,0,0,1,1,0,0,0,0,0,0,1,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Emanuel Emegha",
+      "n": 9,
+      "cx": 86.7,
+      "cy": 18.3,
+      "spread": 18.8,
+      "grid": "0,0,0,1,1,3,0,0,0,1,0,3,0,0,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Levi Colwill",
+      "n": 59,
+      "cx": 41.1,
+      "cy": 20.9,
+      "spread": 18.1,
+      "grid": "1,6,5,6,1,0,1,12,14,8,0,0,1,2,0,2,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Dan Ndoye",
+      "n": 10,
+      "cx": 46.5,
+      "cy": 49.9,
+      "spread": 29.3,
+      "grid": "0,0,0,0,0,0,2,0,0,0,1,0,0,1,0,0,0,0,0,0,1,4,1,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Marco Palestra",
+      "n": 11,
+      "cx": 45.4,
+      "cy": 57.5,
+      "spread": 20.9,
+      "grid": "0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,0,0,2,3,2,0,1"
+     },
+     {
+      "team": "NFO",
+      "name": "Chris Wood",
+      "n": 8,
+      "cx": 50.4,
+      "cy": 37.2,
+      "spread": 22.7,
+      "grid": "0,0,0,0,0,0,0,0,0,0,2,0,1,0,4,0,1,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "CHE",
+      "name": "Geovany Quenda",
+      "n": 7,
+      "cx": 61.8,
+      "cy": 14.1,
+      "spread": 24,
+      "grid": "0,1,1,2,0,0,0,0,0,0,2,1,0,0,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "NFO",
+      "name": "Ibrahim Sangaré",
+      "n": 3,
+      "cx": 40.5,
+      "cy": 17.9,
+      "spread": 26.7,
+      "grid": "0,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0"
+     }
+    ]
+   }
   }
  },
  "attempts": {},
- "updatedAt": "2026-11-28T06:46:21.285Z",
+ "updatedAt": "2026-11-28T19:43:19.305Z",
  "verification": {
   "source": "pulselive /stats/match possession_percentage",
   "tolerance": 2,

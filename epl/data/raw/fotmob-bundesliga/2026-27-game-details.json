@@ -141686,9 +141686,7656 @@
    "extractVersion": 2,
    "fetchedAt": "2026-11-22T19:13:12.362Z",
    "heat": null
+  },
+  "SVW|BMG": {
+   "key": "SVW|BMG",
+   "season": "2026-27",
+   "date": "2026-11-27",
+   "matchId": "5881241",
+   "home": "SVW",
+   "away": "BMG",
+   "score": [
+    3,
+    3
+   ],
+   "providerScore": [
+    3,
+    3
+   ],
+   "teamStats": {
+    "SVW": {
+     "possession": 59,
+     "shots": 20,
+     "shotsOn": 8,
+     "shotsOff": 7,
+     "blockedShots": 5,
+     "blocksMade": 6,
+     "corners": 7,
+     "offsides": 3,
+     "fouls": 10,
+     "saves": 3,
+     "passes": 550,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.47
+    },
+    "BMG": {
+     "possession": 41,
+     "shots": 20,
+     "shotsOn": 6,
+     "shotsOff": 7,
+     "blockedShots": 7,
+     "blocksMade": 5,
+     "corners": 4,
+     "offsides": 2,
+     "fouls": 11,
+     "saves": 5,
+     "passes": 381,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.71
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "SVW": {
+     "touches_opp_box": 33,
+     "big_chance": 4,
+     "big_chance_missed_title": 3,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 14,
+     "shots_outside_box": 6,
+     "expected_goals_open_play": 1.39,
+     "expected_goals_set_play": 0.08,
+     "expected_goals_non_penalty": 1.47,
+     "expected_goals_on_target": 2.69,
+     "own_half_passes": 262,
+     "opposition_half_passes": 201,
+     "long_balls_accurate": 38,
+     "long_balls_accurate_pct": 62,
+     "accurate_crosses": 3,
+     "accurate_crosses_pct": 16,
+     "player_throws": 19,
+     "matchstats.headers.tackles": 15,
+     "interceptions": 12,
+     "clearances": 29,
+     "duel_won": 50,
+     "ground_duels_won": 32,
+     "ground_duels_won_pct": 48,
+     "aerials_won": 18,
+     "aerials_won_pct": 53,
+     "dribbles_succeeded": 7,
+     "dribbles_succeeded_pct": 58,
+     "red_cards": 0
+    },
+    "BMG": {
+     "touches_opp_box": 29,
+     "big_chance": 4,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 15,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 1.62,
+     "expected_goals_set_play": 0.3,
+     "expected_goals_non_penalty": 1.92,
+     "expected_goals_on_target": 2.71,
+     "own_half_passes": 143,
+     "opposition_half_passes": 153,
+     "long_balls_accurate": 17,
+     "long_balls_accurate_pct": 35,
+     "accurate_crosses": 2,
+     "accurate_crosses_pct": 18,
+     "player_throws": 19,
+     "matchstats.headers.tackles": 14,
+     "interceptions": 7,
+     "clearances": 39,
+     "duel_won": 50,
+     "ground_duels_won": 34,
+     "ground_duels_won_pct": 52,
+     "aerials_won": 16,
+     "aerials_won_pct": 47,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 55,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     59,
+     41
+    ],
+    "h1": [
+     54,
+     46
+    ],
+    "h2": [
+     64,
+     36
+    ]
+   },
+   "events": [
+    {
+     "minute": 27,
+     "extra": null,
+     "team": "BMG",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Kevin Diks"
+    },
+    {
+     "minute": 36,
+     "extra": null,
+     "team": "BMG",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Jens Castrop"
+    },
+    {
+     "minute": 38,
+     "extra": null,
+     "team": "SVW",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Eren Dinkçi"
+    },
+    {
+     "minute": 44,
+     "extra": null,
+     "team": "SVW",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Niclas Füllkrug"
+    },
+    {
+     "minute": 44,
+     "extra": null,
+     "team": "BMG",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Philipp Sander"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "SVW",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mick Schmetgens",
+     "injured": false
+    },
+    {
+     "minute": 46,
+     "extra": null,
+     "team": "BMG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Franck Honorat"
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "BMG",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Shuto Machino"
+    },
+    {
+     "minute": 57,
+     "extra": null,
+     "team": "SVW",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Mick Schmetgens"
+    },
+    {
+     "minute": 72,
+     "extra": 0,
+     "team": "SVW",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mitchell Weiser",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "BMG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mathieu Nguefack",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "BMG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "David Herold",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": null,
+     "team": "BMG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Franck Honorat"
+    },
+    {
+     "minute": 79,
+     "extra": 0,
+     "team": "SVW",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Cedric Itten",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "BMG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Fritz Fleck",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "BMG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ko Itakura",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": null,
+     "team": "SVW",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Eren Dinkçi"
+    },
+    {
+     "minute": 86,
+     "extra": 0,
+     "team": "SVW",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Senne Lynen",
+     "injured": false
+    },
+    {
+     "minute": 89,
+     "extra": 0,
+     "team": "BMG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Tim Kleindienst",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "team": "SVW",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Niclas Füllkrug"
+    }
+   ],
+   "shots": [
+    {
+     "min": 4,
+     "extra": null,
+     "team": "BMG",
+     "player": "Franck Honorat",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.033,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.9,
+     "y": 16,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "BMG",
+     "player": "Wael Mohya",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.085,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.9,
+     "y": 41.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 8,
+     "extra": null,
+     "team": "BMG",
+     "player": "Florian Neuhaus",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.024,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.6,
+     "y": 42.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 10,
+     "extra": null,
+     "team": "BMG",
+     "player": "Zento Uno",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.462,
+     "xgot": 0.285,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 10,
+     "extra": null,
+     "team": "BMG",
+     "player": "Shuto Machino",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.051,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.9,
+     "y": 37,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 15,
+     "extra": null,
+     "team": "BMG",
+     "player": "Jens Castrop",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.043,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 45.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 16,
+     "extra": null,
+     "team": "SVW",
+     "player": "Eren Dinkçi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.036,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.2,
+     "y": 24.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "BMG",
+     "player": "Florian Neuhaus",
+     "type": "AttemptSaved",
+     "situation": "IndividualPlay",
+     "xg": 0.127,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.2,
+     "y": 34.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "BMG",
+     "player": "Franck Honorat",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.01,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 89.3,
+     "y": 59.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "BMG",
+     "player": "Philipp Sander",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.6,
+     "y": 25.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 27,
+     "extra": null,
+     "team": "BMG",
+     "player": "Kevin Diks",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.702,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 31,
+     "extra": null,
+     "team": "SVW",
+     "player": "Paul Erevbenagie",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.012,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82,
+     "y": 48.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "SVW",
+     "player": "Chuki",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.03,
+     "xgot": 0.172,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.3,
+     "y": 43.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 38,
+     "extra": null,
+     "team": "SVW",
+     "player": "Eren Dinkçi",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.066,
+     "xgot": 0.471,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 88,
+     "y": 34.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 42,
+     "extra": null,
+     "team": "BMG",
+     "player": "Zento Uno",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.211,
+     "xgot": 0.243,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.3,
+     "y": 23.9,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 0,
+     "team": "SVW",
+     "player": "Niclas Füllkrug",
+     "type": "Miss",
+     "situation": "FreeKick",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.9,
+     "y": 35.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "team": "BMG",
+     "player": "Franck Honorat",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.364,
+     "xgot": 0.634,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.5,
+     "y": 25,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "BMG",
+     "player": "Jens Castrop",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.059,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.2,
+     "y": 40.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "BMG",
+     "player": "Wael Mohya",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.098,
+     "xgot": 0.16,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.5,
+     "y": 46.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "BMG",
+     "player": "Jens Castrop",
+     "type": "Miss",
+     "situation": "IndividualPlay",
+     "xg": 0.029,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.5,
+     "y": 48.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "BMG",
+     "player": "Philipp Sander",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 74.8,
+     "y": 31.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "SVW",
+     "player": "Olivier Deman",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.077,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91,
+     "y": 35.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "SVW",
+     "player": "Mick Schmetgens",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 42.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "team": "BMG",
+     "player": "Franck Honorat",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.07,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.8,
+     "y": 46,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 56,
+     "extra": null,
+     "team": "SVW",
+     "player": "Niclas Füllkrug",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.022,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.5,
+     "y": 22.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "SVW",
+     "player": "Niclas Füllkrug",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.219,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.1,
+     "y": 33.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 62,
+     "extra": null,
+     "team": "SVW",
+     "player": "Ludovit Reis",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.03,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.5,
+     "y": 18.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 62,
+     "extra": null,
+     "team": "SVW",
+     "player": "Olivier Deman",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.055,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.5,
+     "y": 31,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 64,
+     "extra": null,
+     "team": "BMG",
+     "player": "Wael Mohya",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.167,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.4,
+     "y": 33,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 64,
+     "extra": null,
+     "team": "SVW",
+     "player": "Ludovit Reis",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.12,
+     "xgot": 0.344,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.5,
+     "y": 46.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "SVW",
+     "player": "Olivier Deman",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.9,
+     "y": 36.4,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "SVW",
+     "player": "Niclas Füllkrug",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.018,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 73.5,
+     "y": 33.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "SVW",
+     "player": "Eren Dinkçi",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.065,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 26.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "BMG",
+     "player": "Franck Honorat",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.068,
+     "xgot": 0.703,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.5,
+     "y": 21.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "SVW",
+     "player": "Mitchell Weiser",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.109,
+     "xgot": 0.568,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.7,
+     "y": 40.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "SVW",
+     "player": "Amos Pieper",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.027,
+     "xgot": 0.013,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.2,
+     "y": 32.7,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 82,
+     "extra": null,
+     "team": "BMG",
+     "player": "Joseph Scally",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.085,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.9,
+     "y": 24.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "team": "SVW",
+     "player": "Eren Dinkçi",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.122,
+     "xgot": 0.695,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.1,
+     "y": 24.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "SVW",
+     "player": "Niclas Füllkrug",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.213,
+     "xgot": 0.235,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99,
+     "y": 33.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 3,
+     "team": "SVW",
+     "player": "Cedric Itten",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.165,
+     "xgot": 0.193,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.5,
+     "y": 32.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     -27
+    ],
+    [
+     5,
+     -38
+    ],
+    [
+     6,
+     -92
+    ],
+    [
+     7,
+     -71
+    ],
+    [
+     8,
+     -71
+    ],
+    [
+     9,
+     -22
+    ],
+    [
+     10,
+     -71
+    ],
+    [
+     11,
+     -71
+    ],
+    [
+     12,
+     -49
+    ],
+    [
+     13,
+     -11
+    ],
+    [
+     14,
+     -22
+    ],
+    [
+     15,
+     -54
+    ],
+    [
+     16,
+     -16
+    ],
+    [
+     17,
+     -5
+    ],
+    [
+     18,
+     14
+    ],
+    [
+     19,
+     -3
+    ],
+    [
+     20,
+     8
+    ],
+    [
+     21,
+     33
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     23,
+     8
+    ],
+    [
+     24,
+     -38
+    ],
+    [
+     25,
+     -38
+    ],
+    [
+     26,
+     -35
+    ],
+    [
+     27,
+     0
+    ],
+    [
+     28,
+     11
+    ],
+    [
+     29,
+     8
+    ],
+    [
+     30,
+     8
+    ],
+    [
+     31,
+     -14
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     33,
+     16
+    ],
+    [
+     34,
+     27
+    ],
+    [
+     35,
+     22
+    ],
+    [
+     36,
+     5
+    ],
+    [
+     37,
+     11
+    ],
+    [
+     38,
+     22
+    ],
+    [
+     39,
+     22
+    ],
+    [
+     40,
+     -11
+    ],
+    [
+     41,
+     -27
+    ],
+    [
+     42,
+     -60
+    ],
+    [
+     43,
+     -33
+    ],
+    [
+     44,
+     -27
+    ],
+    [
+     45,
+     5
+    ],
+    [
+     45.5,
+     2
+    ],
+    [
+     46,
+     -16
+    ],
+    [
+     47,
+     -16
+    ],
+    [
+     48,
+     -16
+    ],
+    [
+     49,
+     -5
+    ],
+    [
+     50,
+     -19
+    ],
+    [
+     51,
+     -22
+    ],
+    [
+     52,
+     -16
+    ],
+    [
+     53,
+     -3
+    ],
+    [
+     54,
+     92
+    ],
+    [
+     55,
+     65
+    ],
+    [
+     56,
+     81
+    ],
+    [
+     57,
+     -11
+    ],
+    [
+     58,
+     71
+    ],
+    [
+     59,
+     65
+    ],
+    [
+     60,
+     65
+    ],
+    [
+     61,
+     16
+    ],
+    [
+     62,
+     98
+    ],
+    [
+     63,
+     100
+    ],
+    [
+     64,
+     95
+    ],
+    [
+     65,
+     14
+    ],
+    [
+     66,
+     5
+    ],
+    [
+     67,
+     19
+    ],
+    [
+     68,
+     24
+    ],
+    [
+     69,
+     11
+    ],
+    [
+     70,
+     16
+    ],
+    [
+     71,
+     0
+    ],
+    [
+     72,
+     0
+    ],
+    [
+     73,
+     -5
+    ],
+    [
+     74,
+     5
+    ],
+    [
+     75,
+     11
+    ],
+    [
+     76,
+     16
+    ],
+    [
+     77,
+     22
+    ],
+    [
+     78,
+     76
+    ],
+    [
+     79,
+     71
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     81,
+     33
+    ],
+    [
+     82,
+     41
+    ],
+    [
+     83,
+     19
+    ],
+    [
+     84,
+     19
+    ],
+    [
+     85,
+     33
+    ],
+    [
+     86,
+     19
+    ],
+    [
+     87,
+     14
+    ],
+    [
+     88,
+     16
+    ],
+    [
+     89,
+     68
+    ],
+    [
+     90,
+     49
+    ],
+    [
+     90.5,
+     64
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "SVW": {
+     "team": "SVW",
+     "formation": "4-2-3-1",
+     "coach": "Daniel Thioune",
+     "xi": [
+      {
+       "name": "Karl Hein",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Arthur",
+       "shirt": 13,
+       "pos": "D"
+      },
+      {
+       "name": "Amos Pieper",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Marco Friedl",
+       "shirt": 32,
+       "pos": "D"
+      },
+      {
+       "name": "Olivier Deman",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Ludovit Reis",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Youri Regeer",
+       "shirt": 44,
+       "pos": "?"
+      },
+      {
+       "name": "Eren Dinkçi",
+       "shirt": 18,
+       "pos": "M"
+      },
+      {
+       "name": "Chuki",
+       "shirt": 20,
+       "pos": "M"
+      },
+      {
+       "name": "Paul Erevbenagie",
+       "shirt": 38,
+       "pos": "M"
+      },
+      {
+       "name": "Niclas Füllkrug",
+       "shirt": 10,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Mick Schmetgens",
+       "shirt": 33,
+       "pos": "?"
+      },
+      {
+       "name": "Mitchell Weiser",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Cedric Itten",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Senne Lynen",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Alexander Schlager",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Niklas Stark",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Oskar Wójcik",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Dariusz Stalmach",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Darwin Soylu",
+       "shirt": 34,
+       "pos": "?"
+      }
+     ]
+    },
+    "BMG": {
+     "team": "BMG",
+     "formation": "3-4-2-1",
+     "coach": "Alexander Blessin",
+     "xi": [
+      {
+       "name": "Daniel Batz",
+       "shirt": 33,
+       "pos": "G"
+      },
+      {
+       "name": "Kevin Diks",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Philipp Sander",
+       "shirt": 16,
+       "pos": "D"
+      },
+      {
+       "name": "Fabio Chiarodia",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Joseph Scally",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Zento Uno",
+       "shirt": 47,
+       "pos": "?"
+      },
+      {
+       "name": "Florian Neuhaus",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Jens Castrop",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Franck Honorat",
+       "shirt": 9,
+       "pos": "M"
+      },
+      {
+       "name": "Wael Mohya",
+       "shirt": 36,
+       "pos": "M"
+      },
+      {
+       "name": "Shuto Machino",
+       "shirt": 18,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "David Herold",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Mathieu Nguefack",
+       "shirt": 34,
+       "pos": "?"
+      },
+      {
+       "name": "Ko Itakura",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Fritz Fleck",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Tim Kleindienst",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Moritz Nicolas",
+       "shirt": 1,
+       "pos": "?"
+      },
+      {
+       "name": "Kevin Stöger",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Nicolas-Gerrit Kühn",
+       "shirt": 19,
+       "pos": "?"
+      },
+      {
+       "name": "Isac Lidberg",
+       "shirt": 3,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 30,
+      "center": 30,
+      "right": 40
+     },
+     "firstHalf": {
+      "left": 41,
+      "center": 22,
+      "right": 37
+     },
+     "secondHalf": {
+      "left": 24,
+      "center": 34,
+      "right": 42
+     }
+    },
+    "away": {
+     "total": {
+      "left": 32,
+      "center": 24,
+      "right": 44
+     },
+     "firstHalf": {
+      "left": 31,
+      "center": 25,
+      "right": 44
+     },
+     "secondHalf": {
+      "left": 32,
+      "center": 23,
+      "right": 45
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 6,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:35.552Z",
+   "heat": null
+  },
+  "KOE|ELV": {
+   "key": "KOE|ELV",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5881234",
+   "home": "KOE",
+   "away": "ELV",
+   "score": [
+    5,
+    0
+   ],
+   "providerScore": [
+    5,
+    0
+   ],
+   "teamStats": {
+    "KOE": {
+     "possession": 46,
+     "shots": 19,
+     "shotsOn": 6,
+     "shotsOff": 7,
+     "blockedShots": 6,
+     "blocksMade": 8,
+     "corners": 5,
+     "offsides": 2,
+     "fouls": 5,
+     "saves": 6,
+     "passes": 422,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.88
+    },
+    "ELV": {
+     "possession": 54,
+     "shots": 24,
+     "shotsOn": 6,
+     "shotsOff": 8,
+     "blockedShots": 10,
+     "blocksMade": 6,
+     "corners": 10,
+     "offsides": 0,
+     "fouls": 10,
+     "saves": 1,
+     "passes": 475,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.16
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "KOE": {
+     "touches_opp_box": 46,
+     "big_chance": 4,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 1,
+     "shots_woodwork": 0,
+     "shots_inside_box": 17,
+     "shots_outside_box": 2,
+     "expected_goals_open_play": 2.69,
+     "expected_goals_set_play": 0.19,
+     "expected_goals_non_penalty": 2.88,
+     "expected_goals_on_target": 4.16,
+     "own_half_passes": 231,
+     "opposition_half_passes": 120,
+     "long_balls_accurate": 29,
+     "long_balls_accurate_pct": 54,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 44,
+     "player_throws": 15,
+     "matchstats.headers.tackles": 26,
+     "interceptions": 13,
+     "clearances": 34,
+     "duel_won": 56,
+     "ground_duels_won": 47,
+     "ground_duels_won_pct": 55,
+     "aerials_won": 9,
+     "aerials_won_pct": 41,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 46,
+     "red_cards": 0
+    },
+    "ELV": {
+     "touches_opp_box": 37,
+     "big_chance": 2,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 1,
+     "shots_woodwork": 0,
+     "shots_inside_box": 15,
+     "shots_outside_box": 9,
+     "expected_goals_open_play": 1.63,
+     "expected_goals_set_play": 0.53,
+     "expected_goals_non_penalty": 2.16,
+     "expected_goals_on_target": 1.1,
+     "own_half_passes": 198,
+     "opposition_half_passes": 201,
+     "long_balls_accurate": 16,
+     "long_balls_accurate_pct": 57,
+     "accurate_crosses": 7,
+     "accurate_crosses_pct": 30,
+     "player_throws": 29,
+     "matchstats.headers.tackles": 25,
+     "interceptions": 6,
+     "clearances": 20,
+     "duel_won": 52,
+     "ground_duels_won": 39,
+     "ground_duels_won_pct": 45,
+     "aerials_won": 13,
+     "aerials_won_pct": 59,
+     "dribbles_succeeded": 9,
+     "dribbles_succeeded_pct": 43,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     46,
+     54
+    ],
+    "h1": [
+     53,
+     47
+    ],
+    "h2": [
+     39,
+     61
+    ]
+   },
+   "events": [
+    {
+     "minute": 8,
+     "extra": null,
+     "team": "KOE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Marius Bülter"
+    },
+    {
+     "minute": 16,
+     "extra": null,
+     "team": "KOE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Saïd El Mala"
+    },
+    {
+     "minute": 39,
+     "extra": null,
+     "team": "KOE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Marius Bülter"
+    },
+    {
+     "minute": 60,
+     "extra": 0,
+     "team": "ELV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Amara Condé",
+     "injured": false
+    },
+    {
+     "minute": 60,
+     "extra": 0,
+     "team": "ELV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Cole Campbell",
+     "injured": false
+    },
+    {
+     "minute": 63,
+     "extra": null,
+     "team": "KOE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Marius Bülter"
+    },
+    {
+     "minute": 64,
+     "extra": null,
+     "team": "KOE",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Linton Maina"
+    },
+    {
+     "minute": 65,
+     "extra": 0,
+     "team": "KOE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ísak Jóhannesson",
+     "injured": false
+    },
+    {
+     "minute": 68,
+     "extra": null,
+     "team": "KOE",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Saïd El Mala"
+    },
+    {
+     "minute": 68,
+     "extra": null,
+     "team": "ELV",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Maximilian Rohr"
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "ELV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Luca Sirch",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "ELV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Frederik Schmahl",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "KOE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jan Thielmann",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "KOE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ragnar Ache",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "KOE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Reigan Heskey",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "KOE",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Luka Lochoshvili",
+     "injured": false
+    },
+    {
+     "minute": 89,
+     "extra": 0,
+     "team": "ELV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Raif Adam",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 2,
+     "extra": null,
+     "team": "ELV",
+     "player": "Maurice Krattenmacher",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.08,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85,
+     "y": 44.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 3,
+     "extra": null,
+     "team": "ELV",
+     "player": "David Mokwa",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.056,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.6,
+     "y": 32.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "KOE",
+     "player": "Mikey Moore",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.055,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.8,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 8,
+     "extra": null,
+     "team": "KOE",
+     "player": "Marius Bülter",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.447,
+     "xgot": 0.885,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.7,
+     "y": 37.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 10,
+     "extra": null,
+     "team": "KOE",
+     "player": "Mikey Moore",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.033,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.8,
+     "y": 43.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 11,
+     "extra": null,
+     "team": "ELV",
+     "player": "Maurice Krattenmacher",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.106,
+     "xgot": 0.152,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.8,
+     "y": 43.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 16,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.355,
+     "xgot": 0.976,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.9,
+     "y": 38.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.062,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 43.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 20,
+     "extra": null,
+     "team": "KOE",
+     "player": "Jahmai Simpson-Pusey",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.09,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 35.3,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "ELV",
+     "player": "David Mokwa",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.093,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.9,
+     "y": 32.9,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 27,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.085,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.5,
+     "y": 38,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 31,
+     "extra": null,
+     "team": "KOE",
+     "player": "Sebastian Sebulonsen",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.1,
+     "xgot": 0.216,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.5,
+     "y": 31.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 31,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.072,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.1,
+     "y": 44.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "ELV",
+     "player": "Francis Onyeka",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.124,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 42.5,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "ELV",
+     "player": "David Mokwa",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.058,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.8,
+     "y": 32.3,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "ELV",
+     "player": "Łukasz Poręba",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.2,
+     "y": 32,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 39,
+     "extra": null,
+     "team": "KOE",
+     "player": "Marius Bülter",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.042,
+     "xgot": 0.261,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.1,
+     "y": 35.3,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lasse Günther",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.07,
+     "xgot": 0.082,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.8,
+     "y": 47.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lukas Petkov",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.094,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 37.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 44,
+     "extra": null,
+     "team": "KOE",
+     "player": "Mikey Moore",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.071,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.9,
+     "y": 44.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 0,
+     "team": "KOE",
+     "player": "Joël Schmied",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.7,
+     "y": 30.3,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "ELV",
+     "player": "Felix Keidel",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.033,
+     "xgot": 0.062,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81,
+     "y": 31.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 50,
+     "extra": null,
+     "team": "KOE",
+     "player": "Linton Maina",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.063,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.4,
+     "y": 46.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "ELV",
+     "player": "Francis Onyeka",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.52,
+     "xgot": 0.205,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.5,
+     "y": 31.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "ELV",
+     "player": "Łukasz Poręba",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.03,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.5,
+     "y": 39.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "team": "ELV",
+     "player": "Felix Keidel",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.039,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.3,
+     "y": 30,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "ELV",
+     "player": "Maximilian Rohr",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.07,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.2,
+     "y": 26.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "ELV",
+     "player": "David Mokwa",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.061,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.3,
+     "y": 24.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lukas Petkov",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.117,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.2,
+     "y": 30.2,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "ELV",
+     "player": "Jan Gyamerah",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.005,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.2,
+     "y": 20.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.042,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.9,
+     "y": 46.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 62,
+     "extra": null,
+     "team": "KOE",
+     "player": "Linton Maina",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.196,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93,
+     "y": 27.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "team": "KOE",
+     "player": "Marius Bülter",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.078,
+     "xgot": 0.902,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 73.1,
+     "y": 36.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.307,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.5,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "ELV",
+     "player": "Cole Campbell",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.072,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.4,
+     "y": 43.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lukas Petkov",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0.555,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.5,
+     "y": 37.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "KOE",
+     "player": "Saïd El Mala",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.685,
+     "xgot": 0.922,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.8,
+     "y": 36.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "ELV",
+     "player": "Cole Campbell",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.054,
+     "xgot": 0.04,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.9,
+     "y": 37.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "ELV",
+     "player": "David Mokwa",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.312,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 25.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "team": "ELV",
+     "player": "Łukasz Poręba",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.051,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.6,
+     "y": 31.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lukas Petkov",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 34.2,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "team": "KOE",
+     "player": "Paul Okon-Engstler",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.054,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 24.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "team": "ELV",
+     "player": "Lukas Petkov",
+     "type": "AttemptSaved",
+     "situation": "IndividualPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.1,
+     "y": 18,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -5
+    ],
+    [
+     2,
+     -38
+    ],
+    [
+     3,
+     -43
+    ],
+    [
+     4,
+     -54
+    ],
+    [
+     5,
+     -22
+    ],
+    [
+     6,
+     -8
+    ],
+    [
+     7,
+     46
+    ],
+    [
+     8,
+     100
+    ],
+    [
+     9,
+     100
+    ],
+    [
+     10,
+     100
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     14,
+     22
+    ],
+    [
+     15,
+     22
+    ],
+    [
+     16,
+     33
+    ],
+    [
+     17,
+     33
+    ],
+    [
+     18,
+     33
+    ],
+    [
+     19,
+     8
+    ],
+    [
+     20,
+     11
+    ],
+    [
+     21,
+     65
+    ],
+    [
+     22,
+     46
+    ],
+    [
+     23,
+     38
+    ],
+    [
+     24,
+     -71
+    ],
+    [
+     25,
+     -60
+    ],
+    [
+     26,
+     -43
+    ],
+    [
+     27,
+     62
+    ],
+    [
+     28,
+     52
+    ],
+    [
+     29,
+     46
+    ],
+    [
+     30,
+     -5
+    ],
+    [
+     31,
+     43
+    ],
+    [
+     32,
+     38
+    ],
+    [
+     33,
+     22
+    ],
+    [
+     34,
+     -100
+    ],
+    [
+     35,
+     -100
+    ],
+    [
+     36,
+     -100
+    ],
+    [
+     37,
+     -62
+    ],
+    [
+     38,
+     -30
+    ],
+    [
+     39,
+     11
+    ],
+    [
+     40,
+     35
+    ],
+    [
+     41,
+     14
+    ],
+    [
+     42,
+     -38
+    ],
+    [
+     43,
+     -49
+    ],
+    [
+     44,
+     -11
+    ],
+    [
+     45,
+     24
+    ],
+    [
+     45.5,
+     20
+    ],
+    [
+     46,
+     5
+    ],
+    [
+     47,
+     -5
+    ],
+    [
+     48,
+     -5
+    ],
+    [
+     49,
+     -5
+    ],
+    [
+     50,
+     22
+    ],
+    [
+     51,
+     16
+    ],
+    [
+     52,
+     5
+    ],
+    [
+     53,
+     -5
+    ],
+    [
+     54,
+     -22
+    ],
+    [
+     55,
+     -16
+    ],
+    [
+     56,
+     -27
+    ],
+    [
+     57,
+     -52
+    ],
+    [
+     58,
+     -79
+    ],
+    [
+     59,
+     -100
+    ],
+    [
+     60,
+     -100
+    ],
+    [
+     61,
+     -92
+    ],
+    [
+     62,
+     0
+    ],
+    [
+     63,
+     11
+    ],
+    [
+     64,
+     27
+    ],
+    [
+     65,
+     -5
+    ],
+    [
+     66,
+     19
+    ],
+    [
+     67,
+     -14
+    ],
+    [
+     68,
+     35
+    ],
+    [
+     69,
+     16
+    ],
+    [
+     70,
+     33
+    ],
+    [
+     71,
+     -27
+    ],
+    [
+     72,
+     -27
+    ],
+    [
+     73,
+     -11
+    ],
+    [
+     74,
+     43
+    ],
+    [
+     75,
+     22
+    ],
+    [
+     76,
+     38
+    ],
+    [
+     77,
+     14
+    ],
+    [
+     78,
+     3
+    ],
+    [
+     79,
+     -8
+    ],
+    [
+     80,
+     -22
+    ],
+    [
+     81,
+     11
+    ],
+    [
+     82,
+     0
+    ],
+    [
+     83,
+     14
+    ],
+    [
+     84,
+     -3
+    ],
+    [
+     85,
+     3
+    ],
+    [
+     86,
+     -5
+    ],
+    [
+     87,
+     11
+    ],
+    [
+     88,
+     -11
+    ],
+    [
+     89,
+     -22
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90.5,
+     -3
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "KOE": {
+     "team": "KOE",
+     "formation": "3-1-4-2",
+     "coach": "René Wagner",
+     "xi": [
+      {
+       "name": "Marvin Schwäbe",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Joël Schmied",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Jahmai Simpson-Pusey",
+       "shirt": 22,
+       "pos": "D"
+      },
+      {
+       "name": "Tom Krauß",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Paul Okon-Engstler",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Sebastian Sebulonsen",
+       "shirt": 28,
+       "pos": "M"
+      },
+      {
+       "name": "Linton Maina",
+       "shirt": 37,
+       "pos": "M"
+      },
+      {
+       "name": "Mikey Moore",
+       "shirt": 47,
+       "pos": "M"
+      },
+      {
+       "name": "Borna Sosa",
+       "shirt": 3,
+       "pos": "M"
+      },
+      {
+       "name": "Marius Bülter",
+       "shirt": 30,
+       "pos": "F"
+      },
+      {
+       "name": "Saïd El Mala",
+       "shirt": 10,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Ísak Jóhannesson",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Jan Thielmann",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Ragnar Ache",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Luka Lochoshvili",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Reigan Heskey",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Ron-Robert Zieler",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Gideon Mensah",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Gian-Luca Waldschmidt",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Malek El Mala",
+       "shirt": 19,
+       "pos": "?"
+      }
+     ]
+    },
+    "ELV": {
+     "team": "ELV",
+     "formation": "4-2-3-1",
+     "coach": "Vincent Wagner",
+     "xi": [
+      {
+       "name": "Nicolas Kristof",
+       "shirt": 20,
+       "pos": "G"
+      },
+      {
+       "name": "Jan Gyamerah",
+       "shirt": 30,
+       "pos": "D"
+      },
+      {
+       "name": "Lukas Pinckert",
+       "shirt": 19,
+       "pos": "D"
+      },
+      {
+       "name": "Maximilian Rohr",
+       "shirt": 31,
+       "pos": "D"
+      },
+      {
+       "name": "Lasse Günther",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Felix Keidel",
+       "shirt": 43,
+       "pos": "?"
+      },
+      {
+       "name": "Łukasz Poręba",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Lukas Petkov",
+       "shirt": 25,
+       "pos": "M"
+      },
+      {
+       "name": "Francis Onyeka",
+       "shirt": 40,
+       "pos": "M"
+      },
+      {
+       "name": "Maurice Krattenmacher",
+       "shirt": 7,
+       "pos": "M"
+      },
+      {
+       "name": "David Mokwa",
+       "shirt": 42,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Amara Condé",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Cole Campbell",
+       "shirt": 39,
+       "pos": "?"
+      },
+      {
+       "name": "Luca Sirch",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Frederik Schmahl",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Raif Adam",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Tim Boss",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Florian Le Joncour",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Tom Zimmerschied",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Noel Futkeu",
+       "shirt": 9,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 41,
+      "center": 31,
+      "right": 28
+     },
+     "firstHalf": {
+      "left": 45,
+      "center": 28,
+      "right": 27
+     },
+     "secondHalf": {
+      "left": 37,
+      "center": 35,
+      "right": 28
+     }
+    },
+    "away": {
+     "total": {
+      "left": 35,
+      "center": 33,
+      "right": 32
+     },
+     "firstHalf": {
+      "left": 43,
+      "center": 29,
+      "right": 28
+     },
+     "secondHalf": {
+      "left": 28,
+      "center": 36,
+      "right": 36
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 5,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:36.178Z",
+   "heat": null
+  },
+  "HSV|FCB": {
+   "key": "HSV|FCB",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5881236",
+   "home": "HSV",
+   "away": "FCB",
+   "score": [
+    0,
+    0
+   ],
+   "providerScore": [
+    0,
+    0
+   ],
+   "teamStats": {
+    "HSV": {
+     "possession": 27,
+     "shots": 9,
+     "shotsOn": 3,
+     "shotsOff": 5,
+     "blockedShots": 1,
+     "blocksMade": 7,
+     "corners": 4,
+     "offsides": 2,
+     "fouls": 15,
+     "saves": 0,
+     "passes": 277,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.55
+    },
+    "FCB": {
+     "possession": 73,
+     "shots": 11,
+     "shotsOn": 0,
+     "shotsOff": 4,
+     "blockedShots": 7,
+     "blocksMade": 1,
+     "corners": 4,
+     "offsides": 1,
+     "fouls": 8,
+     "saves": 4,
+     "passes": 792,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.47
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "HSV": {
+     "touches_opp_box": 15,
+     "big_chance": 1,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 5,
+     "shots_outside_box": 4,
+     "expected_goals_open_play": 0.25,
+     "expected_goals_set_play": 0.3,
+     "expected_goals_non_penalty": 0.55,
+     "expected_goals_on_target": 0.93,
+     "own_half_passes": 107,
+     "opposition_half_passes": 116,
+     "long_balls_accurate": 20,
+     "long_balls_accurate_pct": 54,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 22,
+     "player_throws": 14,
+     "matchstats.headers.tackles": 24,
+     "interceptions": 15,
+     "clearances": 27,
+     "duel_won": 54,
+     "ground_duels_won": 43,
+     "ground_duels_won_pct": 51,
+     "aerials_won": 11,
+     "aerials_won_pct": 58,
+     "dribbles_succeeded": 11,
+     "dribbles_succeeded_pct": 61,
+     "red_cards": 0
+    },
+    "FCB": {
+     "touches_opp_box": 19,
+     "big_chance": 1,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 0,
+     "shots_woodwork": 0,
+     "shots_inside_box": 1,
+     "shots_outside_box": 10,
+     "expected_goals_open_play": 0.39,
+     "expected_goals_set_play": 0.08,
+     "expected_goals_non_penalty": 0.47,
+     "expected_goals_on_target": 0,
+     "own_half_passes": 302,
+     "opposition_half_passes": 422,
+     "long_balls_accurate": 23,
+     "long_balls_accurate_pct": 50,
+     "accurate_crosses": 1,
+     "accurate_crosses_pct": 11,
+     "player_throws": 17,
+     "matchstats.headers.tackles": 16,
+     "interceptions": 8,
+     "clearances": 11,
+     "duel_won": 49,
+     "ground_duels_won": 41,
+     "ground_duels_won_pct": 49,
+     "aerials_won": 8,
+     "aerials_won_pct": 42,
+     "dribbles_succeeded": 11,
+     "dribbles_succeeded_pct": 69,
+     "red_cards": 1
+    }
+   },
+   "possession": {
+    "all": [
+     27,
+     73
+    ],
+    "h1": [
+     24,
+     76
+    ],
+    "h2": [
+     30,
+     70
+    ]
+   },
+   "events": [
+    {
+     "minute": 44,
+     "extra": null,
+     "team": "FCB",
+     "type": "Card",
+     "detail": "Red Card",
+     "player": "Joshua Kimmich"
+    },
+    {
+     "minute": 45,
+     "extra": null,
+     "team": "HSV",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "David Møller Wolfe"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "FCB",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Luis Díaz",
+     "injured": false
+    },
+    {
+     "minute": 52,
+     "extra": 0,
+     "team": "FCB",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Konrad Laimer",
+     "injured": false
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "HSV",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Zakaria El Ouahdi"
+    },
+    {
+     "minute": 64,
+     "extra": 0,
+     "team": "HSV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Bakery Jatta",
+     "injured": false
+    },
+    {
+     "minute": 64,
+     "extra": 0,
+     "team": "HSV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Fábio Vieira",
+     "injured": false
+    },
+    {
+     "minute": 65,
+     "extra": 0,
+     "team": "HSV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Otto Stange",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "HSV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Terem Moffi",
+     "injured": false
+    },
+    {
+     "minute": 77,
+     "extra": null,
+     "team": "HSV",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Bakery Jatta"
+    },
+    {
+     "minute": 87,
+     "extra": 0,
+     "team": "FCB",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Nathaniel Brown",
+     "injured": true
+    }
+   ],
+   "shots": [
+    {
+     "min": 3,
+     "extra": null,
+     "team": "FCB",
+     "player": "Lennart Karl",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.3,
+     "y": 30.4,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 5,
+     "extra": null,
+     "team": "FCB",
+     "player": "Sacha Boey",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.026,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.9,
+     "y": 23.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 9,
+     "extra": null,
+     "team": "FCB",
+     "player": "Noah Codjo-Evora",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.8,
+     "y": 21.9,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 14,
+     "extra": null,
+     "team": "FCB",
+     "player": "Tom Bischof",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.7,
+     "y": 23.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 14,
+     "extra": null,
+     "team": "FCB",
+     "player": "Tom Bischof",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.026,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.6,
+     "y": 39.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 20,
+     "extra": null,
+     "team": "FCB",
+     "player": "Bara Ndiaye",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.163,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 28.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 25,
+     "extra": null,
+     "team": "FCB",
+     "player": "Tom Bischof",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.025,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.3,
+     "y": 45.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "FCB",
+     "player": "Joshua Kimmich",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.039,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.8,
+     "y": 37.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "HSV",
+     "player": "Albert Grønbæk",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.035,
+     "xgot": 0.053,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 61.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 49,
+     "extra": null,
+     "team": "HSV",
+     "player": "Sebastiaan Bornauw",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.174,
+     "xgot": 0.837,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.8,
+     "y": 30,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 50,
+     "extra": null,
+     "team": "FCB",
+     "player": "Tom Bischof",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.8,
+     "y": 34.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "HSV",
+     "player": "Zakaria El Ouahdi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.073,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.7,
+     "y": 30.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "HSV",
+     "player": "Albert Grønbæk",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.011,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.8,
+     "y": 44.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "HSV",
+     "player": "Alexander Røssing",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.9,
+     "y": 23.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "HSV",
+     "player": "Patson Daka",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.091,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.9,
+     "y": 29.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "HSV",
+     "player": "Sebastiaan Bornauw",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.058,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.9,
+     "y": 30.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "team": "FCB",
+     "player": "Luis Díaz",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.029,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.5,
+     "y": 50.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "team": "FCB",
+     "player": "Tom Bischof",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.019,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 88,
+     "y": 42.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "HSV",
+     "player": "Martin Adeline",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.08,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 29,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "HSV",
+     "player": "Mario Vušković",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.013,
+     "xgot": 0.037,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.8,
+     "y": 38.1,
+     "foot": "Header",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -5
+    ],
+    [
+     2,
+     -16
+    ],
+    [
+     3,
+     -27
+    ],
+    [
+     4,
+     -27
+    ],
+    [
+     5,
+     -52
+    ],
+    [
+     6,
+     -41
+    ],
+    [
+     7,
+     -57
+    ],
+    [
+     8,
+     -54
+    ],
+    [
+     9,
+     -60
+    ],
+    [
+     10,
+     -30
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     -5
+    ],
+    [
+     14,
+     -60
+    ],
+    [
+     15,
+     -49
+    ],
+    [
+     16,
+     -65
+    ],
+    [
+     17,
+     -38
+    ],
+    [
+     18,
+     -49
+    ],
+    [
+     19,
+     -65
+    ],
+    [
+     20,
+     -100
+    ],
+    [
+     21,
+     -100
+    ],
+    [
+     22,
+     -100
+    ],
+    [
+     23,
+     -87
+    ],
+    [
+     24,
+     -38
+    ],
+    [
+     25,
+     -38
+    ],
+    [
+     26,
+     -27
+    ],
+    [
+     27,
+     -11
+    ],
+    [
+     28,
+     -27
+    ],
+    [
+     29,
+     22
+    ],
+    [
+     30,
+     33
+    ],
+    [
+     31,
+     43
+    ],
+    [
+     32,
+     5
+    ],
+    [
+     33,
+     -16
+    ],
+    [
+     34,
+     -46
+    ],
+    [
+     35,
+     -57
+    ],
+    [
+     36,
+     -57
+    ],
+    [
+     37,
+     -38
+    ],
+    [
+     38,
+     -43
+    ],
+    [
+     39,
+     -38
+    ],
+    [
+     40,
+     -11
+    ],
+    [
+     41,
+     -38
+    ],
+    [
+     42,
+     -22
+    ],
+    [
+     43,
+     -22
+    ],
+    [
+     44,
+     22
+    ],
+    [
+     45,
+     11
+    ],
+    [
+     45.5,
+     0
+    ],
+    [
+     46,
+     -5
+    ],
+    [
+     47,
+     -27
+    ],
+    [
+     48,
+     -5
+    ],
+    [
+     49,
+     60
+    ],
+    [
+     50,
+     87
+    ],
+    [
+     51,
+     90
+    ],
+    [
+     52,
+     62
+    ],
+    [
+     53,
+     71
+    ],
+    [
+     54,
+     57
+    ],
+    [
+     55,
+     24
+    ],
+    [
+     56,
+     -22
+    ],
+    [
+     57,
+     -27
+    ],
+    [
+     58,
+     -38
+    ],
+    [
+     59,
+     -98
+    ],
+    [
+     60,
+     -100
+    ],
+    [
+     61,
+     -100
+    ],
+    [
+     62,
+     -87
+    ],
+    [
+     63,
+     -76
+    ],
+    [
+     64,
+     -43
+    ],
+    [
+     65,
+     -5
+    ],
+    [
+     66,
+     27
+    ],
+    [
+     67,
+     22
+    ],
+    [
+     68,
+     5
+    ],
+    [
+     69,
+     -27
+    ],
+    [
+     70,
+     -3
+    ],
+    [
+     71,
+     14
+    ],
+    [
+     72,
+     14
+    ],
+    [
+     73,
+     5
+    ],
+    [
+     74,
+     16
+    ],
+    [
+     75,
+     14
+    ],
+    [
+     76,
+     3
+    ],
+    [
+     77,
+     -8
+    ],
+    [
+     78,
+     65
+    ],
+    [
+     79,
+     81
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     81,
+     -11
+    ],
+    [
+     82,
+     -16
+    ],
+    [
+     83,
+     -22
+    ],
+    [
+     84,
+     -22
+    ],
+    [
+     85,
+     -35
+    ],
+    [
+     86,
+     -22
+    ],
+    [
+     87,
+     5
+    ],
+    [
+     88,
+     24
+    ],
+    [
+     89,
+     43
+    ],
+    [
+     90,
+     62
+    ],
+    [
+     90.5,
+     25
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "HSV": {
+     "team": "HSV",
+     "formation": "5-3-2",
+     "coach": "Merlin Polzin",
+     "xi": [
+      {
+       "name": "Daniel Heuer Fernandes",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Sebastiaan Bornauw",
+       "shirt": 33,
+       "pos": "D"
+      },
+      {
+       "name": "Mario Vušković",
+       "shirt": 44,
+       "pos": "D"
+      },
+      {
+       "name": "Warmed Omari",
+       "shirt": 17,
+       "pos": "D"
+      },
+      {
+       "name": "Zakaria El Ouahdi",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "David Møller Wolfe",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Alexander Røssing",
+       "shirt": 38,
+       "pos": "M"
+      },
+      {
+       "name": "Martin Adeline",
+       "shirt": 5,
+       "pos": "M"
+      },
+      {
+       "name": "Louis Lemke",
+       "shirt": 37,
+       "pos": "M"
+      },
+      {
+       "name": "Patson Daka",
+       "shirt": 27,
+       "pos": "F"
+      },
+      {
+       "name": "Albert Grønbæk",
+       "shirt": 11,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Bakery Jatta",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Fábio Vieira",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Otto Stange",
+       "shirt": 19,
+       "pos": "?"
+      },
+      {
+       "name": "Terem Moffi",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Sander Tangvik",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Jason Dean Bissi Mouelle",
+       "shirt": 48,
+       "pos": "?"
+      },
+      {
+       "name": "Shafiq Nandja",
+       "shirt": 43,
+       "pos": "?"
+      },
+      {
+       "name": "Immanuël Pherai",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Jannes von Diczelski",
+       "shirt": 47,
+       "pos": "?"
+      }
+     ]
+    },
+    "FCB": {
+     "team": "FCB",
+     "formation": "4-2-3-1",
+     "coach": "Vincent Kompany",
+     "xi": [
+      {
+       "name": "Jonas Urbig",
+       "shirt": 40,
+       "pos": "G"
+      },
+      {
+       "name": "Sacha Boey",
+       "shirt": 23,
+       "pos": "D"
+      },
+      {
+       "name": "Kim Min-Jae",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Jonathan Tah",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Josip Stanišić",
+       "shirt": 44,
+       "pos": "D"
+      },
+      {
+       "name": "Joshua Kimmich",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Aleksandar Pavlović",
+       "shirt": 45,
+       "pos": "?"
+      },
+      {
+       "name": "Lennart Karl",
+       "shirt": 42,
+       "pos": "M"
+      },
+      {
+       "name": "Tom Bischof",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Bara Ndiaye",
+       "shirt": 39,
+       "pos": "M"
+      },
+      {
+       "name": "Noah Codjo-Evora",
+       "shirt": 36,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Luis Díaz",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Konrad Laimer",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Nathaniel Brown",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Sven Ulreich",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Hiroki Ito",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Dayot Upamecano",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Maycon Cardozo",
+       "shirt": 49,
+       "pos": "?"
+      },
+      {
+       "name": "Tim Binder",
+       "shirt": 46,
+       "pos": "?"
+      },
+      {
+       "name": "Bastian Assomo",
+       "shirt": 33,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 38,
+      "center": 29,
+      "right": 33
+     },
+     "firstHalf": {
+      "left": 45,
+      "center": 22,
+      "right": 33
+     },
+     "secondHalf": {
+      "left": 33,
+      "center": 33,
+      "right": 34
+     }
+    },
+    "away": {
+     "total": {
+      "left": 38,
+      "center": 29,
+      "right": 33
+     },
+     "firstHalf": {
+      "left": 46,
+      "center": 24,
+      "right": 30
+     },
+     "secondHalf": {
+      "left": 28,
+      "center": 34,
+      "right": 38
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 0,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:36.796Z",
+   "heat": null
+  },
+  "M05|FCU": {
+   "key": "M05|FCU",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5881238",
+   "home": "M05",
+   "away": "FCU",
+   "score": [
+    2,
+    1
+   ],
+   "providerScore": [
+    2,
+    1
+   ],
+   "teamStats": {
+    "M05": {
+     "possession": 52,
+     "shots": 17,
+     "shotsOn": 6,
+     "shotsOff": 6,
+     "blockedShots": 5,
+     "blocksMade": 2,
+     "corners": 6,
+     "offsides": 1,
+     "fouls": 10,
+     "saves": 3,
+     "passes": 463,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.63
+    },
+    "FCU": {
+     "possession": 48,
+     "shots": 10,
+     "shotsOn": 4,
+     "shotsOff": 4,
+     "blockedShots": 2,
+     "blocksMade": 5,
+     "corners": 4,
+     "offsides": 2,
+     "fouls": 12,
+     "saves": 4,
+     "passes": 443,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.65
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "M05": {
+     "touches_opp_box": 29,
+     "big_chance": 3,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 12,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 0.97,
+     "expected_goals_set_play": 0.66,
+     "expected_goals_non_penalty": 1.63,
+     "expected_goals_on_target": 1.97,
+     "own_half_passes": 153,
+     "opposition_half_passes": 202,
+     "long_balls_accurate": 23,
+     "long_balls_accurate_pct": 33,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 17,
+     "player_throws": 15,
+     "matchstats.headers.tackles": 13,
+     "interceptions": 12,
+     "clearances": 27,
+     "duel_won": 55,
+     "ground_duels_won": 28,
+     "ground_duels_won_pct": 54,
+     "aerials_won": 27,
+     "aerials_won_pct": 47,
+     "dribbles_succeeded": 3,
+     "dribbles_succeeded_pct": 23,
+     "red_cards": 0
+    },
+    "FCU": {
+     "touches_opp_box": 20,
+     "big_chance": 1,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 1,
+     "shots_woodwork": 0,
+     "shots_inside_box": 5,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 0.35,
+     "expected_goals_set_play": 0.3,
+     "expected_goals_non_penalty": 0.65,
+     "expected_goals_on_target": 1.31,
+     "own_half_passes": 170,
+     "opposition_half_passes": 159,
+     "long_balls_accurate": 16,
+     "long_balls_accurate_pct": 26,
+     "accurate_crosses": 5,
+     "accurate_crosses_pct": 38,
+     "player_throws": 25,
+     "matchstats.headers.tackles": 12,
+     "interceptions": 4,
+     "clearances": 39,
+     "duel_won": 55,
+     "ground_duels_won": 24,
+     "ground_duels_won_pct": 46,
+     "aerials_won": 31,
+     "aerials_won_pct": 53,
+     "dribbles_succeeded": 4,
+     "dribbles_succeeded_pct": 40,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     52,
+     48
+    ],
+    "h1": [
+     48,
+     52
+    ],
+    "h2": [
+     55,
+     45
+    ]
+   },
+   "events": [
+    {
+     "minute": 37,
+     "extra": null,
+     "team": "FCU",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Janik Haberer"
+    },
+    {
+     "minute": 39,
+     "extra": null,
+     "team": "M05",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Anthony Caci"
+    },
+    {
+     "minute": 45,
+     "extra": null,
+     "team": "M05",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Ransford Königsdörffer"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "team": "M05",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Danny da Costa",
+     "injured": true
+    },
+    {
+     "minute": 65,
+     "extra": null,
+     "team": "FCU",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Frederik Rønnow"
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "M05",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Phillip Tietz",
+     "injured": false
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "M05",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Benedict Hollerbach",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "FCU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Christopher Trimmel",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "FCU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Aljoscha Kemlein",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "M05",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Lee Jae-Sung",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "M05",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Paul Nebel",
+     "injured": false
+    },
+    {
+     "minute": 83,
+     "extra": 0,
+     "team": "FCU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Tim Skarke",
+     "injured": false
+    },
+    {
+     "minute": 83,
+     "extra": 0,
+     "team": "FCU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mekhi Gray",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": null,
+     "team": "M05",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Phillip Tietz"
+    },
+    {
+     "minute": 90,
+     "extra": 2,
+     "team": "M05",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Anthony Caci"
+    },
+    {
+     "minute": 90,
+     "extra": 3,
+     "team": "FCU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Marin Ljubičić",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 5,
+     "extra": null,
+     "team": "M05",
+     "player": "Fabio Gruber",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.025,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.2,
+     "y": 26.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 6,
+     "extra": null,
+     "team": "FCU",
+     "player": "Derrick Köhn",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.011,
+     "xgot": 0.052,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.8,
+     "y": 50.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 15,
+     "extra": null,
+     "team": "FCU",
+     "player": "Leopold Querfeld",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.047,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.5,
+     "y": 23.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "M05",
+     "player": "Nadiem Amiri",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.033,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 74.8,
+     "y": 42.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "M05",
+     "player": "Silvan Widmer",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.9,
+     "y": 47.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 35,
+     "extra": null,
+     "team": "M05",
+     "player": "Nadiem Amiri",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.022,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82,
+     "y": 35.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 36,
+     "extra": null,
+     "team": "FCU",
+     "player": "Kastriot Imeri",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.171,
+     "xgot": 0.721,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.9,
+     "y": 36,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "FCU",
+     "player": "Janik Haberer",
+     "type": "Goal",
+     "situation": "FromCorner",
+     "xg": 0.046,
+     "xgot": 0.399,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.6,
+     "y": 41.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 40,
+     "extra": null,
+     "team": "FCU",
+     "player": "András Schäfer",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76,
+     "y": 46.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 42,
+     "extra": null,
+     "team": "FCU",
+     "player": "Derrick Köhn",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.026,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.1,
+     "y": 41.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "FCU",
+     "player": "Leopold Querfeld",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.103,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.5,
+     "y": 33.5,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 0,
+     "team": "M05",
+     "player": "Ransford Königsdörffer",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.3,
+     "y": 46.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 2,
+     "team": "FCU",
+     "player": "Leopold Querfeld",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.074,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98,
+     "y": 37.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "team": "M05",
+     "player": "Ransford Königsdörffer",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.067,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.2,
+     "y": 30.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 50,
+     "extra": null,
+     "team": "FCU",
+     "player": "Jeong Woo-Yeong",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.113,
+     "xgot": 0.14,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.2,
+     "y": 40.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "FCU",
+     "player": "András Schäfer",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.5,
+     "y": 42.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "M05",
+     "player": "Benedict Hollerbach",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.065,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.3,
+     "y": 30.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "M05",
+     "player": "Silvan Widmer",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.06,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.8,
+     "y": 33.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "team": "M05",
+     "player": "Nadiem Amiri",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.14,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 26.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "team": "M05",
+     "player": "Stefan Posch",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.053,
+     "xgot": 0.595,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.7,
+     "y": 35.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "team": "M05",
+     "player": "Fabio Gruber",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.089,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.5,
+     "y": 30.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "team": "M05",
+     "player": "Benedict Hollerbach",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.127,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 30.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "M05",
+     "player": "Benedict Hollerbach",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.079,
+     "xgot": 0.042,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.2,
+     "y": 33,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "M05",
+     "player": "Phillip Tietz",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.041,
+     "xgot": 0.014,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.7,
+     "y": 29,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "team": "M05",
+     "player": "Phillip Tietz",
+     "type": "Goal",
+     "situation": "SetPiece",
+     "xg": 0.462,
+     "xgot": 0.866,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.4,
+     "y": 31.9,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "team": "M05",
+     "player": "Paul Nebel",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.074,
+     "xgot": 0.061,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.4,
+     "y": 25.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "M05",
+     "player": "Anthony Caci",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.227,
+     "xgot": 0.394,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.4,
+     "y": 31,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     -11
+    ],
+    [
+     3,
+     -11
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     73
+    ],
+    [
+     6,
+     60
+    ],
+    [
+     7,
+     49
+    ],
+    [
+     8,
+     -14
+    ],
+    [
+     9,
+     38
+    ],
+    [
+     10,
+     43
+    ],
+    [
+     11,
+     60
+    ],
+    [
+     12,
+     49
+    ],
+    [
+     13,
+     98
+    ],
+    [
+     14,
+     92
+    ],
+    [
+     15,
+     49
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     -3
+    ],
+    [
+     18,
+     16
+    ],
+    [
+     19,
+     0
+    ],
+    [
+     20,
+     -19
+    ],
+    [
+     21,
+     -33
+    ],
+    [
+     22,
+     -27
+    ],
+    [
+     23,
+     -38
+    ],
+    [
+     24,
+     -27
+    ],
+    [
+     25,
+     -27
+    ],
+    [
+     26,
+     -5
+    ],
+    [
+     27,
+     -5
+    ],
+    [
+     28,
+     -16
+    ],
+    [
+     29,
+     -11
+    ],
+    [
+     30,
+     -11
+    ],
+    [
+     31,
+     -8
+    ],
+    [
+     32,
+     -8
+    ],
+    [
+     33,
+     -8
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     35,
+     16
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     37,
+     -54
+    ],
+    [
+     38,
+     -76
+    ],
+    [
+     39,
+     -43
+    ],
+    [
+     40,
+     16
+    ],
+    [
+     41,
+     38
+    ],
+    [
+     42,
+     16
+    ],
+    [
+     43,
+     -3
+    ],
+    [
+     44,
+     -24
+    ],
+    [
+     45,
+     3
+    ],
+    [
+     45.5,
+     -24
+    ],
+    [
+     46,
+     24
+    ],
+    [
+     47,
+     14
+    ],
+    [
+     48,
+     24
+    ],
+    [
+     49,
+     -16
+    ],
+    [
+     50,
+     -81
+    ],
+    [
+     51,
+     -100
+    ],
+    [
+     52,
+     -76
+    ],
+    [
+     53,
+     3
+    ],
+    [
+     54,
+     35
+    ],
+    [
+     55,
+     -11
+    ],
+    [
+     56,
+     -11
+    ],
+    [
+     57,
+     0
+    ],
+    [
+     58,
+     35
+    ],
+    [
+     59,
+     14
+    ],
+    [
+     60,
+     -19
+    ],
+    [
+     61,
+     -41
+    ],
+    [
+     62,
+     -5
+    ],
+    [
+     63,
+     -3
+    ],
+    [
+     64,
+     3
+    ],
+    [
+     65,
+     -14
+    ],
+    [
+     66,
+     -16
+    ],
+    [
+     67,
+     -3
+    ],
+    [
+     68,
+     19
+    ],
+    [
+     69,
+     52
+    ],
+    [
+     70,
+     54
+    ],
+    [
+     71,
+     43
+    ],
+    [
+     72,
+     11
+    ],
+    [
+     73,
+     -68
+    ],
+    [
+     74,
+     -79
+    ],
+    [
+     75,
+     -43
+    ],
+    [
+     76,
+     41
+    ],
+    [
+     77,
+     100
+    ],
+    [
+     78,
+     100
+    ],
+    [
+     79,
+     100
+    ],
+    [
+     80,
+     30
+    ],
+    [
+     81,
+     -54
+    ],
+    [
+     82,
+     -49
+    ],
+    [
+     83,
+     -43
+    ],
+    [
+     84,
+     33
+    ],
+    [
+     85,
+     98
+    ],
+    [
+     86,
+     81
+    ],
+    [
+     87,
+     57
+    ],
+    [
+     88,
+     100
+    ],
+    [
+     89,
+     100
+    ],
+    [
+     90,
+     100
+    ],
+    [
+     90.5,
+     72
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "M05": {
+     "team": "M05",
+     "formation": "3-5-2",
+     "coach": "Urs Fischer",
+     "xi": [
+      {
+       "name": "Robin Zentner",
+       "shirt": 27,
+       "pos": "G"
+      },
+      {
+       "name": "Stefan Posch",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Fabio Gruber",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Kacper Potulski",
+       "shirt": 48,
+       "pos": "D"
+      },
+      {
+       "name": "Anthony Caci",
+       "shirt": 19,
+       "pos": "M"
+      },
+      {
+       "name": "Kaishu Sano",
+       "shirt": 6,
+       "pos": "M"
+      },
+      {
+       "name": "Eric Martel",
+       "shirt": 5,
+       "pos": "M"
+      },
+      {
+       "name": "Nadiem Amiri",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Silvan Widmer",
+       "shirt": 30,
+       "pos": "M"
+      },
+      {
+       "name": "Sheraldo Becker",
+       "shirt": 23,
+       "pos": "F"
+      },
+      {
+       "name": "Ransford Königsdörffer",
+       "shirt": 11,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Danny da Costa",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Benedict Hollerbach",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Phillip Tietz",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Lee Jae-Sung",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Paul Nebel",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Alexander Schwolow",
+       "shirt": 1,
+       "pos": "?"
+      },
+      {
+       "name": "Rael Nakuzola",
+       "shirt": 47,
+       "pos": "?"
+      },
+      {
+       "name": "Sota Kawasaki",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Lennard Maloney",
+       "shirt": 15,
+       "pos": "?"
+      }
+     ]
+    },
+    "FCU": {
+     "team": "FCU",
+     "formation": "4-4-2",
+     "coach": "Mauro Lustrinelli",
+     "xi": [
+      {
+       "name": "Frederik Rønnow",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Janik Haberer",
+       "shirt": 19,
+       "pos": "D"
+      },
+      {
+       "name": "Leopold Querfeld",
+       "shirt": 14,
+       "pos": "D"
+      },
+      {
+       "name": "Marvin Friedrich",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Derrick Köhn",
+       "shirt": 17,
+       "pos": "D"
+      },
+      {
+       "name": "Kastriot Imeri",
+       "shirt": 30,
+       "pos": "M"
+      },
+      {
+       "name": "Michel Aebischer",
+       "shirt": 20,
+       "pos": "M"
+      },
+      {
+       "name": "András Schäfer",
+       "shirt": 13,
+       "pos": "M"
+      },
+      {
+       "name": "Jeong Woo-Yeong",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Oliver Burke",
+       "shirt": 7,
+       "pos": "F"
+      },
+      {
+       "name": "Andrej Ilić",
+       "shirt": 23,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Christopher Trimmel",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Aljoscha Kemlein",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Tim Skarke",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Mekhi Gray",
+       "shirt": 32,
+       "pos": "?"
+      },
+      {
+       "name": "Marin Ljubičić",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Matheo Raab",
+       "shirt": 31,
+       "pos": "?"
+      },
+      {
+       "name": "Tom Rothe",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Emmanuel Latte Lath",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Linus Güther",
+       "shirt": 49,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 26,
+      "center": 32,
+      "right": 42
+     },
+     "firstHalf": {
+      "left": 32,
+      "center": 26,
+      "right": 42
+     },
+     "secondHalf": {
+      "left": 22,
+      "center": 37,
+      "right": 41
+     }
+    },
+    "away": {
+     "total": {
+      "left": 47,
+      "center": 26,
+      "right": 27
+     },
+     "firstHalf": {
+      "left": 49,
+      "center": 22,
+      "right": 29
+     },
+     "secondHalf": {
+      "left": 46,
+      "center": 29,
+      "right": 25
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 3,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:37.424Z",
+   "heat": null
+  },
+  "SCP|S04": {
+   "key": "SCP|S04",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5881239",
+   "home": "SCP",
+   "away": "S04",
+   "score": [
+    8,
+    1
+   ],
+   "providerScore": [
+    8,
+    1
+   ],
+   "teamStats": {
+    "SCP": {
+     "possession": 56,
+     "shots": 24,
+     "shotsOn": 11,
+     "shotsOff": 8,
+     "blockedShots": 5,
+     "blocksMade": 4,
+     "corners": 2,
+     "offsides": 5,
+     "fouls": 7,
+     "saves": 2,
+     "passes": 578,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 5.31
+    },
+    "S04": {
+     "possession": 44,
+     "shots": 8,
+     "shotsOn": 3,
+     "shotsOff": 1,
+     "blockedShots": 4,
+     "blocksMade": 5,
+     "corners": 3,
+     "offsides": 2,
+     "fouls": 8,
+     "saves": 3,
+     "passes": 447,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.23
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "SCP": {
+     "touches_opp_box": 36,
+     "big_chance": 9,
+     "big_chance_missed_title": 3,
+     "yellow_cards": 0,
+     "shots_woodwork": 1,
+     "shots_inside_box": 19,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 3.58,
+     "expected_goals_set_play": 0.94,
+     "expected_goals_non_penalty": 4.52,
+     "expected_goals_on_target": 6.28,
+     "own_half_passes": 308,
+     "opposition_half_passes": 181,
+     "long_balls_accurate": 58,
+     "long_balls_accurate_pct": 68,
+     "accurate_crosses": 3,
+     "accurate_crosses_pct": 21,
+     "player_throws": 14,
+     "matchstats.headers.tackles": 17,
+     "interceptions": 17,
+     "clearances": 23,
+     "duel_won": 49,
+     "ground_duels_won": 40,
+     "ground_duels_won_pct": 54,
+     "aerials_won": 9,
+     "aerials_won_pct": 35,
+     "dribbles_succeeded": 16,
+     "dribbles_succeeded_pct": 67,
+     "red_cards": 0
+    },
+    "S04": {
+     "touches_opp_box": 14,
+     "big_chance": 3,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 7,
+     "shots_outside_box": 1,
+     "expected_goals_open_play": 0.92,
+     "expected_goals_set_play": 0.3,
+     "expected_goals_non_penalty": 1.23,
+     "expected_goals_on_target": 1.81,
+     "own_half_passes": 218,
+     "opposition_half_passes": 117,
+     "long_balls_accurate": 22,
+     "long_balls_accurate_pct": 37,
+     "accurate_crosses": 2,
+     "accurate_crosses_pct": 25,
+     "player_throws": 36,
+     "matchstats.headers.tackles": 15,
+     "interceptions": 8,
+     "clearances": 21,
+     "duel_won": 51,
+     "ground_duels_won": 34,
+     "ground_duels_won_pct": 46,
+     "aerials_won": 17,
+     "aerials_won_pct": 65,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 52,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     56,
+     44
+    ],
+    "h1": [
+     52,
+     48
+    ],
+    "h2": [
+     62,
+     38
+    ]
+   },
+   "events": [
+    {
+     "minute": 20,
+     "extra": 0,
+     "team": "S04",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mertcan Ayhan",
+     "injured": true
+    },
+    {
+     "minute": 21,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Jano ter Horst"
+    },
+    {
+     "minute": 39,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "team": "S04",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Loris Karius"
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Steffen Tigges"
+    },
+    {
+     "minute": 57,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Stefano Marino"
+    },
+    {
+     "minute": 59,
+     "extra": 0,
+     "team": "SCP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Deniz Zeitler",
+     "injured": false
+    },
+    {
+     "minute": 59,
+     "extra": 0,
+     "team": "SCP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Gabriel Vidović",
+     "injured": false
+    },
+    {
+     "minute": 59,
+     "extra": null,
+     "team": "S04",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Adil Aouchiche"
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "S04",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Hwang Hee-Chan",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "S04",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Moussa Sylla",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Deniz Zeitler"
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "S04",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Satoshi Tanaka",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "S04",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Robin Gosens",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "SCP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Felix Götze",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "SCP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jonah Sticker",
+     "injured": false
+    },
+    {
+     "minute": 81,
+     "extra": 0,
+     "team": "SCP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Sven Michel",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": null,
+     "team": "S04",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Mertcan Ayhan"
+    },
+    {
+     "minute": 85,
+     "extra": null,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Gabriel Vidović"
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "team": "SCP",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Felix Götze"
+    }
+   ],
+   "shots": [
+    {
+     "min": 2,
+     "extra": null,
+     "team": "S04",
+     "player": "Chukwubuike Adamu",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.312,
+     "xgot": 0.228,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.9,
+     "y": 33.5,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 2,
+     "extra": null,
+     "team": "S04",
+     "player": "Edin Džeko",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87,
+     "y": 46.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "SCP",
+     "player": "Tjark Scheller",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.049,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.8,
+     "y": 37.3,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "SCP",
+     "player": "Jano ter Horst",
+     "type": "Goal",
+     "situation": "SetPiece",
+     "xg": 0.746,
+     "xgot": 0.846,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.7,
+     "y": 32.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 33,
+     "extra": null,
+     "team": "S04",
+     "player": "Hasan Kuruçay",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.096,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 35.4,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "SCP",
+     "player": "Stefano Marino",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.048,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.4,
+     "y": 27.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "SCP",
+     "player": "Ruben Müller",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.047,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 39.3,
+     "y": 22,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 39,
+     "extra": null,
+     "team": "SCP",
+     "player": "Stefano Marino",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.055,
+     "xgot": 0.689,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 23.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 44,
+     "extra": null,
+     "team": "SCP",
+     "player": "Ruben Müller",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.032,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.1,
+     "y": 22.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "SCP",
+     "player": "Ruben Müller",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.8,
+     "y": 29.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 3,
+     "team": "S04",
+     "player": "Edin Džeko",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.143,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 43.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 4,
+     "team": "SCP",
+     "player": "Stefano Marino",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.661,
+     "xgot": 0.861,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.4,
+     "y": 32.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "S04",
+     "player": "Edin Džeko",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.275,
+     "xgot": 0.911,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.9,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "S04",
+     "player": "Kenan Karaman",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.067,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.7,
+     "y": 29.9,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "S04",
+     "player": "Mertcan Ayhan",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.142,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.9,
+     "y": 29.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "team": "SCP",
+     "player": "Steffen Tigges",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.48,
+     "xgot": 0.617,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.3,
+     "y": 43.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "SCP",
+     "player": "Stefano Marino",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.665,
+     "xgot": 0.27,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.5,
+     "y": 35.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "S04",
+     "player": "Adil Aouchiche",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.16,
+     "xgot": 0.67,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 43.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "SCP",
+     "player": "Deniz Zeitler",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102,
+     "y": 48.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "SCP",
+     "player": "Raphael Obermair",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.033,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 44,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "SCP",
+     "player": "Gabriel Vidović",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.239,
+     "xgot": 0.354,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.5,
+     "y": 30.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "SCP",
+     "player": "Laurin Curda",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.103,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101,
+     "y": 27.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "team": "SCP",
+     "player": "Deniz Zeitler",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.099,
+     "xgot": 0.34,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83,
+     "y": 31.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "team": "SCP",
+     "player": "Jonah Sticker",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.321,
+     "xgot": 0.482,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.8,
+     "y": 39.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "SCP",
+     "player": "Tjark Scheller",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.079,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.6,
+     "y": 33.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "team": "SCP",
+     "player": "Gabriel Vidović",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.809,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "team": "SCP",
+     "player": "Deniz Zeitler",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.7,
+     "y": 47.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 0,
+     "team": "SCP",
+     "player": "Deniz Zeitler",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.529,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.1,
+     "y": 29.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 3,
+     "team": "SCP",
+     "player": "Laurin Curda",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.032,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.5,
+     "y": 21.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "SCP",
+     "player": "Laurin Curda",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.037,
+     "xgot": 0.149,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.6,
+     "y": 19.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "SCP",
+     "player": "Gabriel Vidović",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.104,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98,
+     "y": 26.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "SCP",
+     "player": "Felix Götze",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.115,
+     "xgot": 0.863,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.8,
+     "y": 30.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -8
+    ],
+    [
+     2,
+     -73
+    ],
+    [
+     3,
+     -68
+    ],
+    [
+     4,
+     -60
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     16
+    ],
+    [
+     7,
+     33
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     16
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     14,
+     0
+    ],
+    [
+     15,
+     27
+    ],
+    [
+     16,
+     8
+    ],
+    [
+     17,
+     30
+    ],
+    [
+     18,
+     3
+    ],
+    [
+     19,
+     33
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     21,
+     52
+    ],
+    [
+     22,
+     24
+    ],
+    [
+     23,
+     14
+    ],
+    [
+     24,
+     -11
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     26,
+     79
+    ],
+    [
+     27,
+     62
+    ],
+    [
+     28,
+     38
+    ],
+    [
+     29,
+     -22
+    ],
+    [
+     30,
+     -5
+    ],
+    [
+     31,
+     -3
+    ],
+    [
+     32,
+     -16
+    ],
+    [
+     33,
+     -65
+    ],
+    [
+     34,
+     -16
+    ],
+    [
+     35,
+     8
+    ],
+    [
+     36,
+     57
+    ],
+    [
+     37,
+     8
+    ],
+    [
+     38,
+     -5
+    ],
+    [
+     39,
+     16
+    ],
+    [
+     40,
+     16
+    ],
+    [
+     41,
+     19
+    ],
+    [
+     42,
+     -14
+    ],
+    [
+     43,
+     -19
+    ],
+    [
+     44,
+     24
+    ],
+    [
+     45,
+     33
+    ],
+    [
+     45.5,
+     31
+    ],
+    [
+     46,
+     -16
+    ],
+    [
+     47,
+     -16
+    ],
+    [
+     48,
+     -92
+    ],
+    [
+     49,
+     -71
+    ],
+    [
+     50,
+     -71
+    ],
+    [
+     51,
+     -5
+    ],
+    [
+     52,
+     -11
+    ],
+    [
+     53,
+     -27
+    ],
+    [
+     54,
+     -87
+    ],
+    [
+     55,
+     -71
+    ],
+    [
+     56,
+     -54
+    ],
+    [
+     57,
+     49
+    ],
+    [
+     58,
+     33
+    ],
+    [
+     59,
+     11
+    ],
+    [
+     60,
+     -22
+    ],
+    [
+     61,
+     11
+    ],
+    [
+     62,
+     14
+    ],
+    [
+     63,
+     30
+    ],
+    [
+     64,
+     -8
+    ],
+    [
+     65,
+     22
+    ],
+    [
+     66,
+     16
+    ],
+    [
+     67,
+     100
+    ],
+    [
+     68,
+     100
+    ],
+    [
+     69,
+     100
+    ],
+    [
+     70,
+     16
+    ],
+    [
+     71,
+     19
+    ],
+    [
+     72,
+     41
+    ],
+    [
+     73,
+     43
+    ],
+    [
+     74,
+     41
+    ],
+    [
+     75,
+     8
+    ],
+    [
+     76,
+     0
+    ],
+    [
+     77,
+     54
+    ],
+    [
+     78,
+     54
+    ],
+    [
+     79,
+     60
+    ],
+    [
+     80,
+     -16
+    ],
+    [
+     81,
+     -16
+    ],
+    [
+     82,
+     33
+    ],
+    [
+     83,
+     54
+    ],
+    [
+     84,
+     54
+    ],
+    [
+     85,
+     0
+    ],
+    [
+     86,
+     -5
+    ],
+    [
+     87,
+     11
+    ],
+    [
+     88,
+     19
+    ],
+    [
+     89,
+     19
+    ],
+    [
+     90,
+     100
+    ],
+    [
+     90.5,
+     60
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "SCP": {
+     "team": "SCP",
+     "formation": "3-4-2-1",
+     "coach": "Ralf Kettemann",
+     "xi": [
+      {
+       "name": "Nahuel Noll",
+       "shirt": 15,
+       "pos": "G"
+      },
+      {
+       "name": "Jano ter Horst",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Tjark Scheller",
+       "shirt": 25,
+       "pos": "D"
+      },
+      {
+       "name": "Mattes Hansen",
+       "shirt": 22,
+       "pos": "D"
+      },
+      {
+       "name": "Laurin Curda",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Santiago Castañeda",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Tom Baack",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Raphael Obermair",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Ruben Müller",
+       "shirt": 2,
+       "pos": "M"
+      },
+      {
+       "name": "Stefano Marino",
+       "shirt": 30,
+       "pos": "M"
+      },
+      {
+       "name": "Steffen Tigges",
+       "shirt": 27,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Deniz Zeitler",
+       "shirt": 38,
+       "pos": "?"
+      },
+      {
+       "name": "Gabriel Vidović",
+       "shirt": 40,
+       "pos": "?"
+      },
+      {
+       "name": "Jonah Sticker",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Felix Götze",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Sven Michel",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Markus Schubert",
+       "shirt": 1,
+       "pos": "?"
+      },
+      {
+       "name": "Niklas Mohr",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Rayan Philippe",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Marvin Pieringer",
+       "shirt": 18,
+       "pos": "?"
+      }
+     ]
+    },
+    "S04": {
+     "team": "S04",
+     "formation": "4-3-2-1",
+     "coach": "Miron Muslić",
+     "xi": [
+      {
+       "name": "Loris Karius",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Junior Dina Ebimbe",
+       "shirt": 29,
+       "pos": "D"
+      },
+      {
+       "name": "Nikola Katić",
+       "shirt": 25,
+       "pos": "D"
+      },
+      {
+       "name": "Hasan Kuruçay",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Vitalie Becker",
+       "shirt": 33,
+       "pos": "D"
+      },
+      {
+       "name": "Soufian El-Faouzi",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Dejan Ljubičić",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Adil Aouchiche",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Chukwubuike Adamu",
+       "shirt": 20,
+       "pos": "M"
+      },
+      {
+       "name": "Kenan Karaman",
+       "shirt": 19,
+       "pos": "M"
+      },
+      {
+       "name": "Edin Džeko",
+       "shirt": 10,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Mertcan Ayhan",
+       "shirt": 43,
+       "pos": "?"
+      },
+      {
+       "name": "Moussa Sylla",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Hwang Hee-Chan",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Robin Gosens",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Satoshi Tanaka",
+       "shirt": 13,
+       "pos": "?"
+      },
+      {
+       "name": "Kevin Müller",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "Adrian Gantenbein",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Janik Bachmann",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Finn Porath",
+       "shirt": 27,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 38,
+      "center": 26,
+      "right": 36
+     },
+     "firstHalf": {
+      "left": 33,
+      "center": 21,
+      "right": 46
+     },
+     "secondHalf": {
+      "left": 44,
+      "center": 30,
+      "right": 26
+     }
+    },
+    "away": {
+     "total": {
+      "left": 37,
+      "center": 27,
+      "right": 36
+     },
+     "firstHalf": {
+      "left": 38,
+      "center": 31,
+      "right": 31
+     },
+     "secondHalf": {
+      "left": 36,
+      "center": 24,
+      "right": 40
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 9,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:38.050Z",
+   "heat": null
   }
  },
  "attempts": {},
- "updatedAt": "2026-11-28T06:46:23.153Z",
+ "updatedAt": "2026-11-28T19:43:38.050Z",
  "deferred": {}
 }

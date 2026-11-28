@@ -148284,16 +148284,1567 @@
    "extractVersion": 2,
    "fetchedAt": "2026-11-23T06:17:30.527Z",
    "heat": null
+  },
+  "BST|PFC": {
+   "key": "BST|PFC",
+   "season": "2026-27",
+   "date": "2026-11-27",
+   "matchId": "5803002",
+   "home": "BST",
+   "away": "PFC",
+   "score": [
+    1,
+    0
+   ],
+   "providerScore": [
+    1,
+    0
+   ],
+   "teamStats": {
+    "BST": {
+     "possession": 34,
+     "shots": 17,
+     "shotsOn": 3,
+     "shotsOff": 10,
+     "blockedShots": 4,
+     "blocksMade": 1,
+     "corners": 3,
+     "offsides": 1,
+     "fouls": 9,
+     "saves": 8,
+     "passes": 339,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.31
+    },
+    "PFC": {
+     "possession": 66,
+     "shots": 18,
+     "shotsOn": 8,
+     "shotsOff": 9,
+     "blockedShots": 1,
+     "blocksMade": 4,
+     "corners": 5,
+     "offsides": 4,
+     "fouls": 14,
+     "saves": 2,
+     "passes": 686,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.96
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "BST": {
+     "touches_opp_box": 20,
+     "big_chance": 4,
+     "big_chance_missed_title": 4,
+     "yellow_cards": 2,
+     "shots_woodwork": 1,
+     "shots_inside_box": 13,
+     "shots_outside_box": 4,
+     "expected_goals_open_play": 2.13,
+     "expected_goals_set_play": 0.19,
+     "expected_goals_non_penalty": 2.31,
+     "expected_goals_on_target": 1.29,
+     "own_half_passes": 173,
+     "opposition_half_passes": 83,
+     "long_balls_accurate": 22,
+     "long_balls_accurate_pct": 31,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 29,
+     "player_throws": 16,
+     "matchstats.headers.tackles": 23,
+     "interceptions": 20,
+     "clearances": 21,
+     "duel_won": 52,
+     "ground_duels_won": 39,
+     "ground_duels_won_pct": 52,
+     "aerials_won": 13,
+     "aerials_won_pct": 46,
+     "dribbles_succeeded": 3,
+     "dribbles_succeeded_pct": 21,
+     "red_cards": 0
+    },
+    "PFC": {
+     "touches_opp_box": 25,
+     "big_chance": 4,
+     "big_chance_missed_title": 4,
+     "yellow_cards": 3,
+     "shots_woodwork": 1,
+     "shots_inside_box": 13,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 1.09,
+     "expected_goals_set_play": 0.86,
+     "expected_goals_non_penalty": 1.96,
+     "expected_goals_on_target": 1.11,
+     "own_half_passes": 363,
+     "opposition_half_passes": 252,
+     "long_balls_accurate": 22,
+     "long_balls_accurate_pct": 59,
+     "accurate_crosses": 7,
+     "accurate_crosses_pct": 35,
+     "player_throws": 23,
+     "matchstats.headers.tackles": 19,
+     "interceptions": 7,
+     "clearances": 16,
+     "duel_won": 51,
+     "ground_duels_won": 36,
+     "ground_duels_won_pct": 48,
+     "aerials_won": 15,
+     "aerials_won_pct": 54,
+     "dribbles_succeeded": 8,
+     "dribbles_succeeded_pct": 36,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     34,
+     66
+    ],
+    "h1": [
+     39,
+     61
+    ],
+    "h2": [
+     29,
+     71
+    ]
+   },
+   "events": [
+    {
+     "minute": 2,
+     "extra": null,
+     "team": "PFC",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Pierre Lees-Melou"
+    },
+    {
+     "minute": 21,
+     "extra": null,
+     "team": "BST",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Luck Zogbé"
+    },
+    {
+     "minute": 30,
+     "extra": null,
+     "team": "BST",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Lucas Tousart"
+    },
+    {
+     "minute": 36,
+     "extra": null,
+     "team": "PFC",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Luca Koleosho"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "PFC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ilan Kebbal",
+     "injured": false
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "PFC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Rudy Matondo",
+     "injured": false
+    },
+    {
+     "minute": 60,
+     "extra": null,
+     "team": "PFC",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Ilan Kebbal"
+    },
+    {
+     "minute": 63,
+     "extra": 0,
+     "team": "BST",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Giovani Versini",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "PFC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Patrick Zabi",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "BST",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mama Baldé",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "BST",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Mamady Diambou",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": null,
+     "team": "BST",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Egil Selvik"
+    },
+    {
+     "minute": 80,
+     "extra": 0,
+     "team": "PFC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Otávio",
+     "injured": false
+    },
+    {
+     "minute": 80,
+     "extra": 0,
+     "team": "PFC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jonathan Ikoné",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 2,
+     "extra": null,
+     "team": "BST",
+     "player": "Gautier Lloris",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.075,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 37.7,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 12,
+     "extra": null,
+     "team": "PFC",
+     "player": "Moses Simon",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.4,
+     "y": 49.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 13,
+     "extra": null,
+     "team": "PFC",
+     "player": "Pablo Pagis",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.056,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.7,
+     "y": 36.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 20,
+     "extra": null,
+     "team": "BST",
+     "player": "Ludovic Ajorque",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.308,
+     "xgot": 0.266,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.1,
+     "y": 38.5,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 20,
+     "extra": null,
+     "team": "BST",
+     "player": "Joris Chotard",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.014,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 73.7,
+     "y": 26.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "BST",
+     "player": "Ludovic Ajorque",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.099,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.2,
+     "y": 39.4,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "BST",
+     "player": "Kamory Doumbia",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.744,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.2,
+     "y": 34.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "BST",
+     "player": "Luck Zogbé",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.11,
+     "xgot": 0.742,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 29.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "BST",
+     "player": "Noah Edjouma",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.008,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 50.5,
+     "y": 17.4,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 26,
+     "extra": null,
+     "team": "PFC",
+     "player": "Lassine Sinayoko",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.066,
+     "xgot": 0.265,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.9,
+     "y": 35.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 27,
+     "extra": null,
+     "team": "PFC",
+     "player": "Moses Simon",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.125,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.1,
+     "y": 23.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 29,
+     "extra": null,
+     "team": "BST",
+     "player": "Ludovic Ajorque",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.09,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95,
+     "y": 43.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 29,
+     "extra": null,
+     "team": "BST",
+     "player": "Pathé Mboup",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.022,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.4,
+     "y": 50.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "BST",
+     "player": "Kamory Doumbia",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.137,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.6,
+     "y": 36.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "PFC",
+     "player": "Luca Koleosho",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.06,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.2,
+     "y": 26.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "BST",
+     "player": "Joris Chotard",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.019,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77,
+     "y": 31.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "PFC",
+     "player": "Luca Koleosho",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.022,
+     "xgot": 0.04,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.4,
+     "y": 42.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "PFC",
+     "player": "Moses Simon",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.031,
+     "xgot": 0.063,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93,
+     "y": 18.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "BST",
+     "player": "Noah Edjouma",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.066,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.8,
+     "y": 26.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "team": "PFC",
+     "player": "Lassine Sinayoko",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.111,
+     "xgot": 0.104,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 33.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "team": "PFC",
+     "player": "Rudy Matondo",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.445,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 34.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 49,
+     "extra": null,
+     "team": "BST",
+     "player": "Pathé Mboup",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.057,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.6,
+     "y": 46.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "PFC",
+     "player": "Luca Koleosho",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0.182,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.6,
+     "y": 46,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 53,
+     "extra": null,
+     "team": "PFC",
+     "player": "Pierre Lees-Melou",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.04,
+     "xgot": 0.378,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 88.8,
+     "y": 41.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "team": "PFC",
+     "player": "Pablo Pagis",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.036,
+     "xgot": 0.086,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.2,
+     "y": 45.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "BST",
+     "player": "Pathé Mboup",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.559,
+     "xgot": 0.281,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.4,
+     "y": 33.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "team": "PFC",
+     "player": "Lassine Sinayoko",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0.019,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.8,
+     "y": 49,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "team": "BST",
+     "player": "Mama Baldé",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.016,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.3,
+     "y": 37.2,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "BST",
+     "player": "Mamady Diambou",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.2,
+     "y": 30.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "team": "PFC",
+     "player": "Patrick Zabi",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.2,
+     "y": 49.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "team": "BST",
+     "player": "Mama Baldé",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.024,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.2,
+     "y": 43.7,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "team": "PFC",
+     "player": "Ilan Kebbal",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.203,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.2,
+     "y": 37.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 0,
+     "team": "PFC",
+     "player": "Ilan Kebbal",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.05,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 88.3,
+     "y": 35,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "PFC",
+     "player": "Kevin Trapp",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.077,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.8,
+     "y": 29.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "PFC",
+     "player": "Rudy Matondo",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.612,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.4,
+     "y": 37.4,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -5
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     3,
+     60
+    ],
+    [
+     4,
+     71
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     6,
+     -19
+    ],
+    [
+     7,
+     -8
+    ],
+    [
+     8,
+     -30
+    ],
+    [
+     9,
+     -5
+    ],
+    [
+     10,
+     -19
+    ],
+    [
+     11,
+     -8
+    ],
+    [
+     12,
+     -19
+    ],
+    [
+     13,
+     -35
+    ],
+    [
+     14,
+     -35
+    ],
+    [
+     15,
+     -24
+    ],
+    [
+     16,
+     0
+    ],
+    [
+     17,
+     0
+    ],
+    [
+     18,
+     22
+    ],
+    [
+     19,
+     11
+    ],
+    [
+     20,
+     54
+    ],
+    [
+     21,
+     100
+    ],
+    [
+     22,
+     100
+    ],
+    [
+     23,
+     98
+    ],
+    [
+     24,
+     -24
+    ],
+    [
+     25,
+     -22
+    ],
+    [
+     26,
+     -38
+    ],
+    [
+     27,
+     -54
+    ],
+    [
+     28,
+     -65
+    ],
+    [
+     29,
+     -11
+    ],
+    [
+     30,
+     -5
+    ],
+    [
+     31,
+     -33
+    ],
+    [
+     32,
+     -54
+    ],
+    [
+     33,
+     -38
+    ],
+    [
+     34,
+     -27
+    ],
+    [
+     35,
+     -27
+    ],
+    [
+     36,
+     -100
+    ],
+    [
+     37,
+     -84
+    ],
+    [
+     38,
+     -90
+    ],
+    [
+     39,
+     -16
+    ],
+    [
+     40,
+     -11
+    ],
+    [
+     41,
+     -8
+    ],
+    [
+     42,
+     -41
+    ],
+    [
+     43,
+     -41
+    ],
+    [
+     44,
+     -38
+    ],
+    [
+     45,
+     -5
+    ],
+    [
+     45.5,
+     16
+    ],
+    [
+     46,
+     -81
+    ],
+    [
+     47,
+     -100
+    ],
+    [
+     48,
+     -100
+    ],
+    [
+     49,
+     -30
+    ],
+    [
+     50,
+     -35
+    ],
+    [
+     51,
+     -35
+    ],
+    [
+     52,
+     -62
+    ],
+    [
+     53,
+     -46
+    ],
+    [
+     54,
+     -52
+    ],
+    [
+     55,
+     -33
+    ],
+    [
+     56,
+     -19
+    ],
+    [
+     57,
+     -3
+    ],
+    [
+     58,
+     3
+    ],
+    [
+     59,
+     49
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     61,
+     14
+    ],
+    [
+     62,
+     -52
+    ],
+    [
+     63,
+     -19
+    ],
+    [
+     64,
+     -27
+    ],
+    [
+     65,
+     -5
+    ],
+    [
+     66,
+     -11
+    ],
+    [
+     67,
+     -5
+    ],
+    [
+     68,
+     0
+    ],
+    [
+     69,
+     -22
+    ],
+    [
+     70,
+     -27
+    ],
+    [
+     71,
+     -49
+    ],
+    [
+     72,
+     -41
+    ],
+    [
+     73,
+     -35
+    ],
+    [
+     74,
+     -19
+    ],
+    [
+     75,
+     -5
+    ],
+    [
+     76,
+     5
+    ],
+    [
+     77,
+     11
+    ],
+    [
+     78,
+     22
+    ],
+    [
+     79,
+     11
+    ],
+    [
+     80,
+     5
+    ],
+    [
+     81,
+     22
+    ],
+    [
+     82,
+     22
+    ],
+    [
+     83,
+     -5
+    ],
+    [
+     84,
+     -16
+    ],
+    [
+     85,
+     -22
+    ],
+    [
+     86,
+     19
+    ],
+    [
+     87,
+     -24
+    ],
+    [
+     88,
+     -24
+    ],
+    [
+     89,
+     -49
+    ],
+    [
+     90,
+     -38
+    ],
+    [
+     90.5,
+     -28
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "BST": {
+     "team": "BST",
+     "formation": "4-2-3-1",
+     "coach": "Julien Lachuer",
+     "xi": [
+      {
+       "name": "Egil Selvik",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Luck Zogbé",
+       "shirt": 20,
+       "pos": "D"
+      },
+      {
+       "name": "Lucas Tousart",
+       "shirt": 29,
+       "pos": "D"
+      },
+      {
+       "name": "Gautier Lloris",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Bradley Locko",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Joris Chotard",
+       "shirt": 13,
+       "pos": "?"
+      },
+      {
+       "name": "Hugo Magnetti",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Noah Edjouma",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Kamory Doumbia",
+       "shirt": 23,
+       "pos": "M"
+      },
+      {
+       "name": "Pathé Mboup",
+       "shirt": 9,
+       "pos": "M"
+      },
+      {
+       "name": "Ludovic Ajorque",
+       "shirt": 19,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Giovani Versini",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Mamady Diambou",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Mama Baldé",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Mathieu Patouillet",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Justin Bourgault",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Kenny Lala",
+       "shirt": 70,
+       "pos": "?"
+      },
+      {
+       "name": "Joseph Boende",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Ibrahim Kanté",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Djylian N'Guessan",
+       "shirt": 39,
+       "pos": "?"
+      }
+     ]
+    },
+    "PFC": {
+     "team": "PFC",
+     "formation": "4-2-3-1",
+     "coach": "Liam Rosenior",
+     "xi": [
+      {
+       "name": "Kevin Trapp",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Adama Camara",
+       "shirt": 17,
+       "pos": "D"
+      },
+      {
+       "name": "Samir Chergui",
+       "shirt": 31,
+       "pos": "D"
+      },
+      {
+       "name": "Diego Coppola",
+       "shirt": 42,
+       "pos": "D"
+      },
+      {
+       "name": "Hamari Traoré",
+       "shirt": 14,
+       "pos": "D"
+      },
+      {
+       "name": "Maxime Lopez",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Pierre Lees-Melou",
+       "shirt": 33,
+       "pos": "?"
+      },
+      {
+       "name": "Luca Koleosho",
+       "shirt": 15,
+       "pos": "M"
+      },
+      {
+       "name": "Pablo Pagis",
+       "shirt": 7,
+       "pos": "M"
+      },
+      {
+       "name": "Moses Simon",
+       "shirt": 27,
+       "pos": "M"
+      },
+      {
+       "name": "Lassine Sinayoko",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Rudy Matondo",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Ilan Kebbal",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Patrick Zabi",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Otávio",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Jonathan Ikoné",
+       "shirt": 93,
+       "pos": "?"
+      },
+      {
+       "name": "Obed Nkambadio",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Mamadou Mbow",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Vincent Marchetti",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Jean-Philippe Krasso",
+       "shirt": 11,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 35,
+      "center": 24,
+      "right": 41
+     },
+     "firstHalf": {
+      "left": 39,
+      "center": 23,
+      "right": 38
+     },
+     "secondHalf": {
+      "left": 31,
+      "center": 26,
+      "right": 43
+     }
+    },
+    "away": {
+     "total": {
+      "left": 36,
+      "center": 28,
+      "right": 36
+     },
+     "firstHalf": {
+      "left": 41,
+      "center": 27,
+      "right": 32
+     },
+     "secondHalf": {
+      "left": 31,
+      "center": 29,
+      "right": 40
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 1,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-28T19:43:43.159Z",
+   "heat": null
   }
  },
  "attempts": {
   "PSG|LYO": {
-   "at": "2026-11-28T06:46:25.361Z",
+   "at": "2026-11-28T19:43:42.536Z",
    "reason": "日期不一致(FotMob 2026-10-26)",
    "matchId": "5802972",
    "label": "PSG–LYO"
   }
  },
- "updatedAt": "2026-11-28T06:46:25.361Z",
+ "updatedAt": "2026-11-28T19:43:43.161Z",
  "deferred": {}
 }
