@@ -149835,16 +149835,7557 @@
    "extractVersion": 2,
    "fetchedAt": "2026-11-28T19:43:43.159Z",
    "heat": null
+  },
+  "ANG|LEN": {
+   "key": "ANG|LEN",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5803000",
+   "home": "ANG",
+   "away": "LEN",
+   "score": [
+    2,
+    5
+   ],
+   "providerScore": [
+    2,
+    5
+   ],
+   "teamStats": {
+    "ANG": {
+     "possession": 41,
+     "shots": 11,
+     "shotsOn": 4,
+     "shotsOff": 5,
+     "blockedShots": 2,
+     "blocksMade": 7,
+     "corners": 3,
+     "offsides": 0,
+     "fouls": 10,
+     "saves": 3,
+     "passes": 417,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.03
+    },
+    "LEN": {
+     "possession": 59,
+     "shots": 22,
+     "shotsOn": 8,
+     "shotsOff": 7,
+     "blockedShots": 7,
+     "blocksMade": 2,
+     "corners": 2,
+     "offsides": 0,
+     "fouls": 14,
+     "saves": 2,
+     "passes": 609,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.69
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "ANG": {
+     "touches_opp_box": 18,
+     "big_chance": 2,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 1,
+     "shots_woodwork": 0,
+     "shots_inside_box": 8,
+     "shots_outside_box": 3,
+     "expected_goals_open_play": 0.93,
+     "expected_goals_set_play": 0.1,
+     "expected_goals_non_penalty": 1.03,
+     "expected_goals_on_target": 1.74,
+     "own_half_passes": 234,
+     "opposition_half_passes": 110,
+     "long_balls_accurate": 29,
+     "long_balls_accurate_pct": 45,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 21,
+     "player_throws": 14,
+     "matchstats.headers.tackles": 19,
+     "interceptions": 8,
+     "clearances": 22,
+     "duel_won": 46,
+     "ground_duels_won": 36,
+     "ground_duels_won_pct": 50,
+     "aerials_won": 10,
+     "aerials_won_pct": 48,
+     "dribbles_succeeded": 4,
+     "dribbles_succeeded_pct": 40,
+     "red_cards": 0
+    },
+    "LEN": {
+     "touches_opp_box": 37,
+     "big_chance": 3,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 1,
+     "shots_woodwork": 1,
+     "shots_inside_box": 11,
+     "shots_outside_box": 11,
+     "expected_goals_open_play": 1.4,
+     "expected_goals_set_play": 0.29,
+     "expected_goals_non_penalty": 1.69,
+     "expected_goals_on_target": 3.65,
+     "own_half_passes": 266,
+     "opposition_half_passes": 282,
+     "long_balls_accurate": 19,
+     "long_balls_accurate_pct": 58,
+     "accurate_crosses": 8,
+     "accurate_crosses_pct": 32,
+     "player_throws": 18,
+     "matchstats.headers.tackles": 14,
+     "interceptions": 6,
+     "clearances": 9,
+     "duel_won": 47,
+     "ground_duels_won": 36,
+     "ground_duels_won_pct": 50,
+     "aerials_won": 11,
+     "aerials_won_pct": 52,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 52,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     41,
+     59
+    ],
+    "h1": [
+     39,
+     61
+    ],
+    "h2": [
+     42,
+     58
+    ]
+   },
+   "events": [
+    {
+     "minute": 20,
+     "extra": null,
+     "team": "ANG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Amine El Ouazzani"
+    },
+    {
+     "minute": 40,
+     "extra": null,
+     "team": "LEN",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Amadou Haidara"
+    },
+    {
+     "minute": 43,
+     "extra": null,
+     "team": "LEN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Abdallah Sima"
+    },
+    {
+     "minute": 48,
+     "extra": null,
+     "team": "ANG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Amine El Ouazzani"
+    },
+    {
+     "minute": 53,
+     "extra": null,
+     "team": "ANG",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Haris Belkebla"
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LEN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Florian Sotoca",
+     "injured": false
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LEN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Yacine Titraoui",
+     "injured": true
+    },
+    {
+     "minute": 64,
+     "extra": null,
+     "team": "LEN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Abdallah Sima"
+    },
+    {
+     "minute": 70,
+     "extra": null,
+     "team": "LEN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Abdallah Sima"
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "ANG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Amine Sbaï",
+     "injured": false
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "LEN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ismaëlo Ganiou",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": null,
+     "team": "LEN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Abdallah Sima"
+    },
+    {
+     "minute": 81,
+     "extra": null,
+     "team": "LEN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Abdallah Sima"
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "ANG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Harouna Djibirin",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "ANG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Louis Mouton",
+     "injured": false
+    },
+    {
+     "minute": 83,
+     "extra": 0,
+     "team": "ANG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Carlens Arcus",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "LEN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Franjo Ivanović",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": 0,
+     "team": "LEN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Andrija Bulatović",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 0,
+     "team": "ANG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jim Allevinah",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 4,
+     "extra": null,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.032,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.4,
+     "y": 42.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 6,
+     "extra": null,
+     "team": "ANG",
+     "player": "Branco van den Boomen",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.6,
+     "y": 41.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 9,
+     "extra": null,
+     "team": "ANG",
+     "player": "Prosper Peter",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.023,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.3,
+     "y": 43.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 12,
+     "extra": null,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.092,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.2,
+     "y": 34.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "ANG",
+     "player": "Emmanuel Biumla",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.012,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.4,
+     "y": 21,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 20,
+     "extra": null,
+     "team": "ANG",
+     "player": "Amine El Ouazzani",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.032,
+     "xgot": 0.377,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 26.5,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 26,
+     "extra": null,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.064,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86,
+     "y": 34.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 30,
+     "extra": null,
+     "team": "ANG",
+     "player": "Prosper Peter",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.111,
+     "xgot": 0.17,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 37.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 33,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.056,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.3,
+     "y": 30.6,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.041,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.5,
+     "y": 36,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "LEN",
+     "player": "Florian Thauvin",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.016,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 74.5,
+     "y": 21.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 40,
+     "extra": null,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.039,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87,
+     "y": 33.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "LEN",
+     "player": "Amadou Haidara",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.039,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.7,
+     "y": 47,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.084,
+     "xgot": 0.444,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95,
+     "y": 43.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "ANG",
+     "player": "Prosper Peter",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.057,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 36.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 2,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0.009,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.8,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "ANG",
+     "player": "Prosper Peter",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.181,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 38.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "ANG",
+     "player": "Branco van den Boomen",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.229,
+     "xgot": 0.745,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.5,
+     "y": 29.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "ANG",
+     "player": "Amine El Ouazzani",
+     "type": "Goal",
+     "situation": "FromCorner",
+     "xg": 0.041,
+     "xgot": 0.443,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.7,
+     "y": 28.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "ANG",
+     "player": "Branco van den Boomen",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.13,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 42.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "LEN",
+     "player": "Florian Thauvin",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.043,
+     "xgot": 0.133,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.4,
+     "y": 48.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "LEN",
+     "player": "Jhoanner Chávez",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.7,
+     "y": 44.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 55,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Miss",
+     "situation": "SetPiece",
+     "xg": 0.096,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.8,
+     "y": 35.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "team": "LEN",
+     "player": "Mezian Mesloub",
+     "type": "AttemptSaved",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.051,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 88.7,
+     "y": 33.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 64,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.072,
+     "xgot": 0.302,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 26.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "LEN",
+     "player": "Matthieu Udol",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.075,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 41.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "LEN",
+     "player": "Samson Baidoo",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.075,
+     "xgot": 0.341,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 26.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "team": "LEN",
+     "player": "Amadou Haidara",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.4,
+     "y": 32.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.259,
+     "xgot": 0.931,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.7,
+     "y": 36.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.366,
+     "xgot": 0.793,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.4,
+     "y": 31.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "team": "ANG",
+     "player": "Amine El Ouazzani",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.194,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.9,
+     "y": 39,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "LEN",
+     "player": "Abdallah Sima",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.085,
+     "xgot": 0.692,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 39.5,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 4,
+     "team": "LEN",
+     "player": "Andrija Bulatović",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.044,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.5,
+     "y": 24.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -11
+    ],
+    [
+     2,
+     -33
+    ],
+    [
+     3,
+     -60
+    ],
+    [
+     4,
+     -57
+    ],
+    [
+     5,
+     -35
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     -5
+    ],
+    [
+     9,
+     -14
+    ],
+    [
+     10,
+     -14
+    ],
+    [
+     11,
+     -22
+    ],
+    [
+     12,
+     -30
+    ],
+    [
+     13,
+     -24
+    ],
+    [
+     14,
+     16
+    ],
+    [
+     15,
+     22
+    ],
+    [
+     16,
+     11
+    ],
+    [
+     17,
+     33
+    ],
+    [
+     18,
+     27
+    ],
+    [
+     19,
+     33
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     23,
+     -5
+    ],
+    [
+     24,
+     -5
+    ],
+    [
+     25,
+     -24
+    ],
+    [
+     26,
+     -46
+    ],
+    [
+     27,
+     -35
+    ],
+    [
+     28,
+     -5
+    ],
+    [
+     29,
+     5
+    ],
+    [
+     30,
+     71
+    ],
+    [
+     31,
+     49
+    ],
+    [
+     32,
+     27
+    ],
+    [
+     33,
+     -100
+    ],
+    [
+     34,
+     -98
+    ],
+    [
+     35,
+     -100
+    ],
+    [
+     36,
+     -38
+    ],
+    [
+     37,
+     -43
+    ],
+    [
+     38,
+     5
+    ],
+    [
+     39,
+     -5
+    ],
+    [
+     40,
+     5
+    ],
+    [
+     41,
+     0
+    ],
+    [
+     42,
+     -22
+    ],
+    [
+     43,
+     -33
+    ],
+    [
+     44,
+     -33
+    ],
+    [
+     45,
+     30
+    ],
+    [
+     45.5,
+     25
+    ],
+    [
+     46,
+     -11
+    ],
+    [
+     47,
+     68
+    ],
+    [
+     48,
+     87
+    ],
+    [
+     49,
+     98
+    ],
+    [
+     50,
+     -3
+    ],
+    [
+     51,
+     3
+    ],
+    [
+     52,
+     -3
+    ],
+    [
+     53,
+     14
+    ],
+    [
+     54,
+     -11
+    ],
+    [
+     55,
+     -41
+    ],
+    [
+     56,
+     -52
+    ],
+    [
+     57,
+     -79
+    ],
+    [
+     58,
+     -54
+    ],
+    [
+     59,
+     -49
+    ],
+    [
+     60,
+     -33
+    ],
+    [
+     61,
+     -22
+    ],
+    [
+     62,
+     -11
+    ],
+    [
+     63,
+     -19
+    ],
+    [
+     64,
+     -73
+    ],
+    [
+     65,
+     -73
+    ],
+    [
+     66,
+     -54
+    ],
+    [
+     67,
+     -3
+    ],
+    [
+     68,
+     11
+    ],
+    [
+     69,
+     -27
+    ],
+    [
+     70,
+     -100
+    ],
+    [
+     71,
+     -100
+    ],
+    [
+     72,
+     -76
+    ],
+    [
+     73,
+     0
+    ],
+    [
+     74,
+     -5
+    ],
+    [
+     75,
+     -16
+    ],
+    [
+     76,
+     -92
+    ],
+    [
+     77,
+     -87
+    ],
+    [
+     78,
+     -76
+    ],
+    [
+     79,
+     49
+    ],
+    [
+     80,
+     71
+    ],
+    [
+     81,
+     -8
+    ],
+    [
+     82,
+     -57
+    ],
+    [
+     83,
+     -79
+    ],
+    [
+     84,
+     5
+    ],
+    [
+     85,
+     5
+    ],
+    [
+     86,
+     -22
+    ],
+    [
+     87,
+     -43
+    ],
+    [
+     88,
+     -54
+    ],
+    [
+     89,
+     -27
+    ],
+    [
+     90,
+     -11
+    ],
+    [
+     90.5,
+     22
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "ANG": {
+     "team": "ANG",
+     "formation": "5-3-2",
+     "coach": "Stéphane Gilli",
+     "xi": [
+      {
+       "name": "Anthony Lopes",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Emmanuel Biumla",
+       "shirt": 24,
+       "pos": "D"
+      },
+      {
+       "name": "Ousmane Camara",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Jordan Lefort",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Lilian Rao-Lisoa",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Joseph Kalulu",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Branco van den Boomen",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Haris Belkebla",
+       "shirt": 93,
+       "pos": "M"
+      },
+      {
+       "name": "Yassin Belkhdim",
+       "shirt": 14,
+       "pos": "M"
+      },
+      {
+       "name": "Amine El Ouazzani",
+       "shirt": 19,
+       "pos": "F"
+      },
+      {
+       "name": "Prosper Peter",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Amine Sbaï",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Louis Mouton",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Harouna Djibirin",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Carlens Arcus",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Jim Allevinah",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Oumar Pona",
+       "shirt": 40,
+       "pos": "?"
+      },
+      {
+       "name": "Marius Louër",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Maël Gernigon",
+       "shirt": 34,
+       "pos": "?"
+      },
+      {
+       "name": "Mamadou Diallo",
+       "shirt": 35,
+       "pos": "?"
+      }
+     ]
+    },
+    "LEN": {
+     "team": "LEN",
+     "formation": "3-4-2-1",
+     "coach": "Didier Digard",
+     "xi": [
+      {
+       "name": "Robin Risser",
+       "shirt": 40,
+       "pos": "G"
+      },
+      {
+       "name": "Jean-Clair Todibo",
+       "shirt": 20,
+       "pos": "D"
+      },
+      {
+       "name": "Samson Baidoo",
+       "shirt": 6,
+       "pos": "D"
+      },
+      {
+       "name": "Jhoanner Chávez",
+       "shirt": 13,
+       "pos": "D"
+      },
+      {
+       "name": "Saud Abdulhamid",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Michaël Cuisance",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Amadou Haidara",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Matthieu Udol",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Florian Thauvin",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Mezian Mesloub",
+       "shirt": 38,
+       "pos": "M"
+      },
+      {
+       "name": "Abdallah Sima",
+       "shirt": 19,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Yacine Titraoui",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Florian Sotoca",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Ismaëlo Ganiou",
+       "shirt": 25,
+       "pos": "?"
+      },
+      {
+       "name": "Andrija Bulatović",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Franjo Ivanović",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Mathieu Gorgelin",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Jonathan Gradit",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Junior Kadile",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Michał Skóras",
+       "shirt": 22,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 48,
+      "center": 31,
+      "right": 21
+     },
+     "firstHalf": {
+      "left": 50,
+      "center": 32,
+      "right": 18
+     },
+     "secondHalf": {
+      "left": 47,
+      "center": 29,
+      "right": 24
+     }
+    },
+    "away": {
+     "total": {
+      "left": 36,
+      "center": 28,
+      "right": 36
+     },
+     "firstHalf": {
+      "left": 36,
+      "center": 27,
+      "right": 37
+     },
+     "secondHalf": {
+      "left": 37,
+      "center": 28,
+      "right": 35
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 7,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T06:06:40.134Z",
+   "heat": null
+  },
+  "HAV|STR": {
+   "key": "HAV|STR",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5803003",
+   "home": "HAV",
+   "away": "STR",
+   "score": [
+    1,
+    3
+   ],
+   "providerScore": [
+    1,
+    3
+   ],
+   "teamStats": {
+    "HAV": {
+     "possession": 34,
+     "shots": 10,
+     "shotsOn": 2,
+     "shotsOff": 7,
+     "blockedShots": 1,
+     "blocksMade": 7,
+     "corners": 5,
+     "offsides": 3,
+     "fouls": 12,
+     "saves": 10,
+     "passes": 311,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.75
+    },
+    "STR": {
+     "possession": 66,
+     "shots": 26,
+     "shotsOn": 14,
+     "shotsOff": 4,
+     "blockedShots": 8,
+     "blocksMade": 1,
+     "corners": 3,
+     "offsides": 6,
+     "fouls": 10,
+     "saves": 1,
+     "passes": 640,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 3.57
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "HAV": {
+     "touches_opp_box": 18,
+     "big_chance": 2,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 0,
+     "shots_woodwork": 0,
+     "shots_inside_box": 8,
+     "shots_outside_box": 2,
+     "expected_goals_open_play": 0.4,
+     "expected_goals_set_play": 0.35,
+     "expected_goals_non_penalty": 0.75,
+     "expected_goals_on_target": 0.28,
+     "own_half_passes": 166,
+     "opposition_half_passes": 91,
+     "long_balls_accurate": 15,
+     "long_balls_accurate_pct": 38,
+     "accurate_crosses": 6,
+     "accurate_crosses_pct": 26,
+     "player_throws": 10,
+     "matchstats.headers.tackles": 25,
+     "interceptions": 13,
+     "clearances": 13,
+     "duel_won": 56,
+     "ground_duels_won": 45,
+     "ground_duels_won_pct": 55,
+     "aerials_won": 11,
+     "aerials_won_pct": 55,
+     "dribbles_succeeded": 10,
+     "dribbles_succeeded_pct": 56,
+     "red_cards": 1
+    },
+    "STR": {
+     "touches_opp_box": 40,
+     "big_chance": 7,
+     "big_chance_missed_title": 5,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 20,
+     "shots_outside_box": 6,
+     "expected_goals_open_play": 3.54,
+     "expected_goals_set_play": 0.03,
+     "expected_goals_non_penalty": 3.57,
+     "expected_goals_on_target": 3.77,
+     "own_half_passes": 341,
+     "opposition_half_passes": 248,
+     "long_balls_accurate": 27,
+     "long_balls_accurate_pct": 63,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 36,
+     "player_throws": 18,
+     "matchstats.headers.tackles": 15,
+     "interceptions": 7,
+     "clearances": 8,
+     "duel_won": 46,
+     "ground_duels_won": 37,
+     "ground_duels_won_pct": 45,
+     "aerials_won": 9,
+     "aerials_won_pct": 45,
+     "dribbles_succeeded": 10,
+     "dribbles_succeeded_pct": 45,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     34,
+     66
+    ],
+    "h1": [
+     40,
+     60
+    ],
+    "h2": [
+     29,
+     71
+    ]
+   },
+   "events": [
+    {
+     "minute": 7,
+     "extra": null,
+     "team": "STR",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Conrad Harder"
+    },
+    {
+     "minute": 34,
+     "extra": 0,
+     "team": "STR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Tyrese Noubissie",
+     "injured": true
+    },
+    {
+     "minute": 34,
+     "extra": null,
+     "team": "STR",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Ismaël Doukouré"
+    },
+    {
+     "minute": 49,
+     "extra": null,
+     "team": "HAV",
+     "type": "Card",
+     "detail": "Red Card",
+     "player": "Mbwana Samatta"
+    },
+    {
+     "minute": 53,
+     "extra": null,
+     "team": "STR",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Tyrese Noubissie"
+    },
+    {
+     "minute": 58,
+     "extra": null,
+     "team": "STR",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Sebastian Nanasi"
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "STR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Giovanni Reyna",
+     "injured": false
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "STR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jacobo Ortega",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "HAV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Rayan Fofana",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "HAV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Sota Nakamura",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "HAV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Rassoul Ndiaye",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": 0,
+     "team": "HAV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Lamine N'Diaye",
+     "injured": false
+    },
+    {
+     "minute": 79,
+     "extra": 0,
+     "team": "STR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Samuel Amo-Ameyaw",
+     "injured": false
+    },
+    {
+     "minute": 79,
+     "extra": 0,
+     "team": "STR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Diogo Sousa",
+     "injured": false
+    },
+    {
+     "minute": 86,
+     "extra": 0,
+     "team": "HAV",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Guy Zohouri",
+     "injured": true
+    },
+    {
+     "minute": 88,
+     "extra": null,
+     "team": "STR",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Samir El Mourabet"
+    },
+    {
+     "minute": 90,
+     "extra": null,
+     "team": "HAV",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Sota Nakamura"
+    }
+   ],
+   "shots": [
+    {
+     "min": 3,
+     "extra": null,
+     "team": "HAV",
+     "player": "Kaito Mizuta",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.064,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.1,
+     "y": 37.1,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 4,
+     "extra": null,
+     "team": "STR",
+     "player": "Martial Godo",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.022,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.3,
+     "y": 46.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 4,
+     "extra": null,
+     "team": "STR",
+     "player": "Pape Demba Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.447,
+     "xgot": 0.121,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 35.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 4,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.274,
+     "xgot": 0.281,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.6,
+     "y": 35.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 5,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.078,
+     "xgot": 0.174,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.8,
+     "y": 41.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 6,
+     "extra": null,
+     "team": "STR",
+     "player": "Gessime Yassine",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 66.4,
+     "y": 8.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.085,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 41.1,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.111,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.9,
+     "y": 39.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "STR",
+     "player": "Martial Godo",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.192,
+     "xgot": 0.223,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.4,
+     "y": 37.8,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "STR",
+     "player": "Conrad Harder",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.928,
+     "xgot": 0.994,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 103.1,
+     "y": 32.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 12,
+     "extra": null,
+     "team": "HAV",
+     "player": "Ayumu Seko",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.021,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 33.5,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "STR",
+     "player": "Pape Demba Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.1,
+     "y": 33.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 22,
+     "extra": null,
+     "team": "STR",
+     "player": "Samir El Mourabet",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.01,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.4,
+     "y": 39.5,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 25,
+     "extra": null,
+     "team": "HAV",
+     "player": "Mbwana Samatta",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.061,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 31.6,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 25,
+     "extra": null,
+     "team": "HAV",
+     "player": "Josh Maja",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.271,
+     "xgot": 0.212,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.9,
+     "y": 38.5,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 27,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.122,
+     "xgot": 0.128,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 45.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "STR",
+     "player": "Conrad Harder",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.023,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.5,
+     "y": 30.3,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 56,
+     "extra": null,
+     "team": "STR",
+     "player": "Conrad Harder",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.023,
+     "xgot": 0.019,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 52.4,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "STR",
+     "player": "Pape Demba Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.113,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.2,
+     "y": 30.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "STR",
+     "player": "Mateo Del Blanco",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.018,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.3,
+     "y": 42.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "STR",
+     "player": "Sebastian Nanasi",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.333,
+     "xgot": 0.807,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.4,
+     "y": 37.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "team": "STR",
+     "player": "Pape Demba Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0.019,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 75.1,
+     "y": 23.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "STR",
+     "player": "Conrad Harder",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.119,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.2,
+     "y": 24.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "STR",
+     "player": "Martial Godo",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.065,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.2,
+     "y": 45.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "team": "HAV",
+     "player": "Ayumu Seko",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.008,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 36.4,
+     "y": 21.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "HAV",
+     "player": "Rayan Fofana",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.087,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.9,
+     "y": 29.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "HAV",
+     "player": "Kaito Mizuta",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.088,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.3,
+     "y": 21.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "team": "STR",
+     "player": "Samuel Amo-Ameyaw",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.097,
+     "xgot": 0.174,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.9,
+     "y": 23.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "team": "STR",
+     "player": "Samuel Amo-Ameyaw",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.14,
+     "xgot": 0.463,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.6,
+     "y": 24.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "team": "STR",
+     "player": "Samir El Mourabet",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.255,
+     "xgot": 0.354,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.7,
+     "y": 27.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 0,
+     "team": "HAV",
+     "player": "Sota Nakamura",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.052,
+     "xgot": 0.071,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 48,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "HAV",
+     "player": "Kaito Mizuta",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.056,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90,
+     "y": 36.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 4,
+     "team": "STR",
+     "player": "Pape Demba Diop",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.023,
+     "xgot": 0.015,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.6,
+     "y": 43.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 4,
+     "team": "HAV",
+     "player": "Rassoul Ndiaye",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 88.3,
+     "y": 46.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 6,
+     "team": "STR",
+     "player": "Mateo Del Blanco",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.194,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 42.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 6,
+     "team": "STR",
+     "player": "Mateo Del Blanco",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.125,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 41.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     22
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     -100
+    ],
+    [
+     6,
+     -100
+    ],
+    [
+     7,
+     -100
+    ],
+    [
+     8,
+     -100
+    ],
+    [
+     9,
+     -79
+    ],
+    [
+     10,
+     -5
+    ],
+    [
+     11,
+     -27
+    ],
+    [
+     12,
+     -3
+    ],
+    [
+     13,
+     38
+    ],
+    [
+     14,
+     38
+    ],
+    [
+     15,
+     14
+    ],
+    [
+     16,
+     -5
+    ],
+    [
+     17,
+     33
+    ],
+    [
+     18,
+     33
+    ],
+    [
+     19,
+     16
+    ],
+    [
+     20,
+     -5
+    ],
+    [
+     21,
+     -27
+    ],
+    [
+     22,
+     -27
+    ],
+    [
+     23,
+     0
+    ],
+    [
+     24,
+     43
+    ],
+    [
+     25,
+     57
+    ],
+    [
+     26,
+     35
+    ],
+    [
+     27,
+     8
+    ],
+    [
+     28,
+     19
+    ],
+    [
+     29,
+     24
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     35,
+     5
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     37,
+     22
+    ],
+    [
+     38,
+     22
+    ],
+    [
+     39,
+     27
+    ],
+    [
+     40,
+     5
+    ],
+    [
+     41,
+     -5
+    ],
+    [
+     42,
+     -3
+    ],
+    [
+     43,
+     14
+    ],
+    [
+     44,
+     30
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     45.5,
+     -1
+    ],
+    [
+     46,
+     0
+    ],
+    [
+     47,
+     0
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     49,
+     0
+    ],
+    [
+     50,
+     -16
+    ],
+    [
+     51,
+     -33
+    ],
+    [
+     52,
+     -52
+    ],
+    [
+     53,
+     -35
+    ],
+    [
+     54,
+     -24
+    ],
+    [
+     55,
+     -24
+    ],
+    [
+     56,
+     -62
+    ],
+    [
+     57,
+     -62
+    ],
+    [
+     58,
+     -87
+    ],
+    [
+     59,
+     -49
+    ],
+    [
+     60,
+     -22
+    ],
+    [
+     61,
+     16
+    ],
+    [
+     62,
+     -11
+    ],
+    [
+     63,
+     -54
+    ],
+    [
+     64,
+     -60
+    ],
+    [
+     65,
+     -43
+    ],
+    [
+     66,
+     -38
+    ],
+    [
+     67,
+     -19
+    ],
+    [
+     68,
+     -19
+    ],
+    [
+     69,
+     -3
+    ],
+    [
+     70,
+     -16
+    ],
+    [
+     71,
+     -49
+    ],
+    [
+     72,
+     -38
+    ],
+    [
+     73,
+     -49
+    ],
+    [
+     74,
+     0
+    ],
+    [
+     75,
+     -27
+    ],
+    [
+     76,
+     -16
+    ],
+    [
+     77,
+     -8
+    ],
+    [
+     78,
+     8
+    ],
+    [
+     79,
+     14
+    ],
+    [
+     80,
+     54
+    ],
+    [
+     81,
+     49
+    ],
+    [
+     82,
+     49
+    ],
+    [
+     83,
+     -33
+    ],
+    [
+     84,
+     -33
+    ],
+    [
+     85,
+     -38
+    ],
+    [
+     86,
+     -16
+    ],
+    [
+     87,
+     -43
+    ],
+    [
+     88,
+     -92
+    ],
+    [
+     89,
+     -87
+    ],
+    [
+     90,
+     -33
+    ],
+    [
+     90.5,
+     28
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "HAV": {
+     "team": "HAV",
+     "formation": "4-4-2",
+     "coach": "Valérien Ismaël",
+     "xi": [
+      {
+       "name": "Arnaud Bodart",
+       "shirt": 16,
+       "pos": "G"
+      },
+      {
+       "name": "Elias Jelert",
+       "shirt": 12,
+       "pos": "D"
+      },
+      {
+       "name": "Ayumu Seko",
+       "shirt": 15,
+       "pos": "D"
+      },
+      {
+       "name": "Ahmed Touba",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Djibril Ouziad",
+       "shirt": 20,
+       "pos": "D"
+      },
+      {
+       "name": "Hakim Dongopandji",
+       "shirt": 33,
+       "pos": "M"
+      },
+      {
+       "name": "Amir Richardson",
+       "shirt": 7,
+       "pos": "M"
+      },
+      {
+       "name": "Junior Mwanga",
+       "shirt": 6,
+       "pos": "M"
+      },
+      {
+       "name": "Mbwana Samatta",
+       "shirt": 25,
+       "pos": "M"
+      },
+      {
+       "name": "Josh Maja",
+       "shirt": 9,
+       "pos": "F"
+      },
+      {
+       "name": "Kaito Mizuta",
+       "shirt": 17,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Lamine N'Diaye",
+       "shirt": 97,
+       "pos": "?"
+      },
+      {
+       "name": "Rassoul Ndiaye",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Rayan Fofana",
+       "shirt": 38,
+       "pos": "?"
+      },
+      {
+       "name": "Sota Nakamura",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Guy Zohouri",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Gauthier Gallon",
+       "shirt": 93,
+       "pos": "?"
+      },
+      {
+       "name": "Vincent Sasso",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Ismaïl Bouneb",
+       "shirt": 44,
+       "pos": "?"
+      },
+      {
+       "name": "Joan Tincrès",
+       "shirt": 19,
+       "pos": "?"
+      }
+     ]
+    },
+    "STR": {
+     "team": "STR",
+     "formation": "4-2-3-1",
+     "coach": "Vítor Matos",
+     "xi": [
+      {
+       "name": "Filip Jörgensen",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Lucas Høgsberg",
+       "shirt": 24,
+       "pos": "D"
+      },
+      {
+       "name": "Ismaël Doukouré",
+       "shirt": 6,
+       "pos": "D"
+      },
+      {
+       "name": "Karim Coulibaly",
+       "shirt": 31,
+       "pos": "D"
+      },
+      {
+       "name": "Mateo Del Blanco",
+       "shirt": 15,
+       "pos": "D"
+      },
+      {
+       "name": "Samir El Mourabet",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Pape Demba Diop",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Gessime Yassine",
+       "shirt": 80,
+       "pos": "M"
+      },
+      {
+       "name": "Sebastian Nanasi",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Martial Godo",
+       "shirt": 20,
+       "pos": "M"
+      },
+      {
+       "name": "Conrad Harder",
+       "shirt": 40,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Tyrese Noubissie",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Giovanni Reyna",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Jacobo Ortega",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Diogo Sousa",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Samuel Amo-Ameyaw",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Miłosz Piekutowski",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Yoann Becker",
+       "shirt": 43,
+       "pos": "?"
+      },
+      {
+       "name": "Benjamin Brantlind",
+       "shirt": 45,
+       "pos": "?"
+      },
+      {
+       "name": "Omari Kellyman",
+       "shirt": 26,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 38,
+      "center": 27,
+      "right": 35
+     },
+     "firstHalf": {
+      "left": 37,
+      "center": 26,
+      "right": 37
+     },
+     "secondHalf": {
+      "left": 41,
+      "center": 27,
+      "right": 32
+     }
+    },
+    "away": {
+     "total": {
+      "left": 31,
+      "center": 28,
+      "right": 41
+     },
+     "firstHalf": {
+      "left": 22,
+      "center": 28,
+      "right": 50
+     },
+     "secondHalf": {
+      "left": 34,
+      "center": 28,
+      "right": 38
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 4,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T06:06:40.757Z",
+   "heat": null
+  },
+  "LMA|LIL": {
+   "key": "LMA|LIL",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5803004",
+   "home": "LMA",
+   "away": "LIL",
+   "score": [
+    2,
+    1
+   ],
+   "providerScore": [
+    2,
+    1
+   ],
+   "teamStats": {
+    "LMA": {
+     "possession": 41,
+     "shots": 15,
+     "shotsOn": 5,
+     "shotsOff": 7,
+     "blockedShots": 3,
+     "blocksMade": 4,
+     "corners": 6,
+     "offsides": 2,
+     "fouls": 15,
+     "saves": 2,
+     "passes": 365,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.93
+    },
+    "LIL": {
+     "possession": 59,
+     "shots": 10,
+     "shotsOn": 3,
+     "shotsOff": 3,
+     "blockedShots": 4,
+     "blocksMade": 3,
+     "corners": 3,
+     "offsides": 1,
+     "fouls": 11,
+     "saves": 3,
+     "passes": 544,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.17
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "LMA": {
+     "touches_opp_box": 25,
+     "big_chance": 1,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 10,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 0.7,
+     "expected_goals_set_play": 0.23,
+     "expected_goals_non_penalty": 0.93,
+     "expected_goals_on_target": 0.55,
+     "own_half_passes": 191,
+     "opposition_half_passes": 111,
+     "long_balls_accurate": 36,
+     "long_balls_accurate_pct": 64,
+     "accurate_crosses": 6,
+     "accurate_crosses_pct": 33,
+     "player_throws": 16,
+     "matchstats.headers.tackles": 17,
+     "interceptions": 10,
+     "clearances": 21,
+     "duel_won": 46,
+     "ground_duels_won": 34,
+     "ground_duels_won_pct": 49,
+     "aerials_won": 12,
+     "aerials_won_pct": 46,
+     "dribbles_succeeded": 7,
+     "dribbles_succeeded_pct": 58,
+     "red_cards": 0
+    },
+    "LIL": {
+     "touches_opp_box": 22,
+     "big_chance": 2,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 6,
+     "shots_woodwork": 0,
+     "shots_inside_box": 5,
+     "shots_outside_box": 5,
+     "expected_goals_open_play": 1.17,
+     "expected_goals_set_play": 0,
+     "expected_goals_non_penalty": 1.17,
+     "expected_goals_on_target": 0.71,
+     "own_half_passes": 229,
+     "opposition_half_passes": 243,
+     "long_balls_accurate": 16,
+     "long_balls_accurate_pct": 44,
+     "accurate_crosses": 1,
+     "accurate_crosses_pct": 10,
+     "player_throws": 19,
+     "matchstats.headers.tackles": 16,
+     "interceptions": 9,
+     "clearances": 18,
+     "duel_won": 49,
+     "ground_duels_won": 35,
+     "ground_duels_won_pct": 51,
+     "aerials_won": 14,
+     "aerials_won_pct": 54,
+     "dribbles_succeeded": 5,
+     "dribbles_succeeded_pct": 45,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     41,
+     59
+    ],
+    "h1": [
+     44,
+     56
+    ],
+    "h2": [
+     38,
+     62
+    ]
+   },
+   "events": [
+    {
+     "minute": 18,
+     "extra": null,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Benjamin André"
+    },
+    {
+     "minute": 35,
+     "extra": null,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Nabil Bentaleb"
+    },
+    {
+     "minute": 41,
+     "extra": null,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Isaac Cossier"
+    },
+    {
+     "minute": 43,
+     "extra": null,
+     "team": "LMA",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Harold Voyer"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "team": "LMA",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Louis Mafouta"
+    },
+    {
+     "minute": 53,
+     "extra": null,
+     "team": "LMA",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Rayan Bamba"
+    },
+    {
+     "minute": 61,
+     "extra": null,
+     "team": "LIL",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Ayase Ueda"
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LIL",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Dilane Bakwa",
+     "injured": false
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LMA",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Erwan Colas",
+     "injured": false
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LMA",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Raúl Torrente",
+     "injured": false
+    },
+    {
+     "minute": 68,
+     "extra": null,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Maxima Goffi"
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "LIL",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Başar Önal",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "LIL",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Calvin Verdonk",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "LMA",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Antoine Rabillard",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "LIL",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Maurits Kjærgaard",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "LIL",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Olivier Giroud",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "LMA",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Alexandre Lauray",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "LMA",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "William Harhouz",
+     "injured": false
+    },
+    {
+     "minute": 88,
+     "extra": null,
+     "team": "LMA",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Antoine Rabillard"
+    },
+    {
+     "minute": 90,
+     "extra": null,
+     "team": "LMA",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Erwan Colas"
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Dilane Bakwa"
+    },
+    {
+     "minute": 90,
+     "extra": 6,
+     "team": "LIL",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Başar Önal"
+    }
+   ],
+   "shots": [
+    {
+     "min": 5,
+     "extra": null,
+     "team": "LMA",
+     "player": "Harold Voyer",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.097,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 33,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "LMA",
+     "player": "Lucas Calodat",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.029,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97,
+     "y": 45.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "LMA",
+     "player": "Lucas Bretelle",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.068,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.2,
+     "y": 39,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "LMA",
+     "player": "Lucas Buadés",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.2,
+     "y": 45.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 38,
+     "extra": null,
+     "team": "LMA",
+     "player": "Lucas Calodat",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.027,
+     "xgot": 0.01,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.3,
+     "y": 48.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 38,
+     "extra": null,
+     "team": "LIL",
+     "player": "Soriba Diaoune",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.116,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92,
+     "y": 35.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 2,
+     "team": "LMA",
+     "player": "Louis Mafouta",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.049,
+     "xgot": 0.435,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 37.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 46,
+     "extra": null,
+     "team": "LMA",
+     "player": "Dame Gueye",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.099,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.9,
+     "y": 32.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "LMA",
+     "player": "Dame Gueye",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.213,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 24.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "LMA",
+     "player": "Lucas Buadés",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101,
+     "y": 42.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 57,
+     "extra": null,
+     "team": "LMA",
+     "player": "Dame Gueye",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.077,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.3,
+     "y": 28.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "LMA",
+     "player": "Louis Mafouta",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.103,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.2,
+     "y": 37.8,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 60,
+     "extra": null,
+     "team": "LIL",
+     "player": "Ayase Ueda",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.3,
+     "y": 48.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "LIL",
+     "player": "Ayase Ueda",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.415,
+     "xgot": 0.647,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.5,
+     "y": 34.9,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "LMA",
+     "player": "Jean Vercruysse",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.016,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 72.7,
+     "y": 37.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "LIL",
+     "player": "Dilane Bakwa",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.043,
+     "xgot": 0.024,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.1,
+     "y": 27.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "team": "LIL",
+     "player": "Nathan Ngoy",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.061,
+     "xgot": 0.037,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.1,
+     "y": 25.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 77,
+     "extra": null,
+     "team": "LMA",
+     "player": "Daouda Traoré",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.014,
+     "xgot": 0.017,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.6,
+     "y": 47.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "team": "LIL",
+     "player": "Soriba Diaoune",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.3,
+     "y": 30.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "LIL",
+     "player": "Dilane Bakwa",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.299,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.8,
+     "y": 32.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "LIL",
+     "player": "Maxima Goffi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.028,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.2,
+     "y": 20.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "LIL",
+     "player": "Başar Önal",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.055,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.4,
+     "y": 46,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "team": "LIL",
+     "player": "Olivier Giroud",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.088,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.6,
+     "y": 33,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 88,
+     "extra": null,
+     "team": "LMA",
+     "player": "Antoine Rabillard",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.055,
+     "xgot": 0.055,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 23.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "LMA",
+     "player": "William Harhouz",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.01,
+     "xgot": 0.033,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.3,
+     "y": 20.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -22
+    ],
+    [
+     2,
+     -38
+    ],
+    [
+     3,
+     -16
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     5,
+     41
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     7,
+     -5
+    ],
+    [
+     8,
+     -27
+    ],
+    [
+     9,
+     -46
+    ],
+    [
+     10,
+     -52
+    ],
+    [
+     11,
+     -14
+    ],
+    [
+     12,
+     11
+    ],
+    [
+     13,
+     16
+    ],
+    [
+     14,
+     -5
+    ],
+    [
+     15,
+     -22
+    ],
+    [
+     16,
+     -16
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     18,
+     19
+    ],
+    [
+     19,
+     14
+    ],
+    [
+     20,
+     -5
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     22,
+     5
+    ],
+    [
+     23,
+     5
+    ],
+    [
+     24,
+     22
+    ],
+    [
+     25,
+     35
+    ],
+    [
+     26,
+     19
+    ],
+    [
+     27,
+     -14
+    ],
+    [
+     28,
+     -76
+    ],
+    [
+     29,
+     -60
+    ],
+    [
+     30,
+     -43
+    ],
+    [
+     31,
+     0
+    ],
+    [
+     32,
+     -11
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     34,
+     46
+    ],
+    [
+     35,
+     57
+    ],
+    [
+     36,
+     14
+    ],
+    [
+     37,
+     24
+    ],
+    [
+     38,
+     -22
+    ],
+    [
+     39,
+     -27
+    ],
+    [
+     40,
+     -73
+    ],
+    [
+     41,
+     -22
+    ],
+    [
+     42,
+     -22
+    ],
+    [
+     43,
+     -5
+    ],
+    [
+     44,
+     -19
+    ],
+    [
+     45,
+     -24
+    ],
+    [
+     45.5,
+     7
+    ],
+    [
+     46,
+     11
+    ],
+    [
+     47,
+     11
+    ],
+    [
+     48,
+     24
+    ],
+    [
+     49,
+     14
+    ],
+    [
+     50,
+     14
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     52,
+     -22
+    ],
+    [
+     53,
+     -54
+    ],
+    [
+     54,
+     -54
+    ],
+    [
+     55,
+     -43
+    ],
+    [
+     56,
+     11
+    ],
+    [
+     57,
+     71
+    ],
+    [
+     58,
+     100
+    ],
+    [
+     59,
+     90
+    ],
+    [
+     60,
+     24
+    ],
+    [
+     61,
+     -35
+    ],
+    [
+     62,
+     -24
+    ],
+    [
+     63,
+     -38
+    ],
+    [
+     64,
+     -35
+    ],
+    [
+     65,
+     -57
+    ],
+    [
+     66,
+     -49
+    ],
+    [
+     67,
+     -27
+    ],
+    [
+     68,
+     -16
+    ],
+    [
+     69,
+     3
+    ],
+    [
+     70,
+     -30
+    ],
+    [
+     71,
+     -24
+    ],
+    [
+     72,
+     -33
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     74,
+     11
+    ],
+    [
+     75,
+     0
+    ],
+    [
+     76,
+     -43
+    ],
+    [
+     77,
+     -38
+    ],
+    [
+     78,
+     -38
+    ],
+    [
+     79,
+     -33
+    ],
+    [
+     80,
+     -100
+    ],
+    [
+     81,
+     -100
+    ],
+    [
+     82,
+     -100
+    ],
+    [
+     83,
+     -11
+    ],
+    [
+     84,
+     16
+    ],
+    [
+     85,
+     24
+    ],
+    [
+     86,
+     14
+    ],
+    [
+     87,
+     8
+    ],
+    [
+     88,
+     11
+    ],
+    [
+     89,
+     -5
+    ],
+    [
+     90,
+     -46
+    ],
+    [
+     90.5,
+     -7
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "LMA": {
+     "team": "LMA",
+     "formation": "3-1-4-2",
+     "coach": "Patrick Videira",
+     "xi": [
+      {
+       "name": "Nicolas Kocik",
+       "shirt": 98,
+       "pos": "G"
+      },
+      {
+       "name": "Rayan Bamba",
+       "shirt": 26,
+       "pos": "D"
+      },
+      {
+       "name": "Samuel Yohou",
+       "shirt": 17,
+       "pos": "D"
+      },
+      {
+       "name": "Harold Voyer",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Lucas Bretelle",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Lucas Buadés",
+       "shirt": 18,
+       "pos": "M"
+      },
+      {
+       "name": "Jean Vercruysse",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Daouda Traoré",
+       "shirt": 23,
+       "pos": "M"
+      },
+      {
+       "name": "Lucas Calodat",
+       "shirt": 22,
+       "pos": "M"
+      },
+      {
+       "name": "Dame Gueye",
+       "shirt": 25,
+       "pos": "F"
+      },
+      {
+       "name": "Louis Mafouta",
+       "shirt": 14,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Raúl Torrente",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Erwan Colas",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Antoine Rabillard",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Alexandre Lauray",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "William Harhouz",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Ewan Hatfout",
+       "shirt": 1,
+       "pos": "?"
+      },
+      {
+       "name": "Yasser Larouci",
+       "shirt": 76,
+       "pos": "?"
+      },
+      {
+       "name": "Noa Boissé",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Adnane Kharroubi",
+       "shirt": 37,
+       "pos": "?"
+      }
+     ]
+    },
+    "LIL": {
+     "team": "LIL",
+     "formation": "4-3-3",
+     "coach": "Davide Ancelotti",
+     "xi": [
+      {
+       "name": "Berke Özer",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Maxima Goffi",
+       "shirt": 38,
+       "pos": "D"
+      },
+      {
+       "name": "Nathan Ngoy",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Isaac Cossier",
+       "shirt": 26,
+       "pos": "D"
+      },
+      {
+       "name": "Romain Perraud",
+       "shirt": 15,
+       "pos": "D"
+      },
+      {
+       "name": "Hákon Arnar Haraldsson",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Nabil Bentaleb",
+       "shirt": 6,
+       "pos": "M"
+      },
+      {
+       "name": "Benjamin André",
+       "shirt": 21,
+       "pos": "M"
+      },
+      {
+       "name": "Ethan Mbappé",
+       "shirt": 8,
+       "pos": "F"
+      },
+      {
+       "name": "Ayase Ueda",
+       "shirt": 18,
+       "pos": "F"
+      },
+      {
+       "name": "Soriba Diaoune",
+       "shirt": 35,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Dilane Bakwa",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Calvin Verdonk",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Başar Önal",
+       "shirt": 19,
+       "pos": "?"
+      },
+      {
+       "name": "Maurits Kjærgaard",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Olivier Giroud",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Orlando Gill",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Alexsandro",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Ngal Ayel Mukau",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Gaëtan Perrin",
+       "shirt": 28,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 36,
+      "center": 28,
+      "right": 36
+     },
+     "firstHalf": {
+      "left": 40,
+      "center": 25,
+      "right": 35
+     },
+     "secondHalf": {
+      "left": 33,
+      "center": 29,
+      "right": 38
+     }
+    },
+    "away": {
+     "total": {
+      "left": 51,
+      "center": 26,
+      "right": 23
+     },
+     "firstHalf": {
+      "left": 48,
+      "center": 27,
+      "right": 25
+     },
+     "secondHalf": {
+      "left": 53,
+      "center": 25,
+      "right": 22
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 3,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T06:06:41.378Z",
+   "heat": null
+  },
+  "NIC|TRO": {
+   "key": "NIC|TRO",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5803006",
+   "home": "NIC",
+   "away": "TRO",
+   "score": [
+    4,
+    1
+   ],
+   "providerScore": [
+    4,
+    1
+   ],
+   "teamStats": {
+    "NIC": {
+     "possession": 57,
+     "shots": 17,
+     "shotsOn": 7,
+     "shotsOff": 6,
+     "blockedShots": 4,
+     "blocksMade": 5,
+     "corners": 7,
+     "offsides": 1,
+     "fouls": 13,
+     "saves": 1,
+     "passes": 622,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.83
+    },
+    "TRO": {
+     "possession": 43,
+     "shots": 12,
+     "shotsOn": 2,
+     "shotsOff": 5,
+     "blockedShots": 5,
+     "blocksMade": 4,
+     "corners": 7,
+     "offsides": 0,
+     "fouls": 9,
+     "saves": 3,
+     "passes": 441,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.9
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "NIC": {
+     "touches_opp_box": 22,
+     "big_chance": 5,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 1,
+     "shots_woodwork": 0,
+     "shots_inside_box": 13,
+     "shots_outside_box": 4,
+     "expected_goals_open_play": 2.43,
+     "expected_goals_set_play": 0.4,
+     "expected_goals_non_penalty": 2.83,
+     "expected_goals_on_target": 2.85,
+     "own_half_passes": 367,
+     "opposition_half_passes": 185,
+     "long_balls_accurate": 20,
+     "long_balls_accurate_pct": 49,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 33,
+     "player_throws": 13,
+     "matchstats.headers.tackles": 12,
+     "interceptions": 12,
+     "clearances": 28,
+     "duel_won": 36,
+     "ground_duels_won": 27,
+     "ground_duels_won_pct": 52,
+     "aerials_won": 9,
+     "aerials_won_pct": 69,
+     "dribbles_succeeded": 6,
+     "dribbles_succeeded_pct": 60,
+     "red_cards": 0
+    },
+    "TRO": {
+     "touches_opp_box": 20,
+     "big_chance": 1,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 0,
+     "shots_woodwork": 1,
+     "shots_inside_box": 9,
+     "shots_outside_box": 3,
+     "expected_goals_open_play": 0.72,
+     "expected_goals_set_play": 0.18,
+     "expected_goals_non_penalty": 0.9,
+     "expected_goals_on_target": 0.88,
+     "own_half_passes": 147,
+     "opposition_half_passes": 220,
+     "long_balls_accurate": 21,
+     "long_balls_accurate_pct": 47,
+     "accurate_crosses": 12,
+     "accurate_crosses_pct": 46,
+     "player_throws": 15,
+     "matchstats.headers.tackles": 9,
+     "interceptions": 9,
+     "clearances": 10,
+     "duel_won": 29,
+     "ground_duels_won": 25,
+     "ground_duels_won_pct": 48,
+     "aerials_won": 4,
+     "aerials_won_pct": 31,
+     "dribbles_succeeded": 3,
+     "dribbles_succeeded_pct": 25,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     57,
+     43
+    ],
+    "h1": [
+     56,
+     44
+    ],
+    "h2": [
+     58,
+     42
+    ]
+   },
+   "events": [
+    {
+     "minute": 8,
+     "extra": null,
+     "team": "NIC",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Youssouf Ndayishimiye"
+    },
+    {
+     "minute": 24,
+     "extra": null,
+     "team": "TRO",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Mouhamed Diop"
+    },
+    {
+     "minute": 36,
+     "extra": null,
+     "team": "NIC",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Elye Wahi"
+    },
+    {
+     "minute": 47,
+     "extra": null,
+     "team": "NIC",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Sofiane Diop"
+    },
+    {
+     "minute": 61,
+     "extra": 0,
+     "team": "NIC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Gauthier Hein",
+     "injured": false
+    },
+    {
+     "minute": 65,
+     "extra": null,
+     "team": "NIC",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Elye Wahi"
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "TRO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Renaud Ripart",
+     "injured": false
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "TRO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Hugo Picard",
+     "injured": false
+    },
+    {
+     "minute": 69,
+     "extra": null,
+     "team": "NIC",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Elye Wahi"
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "NIC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Morgan Sanson",
+     "injured": false
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "NIC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Djibril Coulibaly",
+     "injured": false
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "NIC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ali Abdi",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "TRO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Iron Gomis",
+     "injured": false
+    },
+    {
+     "minute": 78,
+     "extra": 0,
+     "team": "TRO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Idrissa Soukouna",
+     "injured": false
+    },
+    {
+     "minute": 82,
+     "extra": 0,
+     "team": "NIC",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Nathan N'Goumou",
+     "injured": false
+    },
+    {
+     "minute": 87,
+     "extra": 0,
+     "team": "TRO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Alexandre Phliponeau",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 1,
+     "extra": null,
+     "team": "TRO",
+     "player": "Ismaël Boura",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.061,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.4,
+     "y": 27.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "NIC",
+     "player": "Sofiane Diop",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.079,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.7,
+     "y": 31.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 7,
+     "extra": null,
+     "team": "NIC",
+     "player": "Jonathan Clauss",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.037,
+     "xgot": 0.173,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 17.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 8,
+     "extra": null,
+     "team": "NIC",
+     "player": "Youssouf Ndayishimiye",
+     "type": "Goal",
+     "situation": "FromCorner",
+     "xg": 0.063,
+     "xgot": 0.055,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.2,
+     "y": 36.7,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "TRO",
+     "player": "Jérémy Le Douaron",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.065,
+     "xgot": 0.114,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95,
+     "y": 34.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "NIC",
+     "player": "Niels Nkounkou",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.043,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.4,
+     "y": 46.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "NIC",
+     "player": "Sofiane Diop",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.022,
+     "xgot": 0.353,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.3,
+     "y": 38.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "TRO",
+     "player": "Mouhamed Diop",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.123,
+     "xgot": 0.763,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.8,
+     "y": 33.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 26,
+     "extra": null,
+     "team": "NIC",
+     "player": "Elye Wahi",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.067,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.7,
+     "y": 41.8,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 29,
+     "extra": null,
+     "team": "TRO",
+     "player": "Jérémy Le Douaron",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.117,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.6,
+     "y": 37.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 30,
+     "extra": null,
+     "team": "NIC",
+     "player": "Mohamed Amoura",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.278,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.5,
+     "y": 35.6,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 34,
+     "extra": null,
+     "team": "TRO",
+     "player": "Adrien Monfray",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.034,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.2,
+     "y": 26.1,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 36,
+     "extra": null,
+     "team": "NIC",
+     "player": "Elye Wahi",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.465,
+     "xgot": 0.606,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.1,
+     "y": 34.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 38,
+     "extra": null,
+     "team": "TRO",
+     "player": "Mouhamed Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.2,
+     "y": 41.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 40,
+     "extra": null,
+     "team": "NIC",
+     "player": "Hicham Boudaoui",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.048,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.6,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 40,
+     "extra": null,
+     "team": "NIC",
+     "player": "Niels Nkounkou",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.011,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 78.2,
+     "y": 34.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "NIC",
+     "player": "Mohamed Amoura",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.229,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93,
+     "y": 41.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 1,
+     "team": "TRO",
+     "player": "Kandet Diawara",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.038,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.3,
+     "y": 43.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "TRO",
+     "player": "Mouhamed Diop",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.119,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 88.9,
+     "y": 34.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "TRO",
+     "player": "Kandet Diawara",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.164,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.4,
+     "y": 41.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "TRO",
+     "player": "Merwan Ifnaou",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.054,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.8,
+     "y": 29.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "team": "NIC",
+     "player": "Elye Wahi",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.552,
+     "xgot": 0.985,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.4,
+     "y": 35.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "team": "NIC",
+     "player": "Elye Wahi",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.552,
+     "xgot": 0.574,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.4,
+     "y": 30.3,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "team": "TRO",
+     "player": "Renaud Ripart",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.041,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.9,
+     "y": 25,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 72,
+     "extra": null,
+     "team": "NIC",
+     "player": "Elye Wahi",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.086,
+     "xgot": 0.106,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.7,
+     "y": 47,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "team": "NIC",
+     "player": "Jonathan Clauss",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.072,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.5,
+     "y": 26.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "TRO",
+     "player": "Idrissa Soukouna",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.047,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.1,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 3,
+     "team": "NIC",
+     "player": "Morgan Sanson",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.139,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.3,
+     "y": 32.2,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 7,
+     "team": "NIC",
+     "player": "Djibril Coulibaly",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.087,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.6,
+     "y": 27.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -60
+    ],
+    [
+     2,
+     -54
+    ],
+    [
+     3,
+     -65
+    ],
+    [
+     4,
+     -11
+    ],
+    [
+     5,
+     -3
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     7,
+     100
+    ],
+    [
+     8,
+     100
+    ],
+    [
+     9,
+     100
+    ],
+    [
+     10,
+     52
+    ],
+    [
+     11,
+     -8
+    ],
+    [
+     12,
+     -11
+    ],
+    [
+     13,
+     -3
+    ],
+    [
+     14,
+     -11
+    ],
+    [
+     15,
+     -8
+    ],
+    [
+     16,
+     -24
+    ],
+    [
+     17,
+     -54
+    ],
+    [
+     18,
+     49
+    ],
+    [
+     19,
+     71
+    ],
+    [
+     20,
+     100
+    ],
+    [
+     21,
+     14
+    ],
+    [
+     22,
+     8
+    ],
+    [
+     23,
+     -8
+    ],
+    [
+     24,
+     -65
+    ],
+    [
+     25,
+     -71
+    ],
+    [
+     26,
+     0
+    ],
+    [
+     27,
+     41
+    ],
+    [
+     28,
+     35
+    ],
+    [
+     29,
+     -60
+    ],
+    [
+     30,
+     35
+    ],
+    [
+     31,
+     33
+    ],
+    [
+     32,
+     84
+    ],
+    [
+     33,
+     -8
+    ],
+    [
+     34,
+     -54
+    ],
+    [
+     35,
+     -92
+    ],
+    [
+     36,
+     -27
+    ],
+    [
+     37,
+     22
+    ],
+    [
+     38,
+     33
+    ],
+    [
+     39,
+     -27
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     41,
+     5
+    ],
+    [
+     42,
+     16
+    ],
+    [
+     43,
+     27
+    ],
+    [
+     44,
+     38
+    ],
+    [
+     45,
+     49
+    ],
+    [
+     45.5,
+     26
+    ],
+    [
+     46,
+     -16
+    ],
+    [
+     47,
+     -22
+    ],
+    [
+     48,
+     -22
+    ],
+    [
+     49,
+     -5
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     51,
+     -11
+    ],
+    [
+     52,
+     -11
+    ],
+    [
+     53,
+     -22
+    ],
+    [
+     54,
+     -95
+    ],
+    [
+     55,
+     -90
+    ],
+    [
+     56,
+     -84
+    ],
+    [
+     57,
+     -8
+    ],
+    [
+     58,
+     -30
+    ],
+    [
+     59,
+     -41
+    ],
+    [
+     60,
+     -38
+    ],
+    [
+     61,
+     -27
+    ],
+    [
+     62,
+     -19
+    ],
+    [
+     63,
+     -35
+    ],
+    [
+     64,
+     -30
+    ],
+    [
+     65,
+     54
+    ],
+    [
+     66,
+     76
+    ],
+    [
+     67,
+     71
+    ],
+    [
+     68,
+     0
+    ],
+    [
+     69,
+     0
+    ],
+    [
+     70,
+     -11
+    ],
+    [
+     71,
+     -19
+    ],
+    [
+     72,
+     0
+    ],
+    [
+     73,
+     43
+    ],
+    [
+     74,
+     46
+    ],
+    [
+     75,
+     38
+    ],
+    [
+     76,
+     -11
+    ],
+    [
+     77,
+     -27
+    ],
+    [
+     78,
+     -38
+    ],
+    [
+     79,
+     -52
+    ],
+    [
+     80,
+     -60
+    ],
+    [
+     81,
+     -52
+    ],
+    [
+     82,
+     -16
+    ],
+    [
+     83,
+     -3
+    ],
+    [
+     84,
+     5
+    ],
+    [
+     85,
+     22
+    ],
+    [
+     86,
+     22
+    ],
+    [
+     87,
+     5
+    ],
+    [
+     88,
+     0
+    ],
+    [
+     89,
+     11
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90.5,
+     53
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "NIC": {
+     "team": "NIC",
+     "formation": "3-4-2-1",
+     "coach": "Olivier Pantaloni",
+     "xi": [
+      {
+       "name": "Yéhvann Diouf",
+       "shirt": 23,
+       "pos": "G"
+      },
+      {
+       "name": "Alidu Seidu",
+       "shirt": 36,
+       "pos": "D"
+      },
+      {
+       "name": "Youssouf Ndayishimiye",
+       "shirt": 55,
+       "pos": "D"
+      },
+      {
+       "name": "Mohamed Abdelmonem",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Jonathan Clauss",
+       "shirt": 92,
+       "pos": "?"
+      },
+      {
+       "name": "Hicham Boudaoui",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Axel Witsel",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Niels Nkounkou",
+       "shirt": 27,
+       "pos": "?"
+      },
+      {
+       "name": "Sofiane Diop",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Mohamed Amoura",
+       "shirt": 9,
+       "pos": "M"
+      },
+      {
+       "name": "Elye Wahi",
+       "shirt": 11,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Gauthier Hein",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Ali Abdi",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Djibril Coulibaly",
+       "shirt": 39,
+       "pos": "?"
+      },
+      {
+       "name": "Morgan Sanson",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Nathan N'Goumou",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Teddy Boulhendi",
+       "shirt": 77,
+       "pos": "?"
+      },
+      {
+       "name": "Hamza Koutoune",
+       "shirt": 84,
+       "pos": "?"
+      },
+      {
+       "name": "Xavier Mandza",
+       "shirt": 35,
+       "pos": "?"
+      },
+      {
+       "name": "Isak Jansson",
+       "shirt": 21,
+       "pos": "?"
+      }
+     ]
+    },
+    "TRO": {
+     "team": "TRO",
+     "formation": "4-1-4-1",
+     "coach": "Stéphane Dumont",
+     "xi": [
+      {
+       "name": "Hillel Konaté",
+       "shirt": 40,
+       "pos": "G"
+      },
+      {
+       "name": "Lucas Maronnier",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Adrien Monfray",
+       "shirt": 6,
+       "pos": "D"
+      },
+      {
+       "name": "Ismaël Boura",
+       "shirt": 14,
+       "pos": "D"
+      },
+      {
+       "name": "Anis Ouzenadji",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Dermane Karim",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Merwan Ifnaou",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Antoine Mille",
+       "shirt": 17,
+       "pos": "M"
+      },
+      {
+       "name": "Mouhamed Diop",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Kandet Diawara",
+       "shirt": 7,
+       "pos": "M"
+      },
+      {
+       "name": "Jérémy Le Douaron",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Hugo Picard",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "Renaud Ripart",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Idrissa Soukouna",
+       "shirt": 36,
+       "pos": "?"
+      },
+      {
+       "name": "Iron Gomis",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Alexandre Phliponeau",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Patrick Beach",
+       "shirt": 33,
+       "pos": "?"
+      },
+      {
+       "name": "Enisio Carneiro",
+       "shirt": 41,
+       "pos": "?"
+      },
+      {
+       "name": "Michel Diaz",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Timothé Nkada",
+       "shirt": 23,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 23,
+      "center": 30,
+      "right": 47
+     },
+     "firstHalf": {
+      "left": 20,
+      "center": 29,
+      "right": 51
+     },
+     "secondHalf": {
+      "left": 28,
+      "center": 32,
+      "right": 40
+     }
+    },
+    "away": {
+     "total": {
+      "left": 29,
+      "center": 24,
+      "right": 47
+     },
+     "firstHalf": {
+      "left": 23,
+      "center": 27,
+      "right": 50
+     },
+     "secondHalf": {
+      "left": 32,
+      "center": 23,
+      "right": 45
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 5,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T06:06:41.999Z",
+   "heat": null
+  },
+  "PSG|LOR": {
+   "key": "PSG|LOR",
+   "season": "2026-27",
+   "date": "2026-11-28",
+   "matchId": "5803007",
+   "home": "PSG",
+   "away": "LOR",
+   "score": [
+    2,
+    0
+   ],
+   "providerScore": [
+    2,
+    0
+   ],
+   "teamStats": {
+    "PSG": {
+     "possession": 65,
+     "shots": 26,
+     "shotsOn": 12,
+     "shotsOff": 13,
+     "blockedShots": 1,
+     "blocksMade": 2,
+     "corners": 10,
+     "offsides": 1,
+     "fouls": 10,
+     "saves": 1,
+     "passes": 785,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.79
+    },
+    "LOR": {
+     "possession": 35,
+     "shots": 6,
+     "shotsOn": 1,
+     "shotsOff": 3,
+     "blockedShots": 2,
+     "blocksMade": 1,
+     "corners": 4,
+     "offsides": 2,
+     "fouls": 5,
+     "saves": 10,
+     "passes": 408,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.28
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "PSG": {
+     "touches_opp_box": 45,
+     "big_chance": 5,
+     "big_chance_missed_title": 5,
+     "yellow_cards": 1,
+     "shots_woodwork": 2,
+     "shots_inside_box": 18,
+     "shots_outside_box": 8,
+     "expected_goals_open_play": 2.57,
+     "expected_goals_set_play": 0.22,
+     "expected_goals_non_penalty": 2.79,
+     "expected_goals_on_target": 2.06,
+     "own_half_passes": 229,
+     "opposition_half_passes": 497,
+     "long_balls_accurate": 31,
+     "long_balls_accurate_pct": 72,
+     "accurate_crosses": 2,
+     "accurate_crosses_pct": 15,
+     "player_throws": 15,
+     "matchstats.headers.tackles": 8,
+     "interceptions": 8,
+     "clearances": 6,
+     "duel_won": 29,
+     "ground_duels_won": 20,
+     "ground_duels_won_pct": 37,
+     "aerials_won": 9,
+     "aerials_won_pct": 69,
+     "dribbles_succeeded": 7,
+     "dribbles_succeeded_pct": 37,
+     "red_cards": 0
+    },
+    "LOR": {
+     "touches_opp_box": 9,
+     "big_chance": 1,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 0,
+     "shots_woodwork": 1,
+     "shots_inside_box": 5,
+     "shots_outside_box": 1,
+     "expected_goals_open_play": 0.39,
+     "expected_goals_set_play": 0.1,
+     "expected_goals_non_penalty": 0.5,
+     "expected_goals_on_target": 0.54,
+     "own_half_passes": 238,
+     "opposition_half_passes": 105,
+     "long_balls_accurate": 30,
+     "long_balls_accurate_pct": 58,
+     "accurate_crosses": 0,
+     "accurate_crosses_pct": 0,
+     "player_throws": 11,
+     "matchstats.headers.tackles": 20,
+     "interceptions": 8,
+     "clearances": 24,
+     "duel_won": 38,
+     "ground_duels_won": 34,
+     "ground_duels_won_pct": 63,
+     "aerials_won": 4,
+     "aerials_won_pct": 31,
+     "dribbles_succeeded": 4,
+     "dribbles_succeeded_pct": 50,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     65,
+     35
+    ],
+    "h1": [
+     64,
+     36
+    ],
+    "h2": [
+     66,
+     34
+    ]
+   },
+   "events": [
+    {
+     "minute": 32,
+     "extra": null,
+     "team": "PSG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Senny Mayulu"
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LOR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Gabin Bernardeau",
+     "injured": false
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "LOR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ibrahima Baldé",
+     "injured": false
+    },
+    {
+     "minute": 67,
+     "extra": null,
+     "team": "PSG",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Ousmane Dembélé"
+    },
+    {
+     "minute": 68,
+     "extra": 0,
+     "team": "PSG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Maghnes Akliouche",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "LOR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Srdjan Kuzmić",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "LOR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Théo Le Bris",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "PSG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Lucas Digne",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "PSG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ferrán Torres",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "PSG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Beraldo",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "LOR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Noah Mbamba",
+     "injured": false
+    },
+    {
+     "minute": 80,
+     "extra": 0,
+     "team": "PSG",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Quentin Ndjantou",
+     "injured": false
+    },
+    {
+     "minute": 84,
+     "extra": null,
+     "team": "PSG",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Quentin Ndjantou"
+    }
+   ],
+   "shots": [
+    {
+     "min": 3,
+     "extra": null,
+     "team": "PSG",
+     "player": "Dro Fernández",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.055,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.9,
+     "y": 35.4,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 10,
+     "extra": null,
+     "team": "PSG",
+     "player": "Mika Godts",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.048,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.8,
+     "y": 47.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 11,
+     "extra": null,
+     "team": "PSG",
+     "player": "Mika Godts",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.281,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.5,
+     "y": 28.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 11,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.099,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 30.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0.035,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.9,
+     "y": 17.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.043,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 18.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 24,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.043,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.2,
+     "y": 22.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 25,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0.045,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 20.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 25,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.103,
+     "xgot": 0.161,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.2,
+     "y": 26.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 26,
+     "extra": null,
+     "team": "PSG",
+     "player": "Vítinha",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.035,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 74.2,
+     "y": 27.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 28,
+     "extra": null,
+     "team": "PSG",
+     "player": "Warren Zaïre-Emery",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.036,
+     "xgot": 0.029,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.4,
+     "y": 27.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 31,
+     "extra": null,
+     "team": "LOR",
+     "player": "Nathaniel Adjei",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.105,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98,
+     "y": 34.2,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 32,
+     "extra": null,
+     "team": "PSG",
+     "player": "Senny Mayulu",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.089,
+     "xgot": 0.848,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.7,
+     "y": 24.4,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "PSG",
+     "player": "Senny Mayulu",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.111,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.2,
+     "y": 37.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "PSG",
+     "player": "Dro Fernández",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.246,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.5,
+     "y": 37.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 49,
+     "extra": null,
+     "team": "PSG",
+     "player": "Warren Zaïre-Emery",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.141,
+     "xgot": 0.146,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.5,
+     "y": 31.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 54,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.139,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.1,
+     "y": 24.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "PSG",
+     "player": "Mika Godts",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.032,
+     "xgot": 0.044,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 48.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.136,
+     "xgot": 0.052,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 22.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "PSG",
+     "player": "Warren Zaïre-Emery",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.126,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.9,
+     "y": 36.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "PSG",
+     "player": "Vítinha",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.014,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.7,
+     "y": 43.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "PSG",
+     "player": "Ousmane Dembélé",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.057,
+     "xgot": 0.138,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.7,
+     "y": 31.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 70,
+     "extra": null,
+     "team": "PSG",
+     "player": "Maghnes Akliouche",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.039,
+     "xgot": 0.02,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.1,
+     "y": 17.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 79,
+     "extra": null,
+     "team": "PSG",
+     "player": "Mika Godts",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.117,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.1,
+     "y": 33,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "team": "LOR",
+     "player": "Noah Mbamba",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.047,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.2,
+     "y": 32.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 83,
+     "extra": null,
+     "team": "LOR",
+     "player": "Noah Mbamba",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.077,
+     "xgot": 0.542,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.6,
+     "y": 32.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "team": "LOR",
+     "player": "Théo Le Bris",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.12,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.6,
+     "y": 41.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 85,
+     "extra": null,
+     "team": "LOR",
+     "player": "Ibrahima Baldé",
+     "type": "Miss",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 87,
+     "extra": null,
+     "team": "LOR",
+     "player": "Dembo Sylla",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.146,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.6,
+     "y": 22,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 0,
+     "team": "PSG",
+     "player": "Mika Godts",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.024,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "PSG",
+     "player": "Maghnes Akliouche",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.434,
+     "xgot": 0.388,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 25.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "PSG",
+     "player": "Quentin Ndjantou",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.277,
+     "xgot": 0.153,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.4,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -3
+    ],
+    [
+     2,
+     19
+    ],
+    [
+     3,
+     19
+    ],
+    [
+     4,
+     60
+    ],
+    [
+     5,
+     38
+    ],
+    [
+     6,
+     92
+    ],
+    [
+     7,
+     46
+    ],
+    [
+     8,
+     95
+    ],
+    [
+     9,
+     41
+    ],
+    [
+     10,
+     57
+    ],
+    [
+     11,
+     100
+    ],
+    [
+     12,
+     100
+    ],
+    [
+     13,
+     100
+    ],
+    [
+     14,
+     -46
+    ],
+    [
+     15,
+     -19
+    ],
+    [
+     16,
+     -8
+    ],
+    [
+     17,
+     38
+    ],
+    [
+     18,
+     60
+    ],
+    [
+     19,
+     60
+    ],
+    [
+     20,
+     73
+    ],
+    [
+     21,
+     43
+    ],
+    [
+     22,
+     65
+    ],
+    [
+     23,
+     46
+    ],
+    [
+     24,
+     49
+    ],
+    [
+     25,
+     100
+    ],
+    [
+     26,
+     100
+    ],
+    [
+     27,
+     100
+    ],
+    [
+     28,
+     -5
+    ],
+    [
+     29,
+     -3
+    ],
+    [
+     30,
+     -8
+    ],
+    [
+     31,
+     24
+    ],
+    [
+     32,
+     38
+    ],
+    [
+     33,
+     60
+    ],
+    [
+     34,
+     52
+    ],
+    [
+     35,
+     57
+    ],
+    [
+     36,
+     73
+    ],
+    [
+     37,
+     60
+    ],
+    [
+     38,
+     54
+    ],
+    [
+     39,
+     65
+    ],
+    [
+     40,
+     76
+    ],
+    [
+     41,
+     100
+    ],
+    [
+     42,
+     100
+    ],
+    [
+     43,
+     100
+    ],
+    [
+     44,
+     19
+    ],
+    [
+     45,
+     19
+    ],
+    [
+     45.5,
+     16
+    ],
+    [
+     46,
+     -8
+    ],
+    [
+     47,
+     46
+    ],
+    [
+     48,
+     52
+    ],
+    [
+     49,
+     54
+    ],
+    [
+     50,
+     11
+    ],
+    [
+     51,
+     11
+    ],
+    [
+     52,
+     22
+    ],
+    [
+     53,
+     35
+    ],
+    [
+     54,
+     73
+    ],
+    [
+     55,
+     87
+    ],
+    [
+     56,
+     90
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     58,
+     76
+    ],
+    [
+     59,
+     57
+    ],
+    [
+     60,
+     49
+    ],
+    [
+     61,
+     81
+    ],
+    [
+     62,
+     73
+    ],
+    [
+     63,
+     76
+    ],
+    [
+     64,
+     5
+    ],
+    [
+     65,
+     5
+    ],
+    [
+     66,
+     5
+    ],
+    [
+     67,
+     57
+    ],
+    [
+     68,
+     57
+    ],
+    [
+     69,
+     30
+    ],
+    [
+     70,
+     5
+    ],
+    [
+     71,
+     5
+    ],
+    [
+     72,
+     38
+    ],
+    [
+     73,
+     27
+    ],
+    [
+     74,
+     43
+    ],
+    [
+     75,
+     27
+    ],
+    [
+     76,
+     27
+    ],
+    [
+     77,
+     16
+    ],
+    [
+     78,
+     35
+    ],
+    [
+     79,
+     81
+    ],
+    [
+     80,
+     81
+    ],
+    [
+     81,
+     68
+    ],
+    [
+     82,
+     22
+    ],
+    [
+     83,
+     11
+    ],
+    [
+     84,
+     -43
+    ],
+    [
+     85,
+     -54
+    ],
+    [
+     86,
+     -68
+    ],
+    [
+     87,
+     -43
+    ],
+    [
+     88,
+     -60
+    ],
+    [
+     89,
+     -57
+    ],
+    [
+     90,
+     -22
+    ],
+    [
+     90.5,
+     26
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "PSG": {
+     "team": "PSG",
+     "formation": "4-3-3",
+     "coach": "Luis Enrique",
+     "xi": [
+      {
+       "name": "Matvey Safonov",
+       "shirt": 39,
+       "pos": "G"
+      },
+      {
+       "name": "Achraf Hakimi",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Marquinhos",
+       "shirt": 5,
+       "pos": "D"
+      },
+      {
+       "name": "Willian Pacho",
+       "shirt": 51,
+       "pos": "D"
+      },
+      {
+       "name": "Lucas Hernández",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Warren Zaïre-Emery",
+       "shirt": 33,
+       "pos": "M"
+      },
+      {
+       "name": "Vítinha",
+       "shirt": 17,
+       "pos": "M"
+      },
+      {
+       "name": "Dro Fernández",
+       "shirt": 27,
+       "pos": "M"
+      },
+      {
+       "name": "Ousmane Dembélé",
+       "shirt": 10,
+       "pos": "F"
+      },
+      {
+       "name": "Senny Mayulu",
+       "shirt": 24,
+       "pos": "F"
+      },
+      {
+       "name": "Mika Godts",
+       "shirt": 22,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Maghnes Akliouche",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Beraldo",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Lucas Digne",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Ferrán Torres",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Quentin Ndjantou",
+       "shirt": 47,
+       "pos": "?"
+      },
+      {
+       "name": "Lucas Chevalier",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Ilya Zabarnyi",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "João Neves",
+       "shirt": 87,
+       "pos": "?"
+      },
+      {
+       "name": "Fabián Ruiz",
+       "shirt": 8,
+       "pos": "?"
+      }
+     ]
+    },
+    "LOR": {
+     "team": "LOR",
+     "formation": "3-4-2-1",
+     "coach": "Alexandre Dujeux",
+     "xi": [
+      {
+       "name": "Yvon Mvogo",
+       "shirt": 38,
+       "pos": "G"
+      },
+      {
+       "name": "Nathaniel Adjei",
+       "shirt": 32,
+       "pos": "D"
+      },
+      {
+       "name": "Montassar Talbi",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Nosa Edward Obaretin",
+       "shirt": 55,
+       "pos": "D"
+      },
+      {
+       "name": "Dembo Sylla",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Noah Cadiou",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Arthur Avom",
+       "shirt": 62,
+       "pos": "?"
+      },
+      {
+       "name": "Arsène Kouassi",
+       "shirt": 43,
+       "pos": "?"
+      },
+      {
+       "name": "Jean-Victor Makengo",
+       "shirt": 17,
+       "pos": "M"
+      },
+      {
+       "name": "Souleymane Faye",
+       "shirt": 19,
+       "pos": "M"
+      },
+      {
+       "name": "Mamadou Koné",
+       "shirt": 42,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Gabin Bernardeau",
+       "shirt": 33,
+       "pos": "?"
+      },
+      {
+       "name": "Ibrahima Baldé",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Srdjan Kuzmić",
+       "shirt": 30,
+       "pos": "?"
+      },
+      {
+       "name": "Théo Le Bris",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Noah Mbamba",
+       "shirt": 72,
+       "pos": "?"
+      },
+      {
+       "name": "Bingourou Kamara",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Alec Georgen",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Formose Mendy",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Aiyegun Tosin",
+       "shirt": 15,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 31,
+      "center": 25,
+      "right": 44
+     },
+     "firstHalf": {
+      "left": 24,
+      "center": 24,
+      "right": 52
+     },
+     "secondHalf": {
+      "left": 40,
+      "center": 27,
+      "right": 33
+     }
+    },
+    "away": {
+     "total": {
+      "left": 35,
+      "center": 27,
+      "right": 38
+     },
+     "firstHalf": {
+      "left": 16,
+      "center": 28,
+      "right": 56
+     },
+     "secondHalf": {
+      "left": 44,
+      "center": 27,
+      "right": 29
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 2,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T06:06:42.621Z",
+   "heat": null
   }
  },
  "attempts": {
   "PSG|LYO": {
-   "at": "2026-11-28T19:43:42.536Z",
+   "at": "2026-11-29T06:06:39.511Z",
    "reason": "日期不一致(FotMob 2026-10-26)",
    "matchId": "5802972",
    "label": "PSG–LYO"
   }
  },
- "updatedAt": "2026-11-28T19:43:43.161Z",
+ "updatedAt": "2026-11-29T06:06:42.622Z",
  "deferred": {}
 }
