@@ -157376,16 +157376,3006 @@
    "extractVersion": 2,
    "fetchedAt": "2026-11-29T06:06:42.621Z",
    "heat": null
+  },
+  "AUX|MAR": {
+   "key": "AUX|MAR",
+   "season": "2026-27",
+   "date": "2026-11-29",
+   "matchId": "5803001",
+   "home": "AUX",
+   "away": "MAR",
+   "score": [
+    0,
+    2
+   ],
+   "providerScore": [
+    0,
+    2
+   ],
+   "teamStats": {
+    "AUX": {
+     "possession": 30,
+     "shots": 17,
+     "shotsOn": 4,
+     "shotsOff": 7,
+     "blockedShots": 6,
+     "blocksMade": 4,
+     "corners": 7,
+     "offsides": 0,
+     "fouls": 13,
+     "saves": 3,
+     "passes": 339,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.92
+    },
+    "MAR": {
+     "possession": 70,
+     "shots": 13,
+     "shotsOn": 5,
+     "shotsOff": 4,
+     "blockedShots": 4,
+     "blocksMade": 5,
+     "corners": 7,
+     "offsides": 1,
+     "fouls": 10,
+     "saves": 4,
+     "passes": 810,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.93
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "AUX": {
+     "touches_opp_box": 18,
+     "big_chance": 0,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 8,
+     "shots_outside_box": 9,
+     "expected_goals_open_play": 0.89,
+     "expected_goals_set_play": 0.03,
+     "expected_goals_non_penalty": 0.92,
+     "expected_goals_on_target": 0.27,
+     "own_half_passes": 148,
+     "opposition_half_passes": 146,
+     "long_balls_accurate": 9,
+     "long_balls_accurate_pct": 32,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 22,
+     "player_throws": 16,
+     "matchstats.headers.tackles": 28,
+     "interceptions": 10,
+     "clearances": 15,
+     "duel_won": 55,
+     "ground_duels_won": 46,
+     "ground_duels_won_pct": 51,
+     "aerials_won": 9,
+     "aerials_won_pct": 56,
+     "dribbles_succeeded": 9,
+     "dribbles_succeeded_pct": 36,
+     "red_cards": 1
+    },
+    "MAR": {
+     "touches_opp_box": 34,
+     "big_chance": 4,
+     "big_chance_missed_title": 3,
+     "yellow_cards": 0,
+     "shots_woodwork": 0,
+     "shots_inside_box": 11,
+     "shots_outside_box": 2,
+     "expected_goals_open_play": 0.68,
+     "expected_goals_set_play": 0.46,
+     "expected_goals_non_penalty": 1.14,
+     "expected_goals_on_target": 1.97,
+     "own_half_passes": 346,
+     "opposition_half_passes": 410,
+     "long_balls_accurate": 21,
+     "long_balls_accurate_pct": 60,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 25,
+     "player_throws": 18,
+     "matchstats.headers.tackles": 21,
+     "interceptions": 10,
+     "clearances": 17,
+     "duel_won": 51,
+     "ground_duels_won": 44,
+     "ground_duels_won_pct": 49,
+     "aerials_won": 7,
+     "aerials_won_pct": 44,
+     "dribbles_succeeded": 12,
+     "dribbles_succeeded_pct": 40,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     30,
+     70
+    ],
+    "h1": [
+     34,
+     66
+    ],
+    "h2": [
+     26,
+     74
+    ]
+   },
+   "events": [
+    {
+     "minute": 5,
+     "extra": null,
+     "team": "MAR",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Amine Gouiri"
+    },
+    {
+     "minute": 45,
+     "extra": 2,
+     "team": "AUX",
+     "type": "Card",
+     "detail": "Red Card",
+     "player": "Axel Tuanzebe"
+    },
+    {
+     "minute": 45,
+     "extra": 4,
+     "team": "MAR",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Igor Paixão"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "AUX",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Rayan Mandengue",
+     "injured": false
+    },
+    {
+     "minute": 50,
+     "extra": null,
+     "team": "AUX",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Rayan Mandengue"
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "AUX",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Marvin Senaya"
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "AUX",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Will Still"
+    },
+    {
+     "minute": 59,
+     "extra": 0,
+     "team": "AUX",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Rémy Lascary",
+     "injured": true
+    },
+    {
+     "minute": 70,
+     "extra": 0,
+     "team": "AUX",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Lamfia Dioubaté",
+     "injured": false
+    },
+    {
+     "minute": 70,
+     "extra": 0,
+     "team": "MAR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Angel Gomes",
+     "injured": false
+    },
+    {
+     "minute": 77,
+     "extra": 0,
+     "team": "AUX",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Arthur Piedfort",
+     "injured": true
+    },
+    {
+     "minute": 87,
+     "extra": null,
+     "team": "AUX",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Rémy Lascary"
+    },
+    {
+     "minute": 88,
+     "extra": 0,
+     "team": "MAR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Nouhoum Kamissoko",
+     "injured": false
+    },
+    {
+     "minute": 88,
+     "extra": 0,
+     "team": "MAR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Kelyann Bezahaf",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "team": "MAR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Neal Maupay",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 1,
+     "team": "MAR",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Keyliane Abdallah",
+     "injured": false
+    }
+   ],
+   "shots": [
+    {
+     "min": 2,
+     "extra": null,
+     "team": "AUX",
+     "player": "Fredrik Oppegård",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.049,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.2,
+     "y": 47.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 5,
+     "extra": null,
+     "team": "MAR",
+     "player": "Amine Gouiri",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.065,
+     "xgot": 0.505,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.4,
+     "y": 21.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 12,
+     "extra": null,
+     "team": "MAR",
+     "player": "Himad Abdelli",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.034,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 86.7,
+     "y": 35.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 14,
+     "extra": null,
+     "team": "MAR",
+     "player": "Nayef Aguerd",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.03,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 31,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "AUX",
+     "player": "Naouirou Ahamada",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.011,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81.2,
+     "y": 44.5,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 31,
+     "extra": null,
+     "team": "AUX",
+     "player": "Naouirou Ahamada",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.8,
+     "y": 50.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "AUX",
+     "player": "Pierre Ekwah",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.011,
+     "xgot": 0.009,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.7,
+     "y": 22.2,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 37,
+     "extra": null,
+     "team": "AUX",
+     "player": "Naouirou Ahamada",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.014,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.6,
+     "y": 33.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "AUX",
+     "player": "Telli Siwe",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.255,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101,
+     "y": 37.7,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "AUX",
+     "player": "Marvin Senaya",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.073,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.7,
+     "y": 25.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 42,
+     "extra": null,
+     "team": "AUX",
+     "player": "Naouirou Ahamada",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.038,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.4,
+     "y": 41.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "AUX",
+     "player": "Marvin Senaya",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.022,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.2,
+     "y": 20.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "AUX",
+     "player": "Telli Siwe",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.083,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.5,
+     "y": 43.7,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 4,
+     "team": "MAR",
+     "player": "Igor Paixão",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.788,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "MAR",
+     "player": "Amine Gouiri",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0.03,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85,
+     "y": 45.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "AUX",
+     "player": "Rayan Mandengue",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.197,
+     "xgot": 0.13,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.1,
+     "y": 47.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "AUX",
+     "player": "Romain Faivre",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.2,
+     "y": 36.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 49,
+     "extra": null,
+     "team": "AUX",
+     "player": "Cameron Archer",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 81,
+     "y": 41.1,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "MAR",
+     "player": "Pierre-Emile Højbjerg",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.053,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 28,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 51,
+     "extra": null,
+     "team": "MAR",
+     "player": "Nayef Aguerd",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.176,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 36,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "AUX",
+     "player": "Romain Faivre",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 85.5,
+     "y": 22.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "team": "AUX",
+     "player": "Romain Faivre",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.01,
+     "xgot": 0.026,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 57.8,
+     "y": 24.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "MAR",
+     "player": "Igor Paixão",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.083,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.3,
+     "y": 35,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 66,
+     "extra": null,
+     "team": "MAR",
+     "player": "Pierre-Emile Højbjerg",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.1,
+     "xgot": 0.228,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.6,
+     "y": 42.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "team": "MAR",
+     "player": "Amine Gouiri",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.102,
+     "xgot": 0.421,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 46,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "team": "MAR",
+     "player": "Amine Gouiri",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.109,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.1,
+     "y": 45.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "team": "AUX",
+     "player": "Rémy Lascary",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83,
+     "y": 43.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "MAR",
+     "player": "Amine Gouiri",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.269,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "MAR",
+     "player": "Nayef Aguerd",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.1,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97,
+     "y": 34.8,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 86,
+     "extra": null,
+     "team": "AUX",
+     "player": "Naouirou Ahamada",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.011,
+     "xgot": 0.108,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.7,
+     "y": 49.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -16
+    ],
+    [
+     2,
+     -5
+    ],
+    [
+     3,
+     -22
+    ],
+    [
+     4,
+     -33
+    ],
+    [
+     5,
+     -71
+    ],
+    [
+     6,
+     -54
+    ],
+    [
+     7,
+     -38
+    ],
+    [
+     8,
+     -27
+    ],
+    [
+     9,
+     -38
+    ],
+    [
+     10,
+     -43
+    ],
+    [
+     11,
+     -43
+    ],
+    [
+     12,
+     -60
+    ],
+    [
+     13,
+     -60
+    ],
+    [
+     14,
+     -68
+    ],
+    [
+     15,
+     -24
+    ],
+    [
+     16,
+     -8
+    ],
+    [
+     17,
+     -5
+    ],
+    [
+     18,
+     -38
+    ],
+    [
+     19,
+     -68
+    ],
+    [
+     20,
+     -30
+    ],
+    [
+     21,
+     -14
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     23,
+     -11
+    ],
+    [
+     24,
+     -38
+    ],
+    [
+     25,
+     -65
+    ],
+    [
+     26,
+     -57
+    ],
+    [
+     27,
+     -3
+    ],
+    [
+     28,
+     27
+    ],
+    [
+     29,
+     14
+    ],
+    [
+     30,
+     -43
+    ],
+    [
+     31,
+     -41
+    ],
+    [
+     32,
+     19
+    ],
+    [
+     33,
+     100
+    ],
+    [
+     34,
+     98
+    ],
+    [
+     35,
+     49
+    ],
+    [
+     36,
+     0
+    ],
+    [
+     37,
+     22
+    ],
+    [
+     38,
+     27
+    ],
+    [
+     39,
+     22
+    ],
+    [
+     40,
+     -11
+    ],
+    [
+     41,
+     81
+    ],
+    [
+     42,
+     90
+    ],
+    [
+     43,
+     100
+    ],
+    [
+     44,
+     46
+    ],
+    [
+     45,
+     27
+    ],
+    [
+     45.5,
+     -24
+    ],
+    [
+     46,
+     -5
+    ],
+    [
+     47,
+     0
+    ],
+    [
+     48,
+     0
+    ],
+    [
+     49,
+     11
+    ],
+    [
+     50,
+     -5
+    ],
+    [
+     51,
+     -16
+    ],
+    [
+     52,
+     -5
+    ],
+    [
+     53,
+     -5
+    ],
+    [
+     54,
+     -22
+    ],
+    [
+     55,
+     -43
+    ],
+    [
+     56,
+     -65
+    ],
+    [
+     57,
+     -43
+    ],
+    [
+     58,
+     -60
+    ],
+    [
+     59,
+     -27
+    ],
+    [
+     60,
+     -33
+    ],
+    [
+     61,
+     -33
+    ],
+    [
+     62,
+     -38
+    ],
+    [
+     63,
+     -30
+    ],
+    [
+     64,
+     -22
+    ],
+    [
+     65,
+     -49
+    ],
+    [
+     66,
+     -95
+    ],
+    [
+     67,
+     -87
+    ],
+    [
+     68,
+     -52
+    ],
+    [
+     69,
+     -19
+    ],
+    [
+     70,
+     -8
+    ],
+    [
+     71,
+     -27
+    ],
+    [
+     72,
+     -54
+    ],
+    [
+     73,
+     -54
+    ],
+    [
+     74,
+     -38
+    ],
+    [
+     75,
+     -16
+    ],
+    [
+     76,
+     -33
+    ],
+    [
+     77,
+     -38
+    ],
+    [
+     78,
+     -38
+    ],
+    [
+     79,
+     -33
+    ],
+    [
+     80,
+     -52
+    ],
+    [
+     81,
+     -14
+    ],
+    [
+     82,
+     -14
+    ],
+    [
+     83,
+     5
+    ],
+    [
+     84,
+     -5
+    ],
+    [
+     85,
+     0
+    ],
+    [
+     86,
+     27
+    ],
+    [
+     87,
+     33
+    ],
+    [
+     88,
+     22
+    ],
+    [
+     89,
+     -16
+    ],
+    [
+     90,
+     -46
+    ],
+    [
+     90.5,
+     -38
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "AUX": {
+     "team": "AUX",
+     "formation": "3-4-2-1",
+     "coach": "Will Still",
+     "xi": [
+      {
+       "name": "Paul Nardi",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Axel Tuanzebe",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Sinaly Diomandé",
+       "shirt": 20,
+       "pos": "D"
+      },
+      {
+       "name": "Telli Siwe",
+       "shirt": 13,
+       "pos": "D"
+      },
+      {
+       "name": "Marvin Senaya",
+       "shirt": 29,
+       "pos": "?"
+      },
+      {
+       "name": "Naouirou Ahamada",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Pierre Ekwah",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Fredrik Oppegård",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "Romain Faivre",
+       "shirt": 21,
+       "pos": "M"
+      },
+      {
+       "name": "Kévin Danois",
+       "shirt": 5,
+       "pos": "M"
+      },
+      {
+       "name": "Cameron Archer",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Rayan Mandengue",
+       "shirt": 32,
+       "pos": "?"
+      },
+      {
+       "name": "Rémy Lascary",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Lamfia Dioubaté",
+       "shirt": 34,
+       "pos": "?"
+      },
+      {
+       "name": "Arthur Piedfort",
+       "shirt": 46,
+       "pos": "?"
+      },
+      {
+       "name": "Mamadou Diop",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Clément Akpa",
+       "shirt": 92,
+       "pos": "?"
+      },
+      {
+       "name": "Christ Makosso",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Aristide Zossou",
+       "shirt": 77,
+       "pos": "?"
+      },
+      {
+       "name": "Youssef Khoudda",
+       "shirt": 47,
+       "pos": "?"
+      }
+     ]
+    },
+    "MAR": {
+     "team": "MAR",
+     "formation": "4-2-3-1",
+     "coach": "Bruno Génésio",
+     "xi": [
+      {
+       "name": "Jeffrey De Lange",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Timothy Weah",
+       "shirt": 22,
+       "pos": "D"
+      },
+      {
+       "name": "CJ Egan-Riley",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Nayef Aguerd",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Ulisses Garcia",
+       "shirt": 25,
+       "pos": "D"
+      },
+      {
+       "name": "Pierre-Emile Højbjerg",
+       "shirt": 23,
+       "pos": "?"
+      },
+      {
+       "name": "Tochukwu Nnadi",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Amine Harit",
+       "shirt": 77,
+       "pos": "M"
+      },
+      {
+       "name": "Himad Abdelli",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Igor Paixão",
+       "shirt": 14,
+       "pos": "M"
+      },
+      {
+       "name": "Amine Gouiri",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Angel Gomes",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Kelyann Bezahaf",
+       "shirt": 74,
+       "pos": "?"
+      },
+      {
+       "name": "Nouhoum Kamissoko",
+       "shirt": 42,
+       "pos": "?"
+      },
+      {
+       "name": "Keyliane Abdallah",
+       "shirt": 48,
+       "pos": "?"
+      },
+      {
+       "name": "Neal Maupay",
+       "shirt": 11,
+       "pos": "?"
+      },
+      {
+       "name": "Théo Vermot",
+       "shirt": 92,
+       "pos": "?"
+      },
+      {
+       "name": "Bamo Meïté",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Alexi Koum",
+       "shirt": 46,
+       "pos": "?"
+      },
+      {
+       "name": "Ugo Lamare El Kadmiri",
+       "shirt": 84,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 39,
+      "center": 27,
+      "right": 34
+     },
+     "firstHalf": {
+      "left": 39,
+      "center": 25,
+      "right": 36
+     },
+     "secondHalf": {
+      "left": 40,
+      "center": 32,
+      "right": 28
+     }
+    },
+    "away": {
+     "total": {
+      "left": 49,
+      "center": 16,
+      "right": 35
+     },
+     "firstHalf": {
+      "left": 46,
+      "center": 15,
+      "right": 39
+     },
+     "secondHalf": {
+      "left": 51,
+      "center": 17,
+      "right": 32
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 2,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T20:04:46.711Z",
+   "heat": null
+  },
+  "TOU|REN": {
+   "key": "TOU|REN",
+   "season": "2026-27",
+   "date": "2026-11-29",
+   "matchId": "5803008",
+   "home": "TOU",
+   "away": "REN",
+   "score": [
+    3,
+    2
+   ],
+   "providerScore": [
+    3,
+    2
+   ],
+   "teamStats": {
+    "TOU": {
+     "possession": 38,
+     "shots": 9,
+     "shotsOn": 4,
+     "shotsOff": 3,
+     "blockedShots": 2,
+     "blocksMade": 8,
+     "corners": 2,
+     "offsides": 1,
+     "fouls": 12,
+     "saves": 5,
+     "passes": 411,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.41
+    },
+    "REN": {
+     "possession": 62,
+     "shots": 22,
+     "shotsOn": 7,
+     "shotsOff": 4,
+     "blockedShots": 11,
+     "blocksMade": 2,
+     "corners": 10,
+     "offsides": 2,
+     "fouls": 11,
+     "saves": 1,
+     "passes": 649,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.73
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "TOU": {
+     "touches_opp_box": 11,
+     "big_chance": 5,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 1,
+     "shots_woodwork": 1,
+     "shots_inside_box": 9,
+     "shots_outside_box": 0,
+     "expected_goals_open_play": 0.71,
+     "expected_goals_set_play": 0.91,
+     "expected_goals_non_penalty": 1.62,
+     "expected_goals_on_target": 2.41,
+     "own_half_passes": 243,
+     "opposition_half_passes": 105,
+     "long_balls_accurate": 23,
+     "long_balls_accurate_pct": 45,
+     "accurate_crosses": 3,
+     "accurate_crosses_pct": 75,
+     "player_throws": 11,
+     "matchstats.headers.tackles": 21,
+     "interceptions": 6,
+     "clearances": 42,
+     "duel_won": 46,
+     "ground_duels_won": 38,
+     "ground_duels_won_pct": 54,
+     "aerials_won": 8,
+     "aerials_won_pct": 47,
+     "dribbles_succeeded": 6,
+     "dribbles_succeeded_pct": 50,
+     "red_cards": 0
+    },
+    "REN": {
+     "touches_opp_box": 36,
+     "big_chance": 1,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 10,
+     "shots_outside_box": 12,
+     "expected_goals_open_play": 0.69,
+     "expected_goals_set_play": 0.26,
+     "expected_goals_non_penalty": 0.94,
+     "expected_goals_on_target": 1.66,
+     "own_half_passes": 233,
+     "opposition_half_passes": 354,
+     "long_balls_accurate": 19,
+     "long_balls_accurate_pct": 50,
+     "accurate_crosses": 6,
+     "accurate_crosses_pct": 24,
+     "player_throws": 20,
+     "matchstats.headers.tackles": 13,
+     "interceptions": 11,
+     "clearances": 6,
+     "duel_won": 41,
+     "ground_duels_won": 32,
+     "ground_duels_won_pct": 46,
+     "aerials_won": 9,
+     "aerials_won_pct": 53,
+     "dribbles_succeeded": 8,
+     "dribbles_succeeded_pct": 44,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     38,
+     62
+    ],
+    "h1": [
+     38,
+     62
+    ],
+    "h2": [
+     39,
+     61
+    ]
+   },
+   "events": [
+    {
+     "minute": 2,
+     "extra": null,
+     "team": "TOU",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Sion Oppong"
+    },
+    {
+     "minute": 20,
+     "extra": null,
+     "team": "REN",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Mahamadou Nagida"
+    },
+    {
+     "minute": 21,
+     "extra": null,
+     "team": "TOU",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Casper Tengstedt"
+    },
+    {
+     "minute": 36,
+     "extra": null,
+     "team": "REN",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Quentin Merlin"
+    },
+    {
+     "minute": 46,
+     "extra": 0,
+     "team": "TOU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Seny Koumbassa",
+     "injured": true
+    },
+    {
+     "minute": 56,
+     "extra": null,
+     "team": "REN",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Henrick Do Marcolino"
+    },
+    {
+     "minute": 57,
+     "extra": null,
+     "team": "TOU",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Aron Dønnum"
+    },
+    {
+     "minute": 63,
+     "extra": null,
+     "team": "TOU",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Thomas Jørgensen"
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "REN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Arnaud Nordin",
+     "injured": false
+    },
+    {
+     "minute": 66,
+     "extra": 0,
+     "team": "REN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Elías Legendre",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "TOU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Alexis Vossah",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "TOU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Santiago Hidalgo",
+     "injured": false
+    },
+    {
+     "minute": 75,
+     "extra": 0,
+     "team": "REN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Bryan Reynolds",
+     "injured": false
+    },
+    {
+     "minute": 76,
+     "extra": 0,
+     "team": "TOU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Ilyas Azizi",
+     "injured": false
+    },
+    {
+     "minute": 89,
+     "extra": 0,
+     "team": "REN",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Eliezer Mayenda",
+     "injured": true
+    },
+    {
+     "minute": 89,
+     "extra": 0,
+     "team": "TOU",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Aron Dønnum",
+     "injured": false
+    },
+    {
+     "minute": 90,
+     "extra": 5,
+     "team": "REN",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Estéban Lepaul"
+    },
+    {
+     "minute": 90,
+     "extra": 12,
+     "team": "REN",
+     "type": "Goal",
+     "detail": "Penalty",
+     "player": "Estéban Lepaul"
+    }
+   ],
+   "shots": [
+    {
+     "min": 1,
+     "extra": null,
+     "team": "TOU",
+     "player": "Jacen Russell-Rowe",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.028,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.2,
+     "y": 23.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 1,
+     "extra": null,
+     "team": "TOU",
+     "player": "Casper Tengstedt",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.107,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.6,
+     "y": 32,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 2,
+     "extra": null,
+     "team": "TOU",
+     "player": "Rasmus Nicolaisen",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.105,
+     "xgot": 0.243,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.1,
+     "y": 34.7,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 2,
+     "extra": null,
+     "team": "TOU",
+     "player": "Sion Oppong",
+     "type": "Goal",
+     "situation": "FromCorner",
+     "xg": 0.782,
+     "xgot": 0.823,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.9,
+     "y": 31.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 21,
+     "extra": null,
+     "team": "TOU",
+     "player": "Casper Tengstedt",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.766,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 26,
+     "extra": null,
+     "team": "REN",
+     "player": "Mahamadou Nagida",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.038,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.7,
+     "y": 31.3,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 35,
+     "extra": null,
+     "team": "REN",
+     "player": "Boulaye Dia",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.031,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.6,
+     "y": 43.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 35,
+     "extra": null,
+     "team": "TOU",
+     "player": "Jacen Russell-Rowe",
+     "type": "AttemptSaved",
+     "situation": "FastBreak",
+     "xg": 0.084,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.8,
+     "y": 24,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 39,
+     "extra": null,
+     "team": "REN",
+     "player": "Estéban Lepaul",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.055,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.1,
+     "y": 25,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 41,
+     "extra": null,
+     "team": "TOU",
+     "player": "Casper Tengstedt",
+     "type": "Post",
+     "situation": "RegularPlay",
+     "xg": 0.149,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.4,
+     "y": 24.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 3,
+     "team": "REN",
+     "player": "Mousa Al Tamari",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.025,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.2,
+     "y": 39.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "REN",
+     "player": "Mahamadou Nagida",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 76.5,
+     "y": 23.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 59,
+     "extra": null,
+     "team": "REN",
+     "player": "Mousa Al Tamari",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.124,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.9,
+     "y": 39.5,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "REN",
+     "player": "Sebastian Szymański",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.034,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 88.8,
+     "y": 43.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "team": "TOU",
+     "player": "Thomas Jørgensen",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.39,
+     "xgot": 0.46,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 89.9,
+     "y": 29.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 65,
+     "extra": null,
+     "team": "REN",
+     "player": "Mahamadou Nagida",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.029,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 82.7,
+     "y": 29.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 67,
+     "extra": null,
+     "team": "REN",
+     "player": "Quentin Merlin",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.019,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.7,
+     "y": 50.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "REN",
+     "player": "Arnaud Nordin",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.103,
+     "xgot": 0.464,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.5,
+     "y": 37.2,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 69,
+     "extra": null,
+     "team": "REN",
+     "player": "Elías Legendre",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.012,
+     "xgot": 0.142,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.6,
+     "y": 53.5,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "REN",
+     "player": "Estéban Lepaul",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.07,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98.4,
+     "y": 24.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "REN",
+     "player": "Anthony Rouault",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.097,
+     "xgot": 0.113,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 98,
+     "y": 37.7,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 78,
+     "extra": null,
+     "team": "REN",
+     "player": "Bryan Reynolds",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.026,
+     "xgot": 0.015,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.4,
+     "y": 19,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 80,
+     "extra": null,
+     "team": "REN",
+     "player": "Valentin Rongier",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.104,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 88,
+     "y": 33.9,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 1,
+     "team": "REN",
+     "player": "Elías Legendre",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.021,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80,
+     "y": 48.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "REN",
+     "player": "Valentin Rongier",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.028,
+     "xgot": 0.072,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 84.5,
+     "y": 42.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 2,
+     "team": "REN",
+     "player": "Anthony Rouault",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.011,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.9,
+     "y": 37.8,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 3,
+     "team": "REN",
+     "player": "Sebastian Szymański",
+     "type": "AttemptSaved",
+     "situation": "FreeKick",
+     "xg": 0.042,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 95,
+     "y": 11.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 5,
+     "team": "REN",
+     "player": "Estéban Lepaul",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.03,
+     "xgot": 0.136,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.8,
+     "y": 38.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 7,
+     "team": "TOU",
+     "player": "Christ Tapé",
+     "type": "Miss",
+     "situation": "FastBreak",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 47.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 8,
+     "team": "REN",
+     "player": "Anthony Rouault",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.026,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 37.7,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 12,
+     "team": "REN",
+     "player": "Estéban Lepaul",
+     "type": "Goal",
+     "situation": "Penalty",
+     "xg": 0.788,
+     "xgot": 0.716,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94,
+     "y": 34,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     35
+    ],
+    [
+     2,
+     95
+    ],
+    [
+     3,
+     95
+    ],
+    [
+     4,
+     60
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     -16
+    ],
+    [
+     7,
+     -22
+    ],
+    [
+     8,
+     -16
+    ],
+    [
+     9,
+     -5
+    ],
+    [
+     10,
+     -11
+    ],
+    [
+     11,
+     -16
+    ],
+    [
+     12,
+     -11
+    ],
+    [
+     13,
+     41
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     15,
+     -3
+    ],
+    [
+     16,
+     -35
+    ],
+    [
+     17,
+     -30
+    ],
+    [
+     18,
+     -19
+    ],
+    [
+     19,
+     -38
+    ],
+    [
+     20,
+     22
+    ],
+    [
+     21,
+     27
+    ],
+    [
+     22,
+     38
+    ],
+    [
+     23,
+     -5
+    ],
+    [
+     24,
+     -16
+    ],
+    [
+     25,
+     -33
+    ],
+    [
+     26,
+     -22
+    ],
+    [
+     27,
+     -49
+    ],
+    [
+     28,
+     -57
+    ],
+    [
+     29,
+     -54
+    ],
+    [
+     30,
+     -22
+    ],
+    [
+     31,
+     19
+    ],
+    [
+     32,
+     27
+    ],
+    [
+     33,
+     33
+    ],
+    [
+     34,
+     -30
+    ],
+    [
+     35,
+     -52
+    ],
+    [
+     36,
+     -57
+    ],
+    [
+     37,
+     5
+    ],
+    [
+     38,
+     11
+    ],
+    [
+     39,
+     -11
+    ],
+    [
+     40,
+     -22
+    ],
+    [
+     41,
+     -16
+    ],
+    [
+     42,
+     11
+    ],
+    [
+     43,
+     5
+    ],
+    [
+     44,
+     3
+    ],
+    [
+     45,
+     -19
+    ],
+    [
+     45.5,
+     -34
+    ],
+    [
+     46,
+     -16
+    ],
+    [
+     47,
+     -8
+    ],
+    [
+     48,
+     -8
+    ],
+    [
+     49,
+     8
+    ],
+    [
+     50,
+     0
+    ],
+    [
+     51,
+     0
+    ],
+    [
+     52,
+     5
+    ],
+    [
+     53,
+     5
+    ],
+    [
+     54,
+     -5
+    ],
+    [
+     55,
+     -11
+    ],
+    [
+     56,
+     -16
+    ],
+    [
+     57,
+     5
+    ],
+    [
+     58,
+     0
+    ],
+    [
+     59,
+     -71
+    ],
+    [
+     60,
+     -81
+    ],
+    [
+     61,
+     -98
+    ],
+    [
+     62,
+     -16
+    ],
+    [
+     63,
+     33
+    ],
+    [
+     64,
+     43
+    ],
+    [
+     65,
+     38
+    ],
+    [
+     66,
+     -11
+    ],
+    [
+     67,
+     -52
+    ],
+    [
+     68,
+     -79
+    ],
+    [
+     69,
+     -90
+    ],
+    [
+     70,
+     -49
+    ],
+    [
+     71,
+     -22
+    ],
+    [
+     72,
+     -11
+    ],
+    [
+     73,
+     -11
+    ],
+    [
+     74,
+     -92
+    ],
+    [
+     75,
+     -92
+    ],
+    [
+     76,
+     -87
+    ],
+    [
+     77,
+     -33
+    ],
+    [
+     78,
+     -65
+    ],
+    [
+     79,
+     -65
+    ],
+    [
+     80,
+     -41
+    ],
+    [
+     81,
+     -19
+    ],
+    [
+     82,
+     -52
+    ],
+    [
+     83,
+     -54
+    ],
+    [
+     84,
+     -43
+    ],
+    [
+     85,
+     -5
+    ],
+    [
+     86,
+     16
+    ],
+    [
+     87,
+     22
+    ],
+    [
+     88,
+     16
+    ],
+    [
+     89,
+     0
+    ],
+    [
+     90,
+     -11
+    ],
+    [
+     90.5,
+     -26
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "TOU": {
+     "team": "TOU",
+     "formation": "4-4-2",
+     "coach": "Jens Berthel Askou",
+     "xi": [
+      {
+       "name": "Guillaume Restes",
+       "shirt": 16,
+       "pos": "G"
+      },
+      {
+       "name": "Ismaïl Diallo",
+       "shirt": 94,
+       "pos": "D"
+      },
+      {
+       "name": "Mark McKenzie",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Rasmus Nicolaisen",
+       "shirt": 2,
+       "pos": "D"
+      },
+      {
+       "name": "Christ Tapé",
+       "shirt": 12,
+       "pos": "D"
+      },
+      {
+       "name": "Thomas Jørgensen",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Niko Sigur",
+       "shirt": 14,
+       "pos": "M"
+      },
+      {
+       "name": "Cristian Cásseres",
+       "shirt": 23,
+       "pos": "M"
+      },
+      {
+       "name": "Sion Oppong",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Jacen Russell-Rowe",
+       "shirt": 13,
+       "pos": "F"
+      },
+      {
+       "name": "Casper Tengstedt",
+       "shirt": 20,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Seny Koumbassa",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Alexis Vossah",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Santiago Hidalgo",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Ilyas Azizi",
+       "shirt": 37,
+       "pos": "?"
+      },
+      {
+       "name": "Aron Dønnum",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Mathys Niflore",
+       "shirt": 60,
+       "pos": "?"
+      },
+      {
+       "name": "Mathis Amougou",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Niklas Schmidt",
+       "shirt": 31,
+       "pos": "?"
+      },
+      {
+       "name": "Julián Vignolo",
+       "shirt": 7,
+       "pos": "?"
+      }
+     ]
+    },
+    "REN": {
+     "team": "REN",
+     "formation": "4-2-3-1",
+     "coach": "Sébastien Tambouret",
+     "xi": [
+      {
+       "name": "Kilian Belazzoug",
+       "shirt": 60,
+       "pos": "G"
+      },
+      {
+       "name": "Mahamadou Nagida",
+       "shirt": 18,
+       "pos": "D"
+      },
+      {
+       "name": "Abdelhamid Aït Boudlal",
+       "shirt": 48,
+       "pos": "D"
+      },
+      {
+       "name": "Anthony Rouault",
+       "shirt": 24,
+       "pos": "D"
+      },
+      {
+       "name": "Quentin Merlin",
+       "shirt": 26,
+       "pos": "D"
+      },
+      {
+       "name": "Valentin Rongier",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Henrick Do Marcolino",
+       "shirt": 65,
+       "pos": "?"
+      },
+      {
+       "name": "Boulaye Dia",
+       "shirt": 22,
+       "pos": "M"
+      },
+      {
+       "name": "Sebastian Szymański",
+       "shirt": 17,
+       "pos": "M"
+      },
+      {
+       "name": "Mousa Al Tamari",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Estéban Lepaul",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Elías Legendre",
+       "shirt": 35,
+       "pos": "?"
+      },
+      {
+       "name": "Arnaud Nordin",
+       "shirt": 70,
+       "pos": "?"
+      },
+      {
+       "name": "Bryan Reynolds",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Eliezer Mayenda",
+       "shirt": 12,
+       "pos": "?"
+      },
+      {
+       "name": "Nicolas Lemaître",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Gonçalo Oliveira",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Przemysław Frankowski",
+       "shirt": 95,
+       "pos": "?"
+      },
+      {
+       "name": "Ludovic Blas",
+       "shirt": 10,
+       "pos": "?"
+      },
+      {
+       "name": "Issa Soumaré",
+       "shirt": 90,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 44,
+      "center": 23,
+      "right": 33
+     },
+     "firstHalf": {
+      "left": 48,
+      "center": 28,
+      "right": 24
+     },
+     "secondHalf": {
+      "left": 35,
+      "center": 12,
+      "right": 53
+     }
+    },
+    "away": {
+     "total": {
+      "left": 29,
+      "center": 28,
+      "right": 43
+     },
+     "firstHalf": {
+      "left": 32,
+      "center": 24,
+      "right": 44
+     },
+     "secondHalf": {
+      "left": 25,
+      "center": 32,
+      "right": 43
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 5,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-29T20:04:47.333Z",
+   "heat": null
   }
  },
  "attempts": {
   "PSG|LYO": {
-   "at": "2026-11-29T06:06:39.511Z",
+   "at": "2026-11-29T20:04:46.091Z",
    "reason": "日期不一致(FotMob 2026-10-26)",
    "matchId": "5802972",
    "label": "PSG–LYO"
   }
  },
- "updatedAt": "2026-11-29T06:06:42.622Z",
+ "updatedAt": "2026-11-29T20:04:47.335Z",
  "deferred": {}
 }
