@@ -160366,16 +160366,1448 @@
    "extractVersion": 2,
    "fetchedAt": "2026-11-29T20:04:47.333Z",
    "heat": null
+  },
+  "LYO|MON": {
+   "key": "LYO|MON",
+   "season": "2026-27",
+   "date": "2026-11-29",
+   "matchId": "5803005",
+   "home": "LYO",
+   "away": "MON",
+   "score": [
+    1,
+    3
+   ],
+   "providerScore": [
+    1,
+    3
+   ],
+   "teamStats": {
+    "LYO": {
+     "possession": 60,
+     "shots": 13,
+     "shotsOn": 2,
+     "shotsOff": 7,
+     "blockedShots": 4,
+     "blocksMade": 5,
+     "corners": 1,
+     "offsides": 2,
+     "fouls": 19,
+     "saves": 3,
+     "passes": 621,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.93
+    },
+    "MON": {
+     "possession": 40,
+     "shots": 15,
+     "shotsOn": 6,
+     "shotsOff": 3,
+     "blockedShots": 6,
+     "blocksMade": 3,
+     "corners": 3,
+     "offsides": 0,
+     "fouls": 9,
+     "saves": 1,
+     "passes": 411,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 2.17
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "LYO": {
+     "touches_opp_box": 34,
+     "big_chance": 2,
+     "big_chance_missed_title": 2,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 10,
+     "shots_outside_box": 3,
+     "expected_goals_open_play": 0.78,
+     "expected_goals_set_play": 0.15,
+     "expected_goals_non_penalty": 0.93,
+     "expected_goals_on_target": 0.9,
+     "own_half_passes": 264,
+     "opposition_half_passes": 284,
+     "long_balls_accurate": 23,
+     "long_balls_accurate_pct": 53,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 22,
+     "player_throws": 21,
+     "matchstats.headers.tackles": 17,
+     "interceptions": 3,
+     "clearances": 23,
+     "duel_won": 45,
+     "ground_duels_won": 29,
+     "ground_duels_won_pct": 46,
+     "aerials_won": 16,
+     "aerials_won_pct": 76,
+     "dribbles_succeeded": 4,
+     "dribbles_succeeded_pct": 50,
+     "red_cards": 0
+    },
+    "MON": {
+     "touches_opp_box": 24,
+     "big_chance": 4,
+     "big_chance_missed_title": 1,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 11,
+     "shots_outside_box": 4,
+     "expected_goals_open_play": 1.89,
+     "expected_goals_set_play": 0.28,
+     "expected_goals_non_penalty": 2.17,
+     "expected_goals_on_target": 1.93,
+     "own_half_passes": 235,
+     "opposition_half_passes": 108,
+     "long_balls_accurate": 16,
+     "long_balls_accurate_pct": 33,
+     "accurate_crosses": 1,
+     "accurate_crosses_pct": 10,
+     "player_throws": 21,
+     "matchstats.headers.tackles": 7,
+     "interceptions": 7,
+     "clearances": 34,
+     "duel_won": 39,
+     "ground_duels_won": 34,
+     "ground_duels_won_pct": 54,
+     "aerials_won": 5,
+     "aerials_won_pct": 24,
+     "dribbles_succeeded": 10,
+     "dribbles_succeeded_pct": 45,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     60,
+     40
+    ],
+    "h1": [
+     58,
+     42
+    ],
+    "h2": [
+     63,
+     37
+    ]
+   },
+   "events": [
+    {
+     "minute": 15,
+     "extra": null,
+     "team": "LYO",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Keito Nakamura"
+    },
+    {
+     "minute": 23,
+     "extra": null,
+     "team": "MON",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Matthis Abline"
+    },
+    {
+     "minute": 34,
+     "extra": null,
+     "team": "MON",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Vanderson"
+    },
+    {
+     "minute": 58,
+     "extra": null,
+     "team": "MON",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Eric Dier"
+    },
+    {
+     "minute": 64,
+     "extra": null,
+     "team": "LYO",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Ernest Nuamah"
+    },
+    {
+     "minute": 71,
+     "extra": null,
+     "team": "MON",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Vanderson"
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "LYO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Kaïl Boudache",
+     "injured": false
+    },
+    {
+     "minute": 73,
+     "extra": 0,
+     "team": "LYO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Alejandro Gomes Rodríguez",
+     "injured": false
+    },
+    {
+     "minute": 77,
+     "extra": 0,
+     "team": "MON",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Flávio Nazinho",
+     "injured": false
+    },
+    {
+     "minute": 79,
+     "extra": 0,
+     "team": "LYO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Nicolás Tagliafico",
+     "injured": false
+    },
+    {
+     "minute": 81,
+     "extra": 0,
+     "team": "MON",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Edan Diop",
+     "injured": false
+    },
+    {
+     "minute": 85,
+     "extra": 0,
+     "team": "MON",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Anis Soubeir",
+     "injured": false
+    },
+    {
+     "minute": 86,
+     "extra": 0,
+     "team": "LYO",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Noah Nartey",
+     "injured": true
+    },
+    {
+     "minute": 87,
+     "extra": null,
+     "team": "LYO",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Kaïl Boudache"
+    },
+    {
+     "minute": 90,
+     "extra": 10,
+     "team": "MON",
+     "type": "Goal",
+     "detail": "Normal Goal",
+     "player": "Folarin Balogun"
+    }
+   ],
+   "shots": [
+    {
+     "min": 5,
+     "extra": null,
+     "team": "LYO",
+     "player": "Abner",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.05,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 30.2,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 14,
+     "extra": null,
+     "team": "LYO",
+     "player": "Ruben Kluivert",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.053,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.3,
+     "y": 35.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 15,
+     "extra": null,
+     "team": "LYO",
+     "player": "Keito Nakamura",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.15,
+     "xgot": 0.732,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.2,
+     "y": 30.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "LYO",
+     "player": "Keito Nakamura",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.046,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.4,
+     "y": 46.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "LYO",
+     "player": "Abner",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.044,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96,
+     "y": 34.4,
+     "foot": "Header",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "LYO",
+     "player": "Tanner Tessmann",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.089,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.5,
+     "y": 36.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "LYO",
+     "player": "Khalis Merah",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.099,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.8,
+     "y": 24.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 23,
+     "extra": null,
+     "team": "MON",
+     "player": "Matthis Abline",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.151,
+     "xgot": 0.305,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.1,
+     "y": 25.2,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 28,
+     "extra": null,
+     "team": "MON",
+     "player": "Matthis Abline",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.047,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93.3,
+     "y": 37.9,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 29,
+     "extra": null,
+     "team": "MON",
+     "player": "Matthis Abline",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.076,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.5,
+     "y": 40.9,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 30,
+     "extra": null,
+     "team": "MON",
+     "player": "Vanderson",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.038,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.1,
+     "y": 46.7,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 43,
+     "extra": null,
+     "team": "MON",
+     "player": "Matthis Abline",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.03,
+     "xgot": 0.015,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.2,
+     "y": 18.8,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 45,
+     "extra": 3,
+     "team": "LYO",
+     "player": "Tanner Tessmann",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.019,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77.2,
+     "y": 31.3,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "MON",
+     "player": "Lamine Camara",
+     "type": "AttemptSaved",
+     "situation": "IndividualPlay",
+     "xg": 0.04,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.4,
+     "y": 28.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 47,
+     "extra": null,
+     "team": "MON",
+     "player": "Takumi Minamino",
+     "type": "Miss",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.105,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.3,
+     "y": 39.7,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "MON",
+     "player": "Jordan Teze",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.02,
+     "xgot": 0.016,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.9,
+     "y": 19,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 52,
+     "extra": null,
+     "team": "MON",
+     "player": "Folarin Balogun",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.077,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.1,
+     "y": 26.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 53,
+     "extra": null,
+     "team": "MON",
+     "player": "Lamine Camara",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.8,
+     "y": 30.2,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "team": "MON",
+     "player": "Matthis Abline",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.7,
+     "y": 26.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 63,
+     "extra": null,
+     "team": "MON",
+     "player": "Jordan Teze",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.041,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 80.5,
+     "y": 28.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 68,
+     "extra": null,
+     "team": "LYO",
+     "player": "Zachary Athekame",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.056,
+     "xgot": 0.167,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.2,
+     "y": 21.3,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "MON",
+     "player": "Takumi Minamino",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.066,
+     "xgot": 0.13,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 99.8,
+     "y": 43.3,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 71,
+     "extra": null,
+     "team": "MON",
+     "player": "Vanderson",
+     "type": "Goal",
+     "situation": "RegularPlay",
+     "xg": 0.974,
+     "xgot": 0.995,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 101.3,
+     "y": 32.8,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 75,
+     "extra": null,
+     "team": "LYO",
+     "player": "Corentin Tolisso",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.072,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 93,
+     "y": 42.1,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 76,
+     "extra": null,
+     "team": "LYO",
+     "player": "Felix Bacher",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.012,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 73.3,
+     "y": 26.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 1,
+     "team": "LYO",
+     "player": "Noah Nartey",
+     "type": "AttemptSaved",
+     "situation": "SetPiece",
+     "xg": 0.021,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.7,
+     "y": 50.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 8,
+     "team": "LYO",
+     "player": "Kaïl Boudache",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.224,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 102.5,
+     "y": 27.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 10,
+     "team": "MON",
+     "player": "Folarin Balogun",
+     "type": "Goal",
+     "situation": "FastBreak",
+     "xg": 0.442,
+     "xgot": 0.467,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.9,
+     "y": 42.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     22
+    ],
+    [
+     3,
+     38
+    ],
+    [
+     4,
+     38
+    ],
+    [
+     5,
+     54
+    ],
+    [
+     6,
+     27
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     -19
+    ],
+    [
+     9,
+     -3
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     -33
+    ],
+    [
+     13,
+     -22
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     15,
+     90
+    ],
+    [
+     16,
+     79
+    ],
+    [
+     17,
+     49
+    ],
+    [
+     18,
+     5
+    ],
+    [
+     19,
+     33
+    ],
+    [
+     20,
+     27
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     22,
+     -5
+    ],
+    [
+     23,
+     -11
+    ],
+    [
+     24,
+     5
+    ],
+    [
+     25,
+     24
+    ],
+    [
+     26,
+     8
+    ],
+    [
+     27,
+     -19
+    ],
+    [
+     28,
+     -43
+    ],
+    [
+     29,
+     -27
+    ],
+    [
+     30,
+     -41
+    ],
+    [
+     31,
+     -46
+    ],
+    [
+     32,
+     -52
+    ],
+    [
+     33,
+     -27
+    ],
+    [
+     34,
+     -11
+    ],
+    [
+     35,
+     24
+    ],
+    [
+     36,
+     35
+    ],
+    [
+     37,
+     57
+    ],
+    [
+     38,
+     33
+    ],
+    [
+     39,
+     11
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     41,
+     -16
+    ],
+    [
+     42,
+     -27
+    ],
+    [
+     43,
+     -43
+    ],
+    [
+     44,
+     11
+    ],
+    [
+     45,
+     43
+    ],
+    [
+     45.5,
+     28
+    ],
+    [
+     46,
+     -16
+    ],
+    [
+     47,
+     -16
+    ],
+    [
+     48,
+     -27
+    ],
+    [
+     49,
+     -8
+    ],
+    [
+     50,
+     -24
+    ],
+    [
+     51,
+     -16
+    ],
+    [
+     52,
+     -76
+    ],
+    [
+     53,
+     -60
+    ],
+    [
+     54,
+     -57
+    ],
+    [
+     55,
+     19
+    ],
+    [
+     56,
+     19
+    ],
+    [
+     57,
+     14
+    ],
+    [
+     58,
+     -49
+    ],
+    [
+     59,
+     -43
+    ],
+    [
+     60,
+     -33
+    ],
+    [
+     61,
+     0
+    ],
+    [
+     62,
+     0
+    ],
+    [
+     63,
+     -27
+    ],
+    [
+     64,
+     -11
+    ],
+    [
+     65,
+     -16
+    ],
+    [
+     66,
+     8
+    ],
+    [
+     67,
+     3
+    ],
+    [
+     68,
+     30
+    ],
+    [
+     69,
+     54
+    ],
+    [
+     70,
+     65
+    ],
+    [
+     71,
+     33
+    ],
+    [
+     72,
+     5
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     74,
+     43
+    ],
+    [
+     75,
+     71
+    ],
+    [
+     76,
+     98
+    ],
+    [
+     77,
+     62
+    ],
+    [
+     78,
+     62
+    ],
+    [
+     79,
+     16
+    ],
+    [
+     80,
+     24
+    ],
+    [
+     81,
+     -3
+    ],
+    [
+     82,
+     11
+    ],
+    [
+     83,
+     71
+    ],
+    [
+     84,
+     71
+    ],
+    [
+     85,
+     60
+    ],
+    [
+     86,
+     0
+    ],
+    [
+     87,
+     0
+    ],
+    [
+     88,
+     -14
+    ],
+    [
+     89,
+     -14
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     90.5,
+     18
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "LYO": {
+     "team": "LYO",
+     "formation": "4-3-3",
+     "coach": "Carlos Vicens",
+     "xi": [
+      {
+       "name": "Dominik Greif",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Zachary Athekame",
+       "shirt": 13,
+       "pos": "D"
+      },
+      {
+       "name": "Felix Bacher",
+       "shirt": 20,
+       "pos": "D"
+      },
+      {
+       "name": "Moussa Niakhaté",
+       "shirt": 19,
+       "pos": "D"
+      },
+      {
+       "name": "Ruben Kluivert",
+       "shirt": 21,
+       "pos": "D"
+      },
+      {
+       "name": "Tanner Tessmann",
+       "shirt": 6,
+       "pos": "M"
+      },
+      {
+       "name": "Corentin Tolisso",
+       "shirt": 8,
+       "pos": "M"
+      },
+      {
+       "name": "Abner",
+       "shirt": 16,
+       "pos": "M"
+      },
+      {
+       "name": "Ernest Nuamah",
+       "shirt": 7,
+       "pos": "F"
+      },
+      {
+       "name": "Khalis Merah",
+       "shirt": 18,
+       "pos": "F"
+      },
+      {
+       "name": "Keito Nakamura",
+       "shirt": 11,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Kaïl Boudache",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Alejandro Gomes Rodríguez",
+       "shirt": 32,
+       "pos": "?"
+      },
+      {
+       "name": "Nicolás Tagliafico",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Noah Nartey",
+       "shirt": 99,
+       "pos": "?"
+      },
+      {
+       "name": "Rémy Descamps",
+       "shirt": 40,
+       "pos": "?"
+      },
+      {
+       "name": "Noham Kamara",
+       "shirt": 85,
+       "pos": "?"
+      },
+      {
+       "name": "Steeve Kango",
+       "shirt": 37,
+       "pos": "?"
+      },
+      {
+       "name": "Adil Hamdani",
+       "shirt": 44,
+       "pos": "?"
+      },
+      {
+       "name": "Rémi Himbert",
+       "shirt": 45,
+       "pos": "?"
+      }
+     ]
+    },
+    "MON": {
+     "team": "MON",
+     "formation": "3-4-2-1",
+     "coach": "Filipe Luís",
+     "xi": [
+      {
+       "name": "Lukás Hrádecky",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Jordan Teze",
+       "shirt": 4,
+       "pos": "D"
+      },
+      {
+       "name": "Sadibou Sané",
+       "shirt": 72,
+       "pos": "D"
+      },
+      {
+       "name": "Eric Dier",
+       "shirt": 15,
+       "pos": "D"
+      },
+      {
+       "name": "Vanderson",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Denis Zakaria",
+       "shirt": 6,
+       "pos": "?"
+      },
+      {
+       "name": "Lamine Camara",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Christian Mawissa",
+       "shirt": 13,
+       "pos": "?"
+      },
+      {
+       "name": "Takumi Minamino",
+       "shirt": 18,
+       "pos": "M"
+      },
+      {
+       "name": "Matthis Abline",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Folarin Balogun",
+       "shirt": 9,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Flávio Nazinho",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Edan Diop",
+       "shirt": 37,
+       "pos": "?"
+      },
+      {
+       "name": "Anis Soubeir",
+       "shirt": 46,
+       "pos": "?"
+      },
+      {
+       "name": "Jules Stawiecki",
+       "shirt": 40,
+       "pos": "?"
+      },
+      {
+       "name": "Ilane Touré",
+       "shirt": 49,
+       "pos": "?"
+      },
+      {
+       "name": "Safouane Benzahra",
+       "shirt": 47,
+       "pos": "?"
+      },
+      {
+       "name": "Ilies Belmokhtar",
+       "shirt": 48,
+       "pos": "?"
+      },
+      {
+       "name": "Mathys Detourbet",
+       "shirt": 7,
+       "pos": "?"
+      },
+      {
+       "name": "Mika Biereth",
+       "shirt": 14,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 46,
+      "center": 26,
+      "right": 28
+     },
+     "firstHalf": {
+      "left": 46,
+      "center": 25,
+      "right": 29
+     },
+     "secondHalf": {
+      "left": 47,
+      "center": 27,
+      "right": 26
+     }
+    },
+    "away": {
+     "total": {
+      "left": 43,
+      "center": 20,
+      "right": 37
+     },
+     "firstHalf": {
+      "left": 38,
+      "center": 16,
+      "right": 46
+     },
+     "secondHalf": {
+      "left": 47,
+      "center": 25,
+      "right": 28
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 4,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-11-30T06:47:11.256Z",
+   "heat": null
   }
  },
  "attempts": {
   "PSG|LYO": {
-   "at": "2026-11-29T20:04:46.091Z",
+   "at": "2026-11-30T06:47:10.628Z",
    "reason": "日期不一致(FotMob 2026-10-26)",
    "matchId": "5802972",
    "label": "PSG–LYO"
   }
  },
- "updatedAt": "2026-11-29T20:04:47.335Z",
+ "updatedAt": "2026-11-30T06:47:11.259Z",
  "deferred": {}
 }
