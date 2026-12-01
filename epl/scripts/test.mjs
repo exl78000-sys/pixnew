@@ -9490,10 +9490,13 @@ async function checkUpcomingPicks() {
     '勾選清單從資料長出來(聯賽照載得到的、盃賽與歐冠要有本季),不是手寫', list.slice(0, 60));
   ok(/C\.readCompPicks\(\)/.test(ov) && /C\.writeCompPicks\(/.test(ov) && /C\.shownComps\(upcomingComps, picks\)/.test(ov)
     && !/warroom:upcoming-comps/.test(ov), '頁面走 core 的讀寫與判斷,沒有自己再讀一次那個鍵');
-  ok(/const upcoming = all\.filter\(u => shown\.has\(u\.compKey\)\)/.test(ov) && /C\.table\(upcoming,/.test(ov),
-    '表只列勾著的賽事');
+  /* 2026-12-01(N2)起首屏多一列「今天」:先濾勾選(upcomingAll),再扣掉上了首屏的(upcoming)才進表 ——
+     表與首屏都只吃 upcomingAll,沒勾的賽事兩邊都不會出現 */
+  ok(/const upcomingAll = all\.filter\(u => shown\.has\(u\.compKey\)\)/.test(ov)
+    && /const upcoming = upcomingAll\.filter\(/.test(ov) && /pickToday\(\[\.\.\.upcomingAll,/.test(ov) && /C\.table\(upcoming,/.test(ov),
+    '表只列勾著的賽事(首屏「今天」那一列也是)');
   const beyond = ov.slice(ov.indexOf('const beyondOf = (present, shown) =>'), ov.indexOf('const picksHtml'));
-  ok(/beyondOf\(new Set\(upcoming\.map\(u => u\.compKey\)\), shown\)/.test(ov)
+  ok(/beyondOf\(new Set\(upcomingAll\.map\(u => u\.compKey\)\), shown\)/.test(ov)
     && /!shown\.has\(lg\) \|\| present\.has\(lg\)/.test(beyond)
     && /!shown\.has\(cup\.key\) \|\| present\.has\(cup\.key\)/.test(beyond)
     && /!shown\.has\('ucl'\) \|\| present\.has\('ucl'\)/.test(beyond),
