@@ -1,5 +1,6 @@
 import * as C from './core.js?v=662b4d9f';
 import { mountMyStrip } from './my-strip.js?v=efaa5c99';
+import { matchTag, pickToday, TAG_RULES } from './today.js?v=51d10034';
 
 const app = document.getElementById('app');
 
@@ -218,6 +219,8 @@ try {
       /* 隊徽從**這個聯賽自己的**名冊拿,不走全域登錄 —— 隊碼跨聯賽會重複
          (Burnley 在英超與英冠都是 BUR),全域登錄是後蓋前。 */
       const tBy = new Map((data.teams ?? []).map(t => [t.code, t]));
+      // 名次與積分(站上積分榜那一份),給首屏卡片的標籤規則用;舊的 overview.json 沒有就沒有標籤
+      const stBy = new Map((data.standings ?? []).map(r => [r.code, r]));
       /* 已開賽的顯示比數(使用者要求,2026-09-07):從這個聯賽的即時快照(live.json)對主客鍵。
          重播模式是別季的比賽,不對;沒有快照就維持「已開賽・等待資料」—— 不拿賽前預測冒充比分。 */
       const lv = data.live;
@@ -237,6 +240,7 @@ try {
           home: h?.en ?? f.home, away: a?.en ?? f.away,
           hCrest: h?.crest ?? null, aCrest: a?.crest ?? null,
           note: `第 ${f.round} 輪`, pending: false, live,
+          prob: f.prob ?? null, tag: matchTag({ home: f.home, away: f.away, prob: f.prob, standings: stBy }),
           link: C.link('analysis', { id: f.id, league: lg }) });
       }
     }
@@ -508,12 +512,23 @@ try {
   };
 
   // 每次 render() 重算:覆蓋(盃賽小檔、聯賽 raw feed)改的是資料,表要跟著資料重畫
+  /* 首屏之外的那張七天表(N2):手機預設收起來 —— 原本整頁 7,000 多 px,四十幾場一張一張疊,右欄的賽果要捲四屏;
+     寬螢幕(> 1000px,跟 .ov-split 疊成一欄的那條線同一個)兩欄並排,表本來就在首屏旁邊,預設打開。讀者自己開關過就照他的(這一頁有效,每分鐘的覆蓋重畫不會把它關回去)。 */
+  let moreOpenState = null;
+  const moreOpen = () => moreOpenState ?? window.matchMedia('(min-width: 1001px)').matches;
+
   const upcomingHtml = () => { const all = buildUpcoming();
     const shown = shownNow();
     const recentAllRows = buildRecent();
     const recent = recentAllRows.filter(r => shown.has(r.compKey));
-    const upcoming = all.filter(u => shown.has(u.compKey));
-    const beyond = beyondOf(new Set(upcoming.map(u => u.compKey)), shown);
+    const upcomingAll = all.filter(u => shown.has(u.compKey));
+    /* 首屏「今天看什麼」(N2):今天的(含今天已經踢完的,從右欄那一份拿比分)+ 正在踢的;今天沒有就是下一個比賽日。
+       上了首屏的場次不再出現在左欄那張表 —— 同一場畫兩次只是把頁面拉長。 */
+    const todayPick = pickToday([...upcomingAll, ...recent.filter(r => !r.noTime)
+      .map(r => ({ ...r, live: { hs: r.hs, as: r.as, finished: true } }))]);
+    const onStrip = new Set(todayPick.rows.map(r => `${r.link}|${r.kick}`));
+    const upcoming = upcomingAll.filter(u => !onStrip.has(`${u.link}|${u.kick}`));
+    const beyond = beyondOf(new Set(upcomingAll.map(u => u.compKey)), shown);
     const partial = shown.size < upcomingComps.length;
     ensureFlags(shown);
     const offIn = upcomingComps.filter(c => !shown.has(c.key))
@@ -523,18 +538,56 @@ try {
     /* 左右兩欄(2026-11-07,使用者:「即將到來比賽分左右邊 右邊顯示已完賽比分」):左邊未來 7 天,右邊最近 7 天踢完的。
        勾選列在兩欄上面,兩欄共用;窄螢幕疊成上下(即將到來在上)。 */
     return `
-  <div class="section"><h2>即將到來</h2><span class="hint">左:未來 7 天・右:最近 7 天賽果・勾選存在這個瀏覽器</span></div>
+  <div class="section"><h2>即將到來</h2><span class="hint">最上面是今天(今天沒有就是下一個比賽日)・其餘 7 天與最近賽果在下面・勾選存在這個瀏覽器</span></div>
   ${upcomingComps.length ? picksHtml(all, shown) : ''}
   ${upcomingComps.length && !shown.size ? `<div class="note"><b>沒有勾選任何賽事。</b>按上面的「全選」,或勾你要看的那幾個${
       all.length ? `(這 7 天一共 ${all.length} 場)` : ''}。</div>`
-  : `<div class="ov-split"><div class="ov-col">${upcomingLeft(all, upcoming, beyond, offLine, partial)}</div>
+  : `${todayHtml(todayPick)}<div class="ov-split"><div class="ov-col">${todayPick.rows.length && upcoming.length
+      ? `<details class="ov-more" data-no-tidy${moreOpen() ? ' open' : ''}><summary class="seg-item">接下來 7 天其餘 <b>${upcoming.length}</b> 場</summary>${
+        upcomingLeft(all, upcoming, beyond, offLine, partial, todayPick)}</details>`
+      : upcomingLeft(all, upcoming, beyond, offLine, partial, todayPick)}</div>
     <div class="ov-col"><div class="card recent-card"><div class="spread"><h3 style="margin:0">最近賽果</h3>
       <span class="tiny dim">最近 7 天・${recent.length} 場</span></div>
       <div class="recent-list">${recentHtml(recent, recentAllRows.length - recent.length)}</div>
       <div class="tiny dim" style="margin-top:10px">聯賽場次點進去是賽後報告;盃賽開盃賽頁、歐冠開單場頁、國家隊開國家隊頁。
         「暫定」與「即時比分」是還沒經過獨立賽果核對的比分,核對通過後才進積分榜與模型。</div></div></div></div>`}`; };
 
-  const upcomingLeft = (all, upcoming, beyond, offLine, partial) => (upcoming.length ? `<div class="card">${C.table(upcoming, [
+  /* 首屏「今天看什麼」的卡片列(N2)。一張卡:賽事 + 時間或狀態、兩隊(有比分就印比分)、未賽而有勝率的畫三段勝率條、
+     最多一個有規則的標籤。標籤的規則印在卡片列下面(只印這一列真的出現的那幾條),滑過標籤也看得到。 */
+  const hhmm = iso => new Date(iso).toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit', hour12: false });
+  const todayHtml = pick => {
+    if (!pick.rows.length) return '';
+    const head = pick.isToday ? `今天・${pick.rows.length} 場`
+      : `${new Date(`${pick.day}T12:00:00`).toLocaleDateString('zh-TW', { month: 'numeric', day: 'numeric', weekday: 'short' })}・${pick.rows.length} 場`;
+    const img = c => (c ? `<img class="crest" src="${c}" loading="lazy" width="22" height="22" alt="">` : '');
+    const flag = f => (f ? `<img class="intl-flag" src="${f}" alt="" width="20" height="15">` : '');
+    const tags = new Set();
+    const card = r => {
+      const playing = r.live && !r.live.finished, done = r.live?.finished;
+      const sc = r.live && r.live.hs != null && r.live.as != null;
+      const state = playing ? `<span class="pill bad tiny"><span class="livedot"></span>${r.live.minute ?? '進行中'}</span>`
+        : done ? '<span class="pill tiny">完場</span>'
+          : `<span class="small">${hhmm(r.kick)}</span> <span class="tiny dim">${C.countdown(r.kick, { seconds: false })}</span>`;
+      const bar = !r.live && r.prob ? `<div class="td-bar" title="賽前模型勝率:主勝 ${C.pct(r.prob.h, 0)}・和局 ${C.pct(r.prob.d, 0)}・客勝 ${C.pct(r.prob.a, 0)}">
+          <span style="flex:${r.prob.h}"></span><span style="flex:${r.prob.d}"></span><span style="flex:${r.prob.a}"></span></div>
+        <div class="td-pct tiny"><span>${C.pct(r.prob.h, 0)}</span><span class="dim">和 ${C.pct(r.prob.d, 0)}</span><span>${C.pct(r.prob.a, 0)}</span></div>` : '';
+      if (r.tag) tags.add(r.tag);
+      const tag = r.tag ? `<span class="pill accent tiny td-tag" title="${C.esc(TAG_RULES[r.tag].rule)}">${TAG_RULES[r.tag].label}</span>` : '';
+      return `<a class="card td-card${playing ? ' is-live' : ''}" href="${r.link}">
+        <div class="td-top">${C.compBadge(r.compKey, { label: r.comp })}<span class="td-state">${state}</span></div>
+        <div class="td-team">${img(r.hCrest)}${flag(r.hFlag)}<span class="nm">${C.esc(r.home)}</span>${sc ? `<b class="mono">${r.live.hs}</b>` : ''}</div>
+        <div class="td-team">${img(r.aCrest)}${flag(r.aFlag)}<span class="nm">${C.esc(r.away)}</span>${sc ? `<b class="mono">${r.live.as}</b>` : ''}</div>
+        ${bar}${tag}</a>`;
+    };
+    const cards = pick.rows.map(card).join('');
+    return `<div class="td-head"><h3 style="margin:0">${head}</h3><span class="tiny dim">${pick.isToday ? '' : '今天沒有比賽,這是下一個比賽日・'}${
+      pick.rows.length > 1 ? '左右滑看全部・' : ''}點卡片進那一場</span></div>
+      <div class="td-strip" role="list">${cards}</div>
+      ${tags.size ? `<div class="tiny dim td-rules">標籤的規則:${[...tags].map(k => `<b>${TAG_RULES[k].label}</b> = ${C.esc(TAG_RULES[k].rule)}`).join(';')}。名次是站上的積分榜,勝率是站上的賽前模型。</div>` : ''}`;
+  };
+
+  const upcomingLeft = (all, upcoming, beyond, offLine, partial, todayPick = null) => (upcoming.length ? `<div class="card">${todayPick?.rows.length
+    ? `<div class="tiny dim" style="margin-bottom:6px">${todayPick.isToday ? '今天' : '下一個比賽日'}的場次在上面那一列,這張表從${todayPick.isToday ? '之後' : '其餘'}的場次開始。</div>` : ''}${C.table(upcoming, [
     // 排序值是時間不是字串(三種寫法混著,字典序會排錯 —— 見 buildUpcoming 最後那一行)
     { key: 'kick', label: '開球(台北)', value: u => Date.parse(u.kick),
       render: u => (u.pending
@@ -629,6 +682,8 @@ try {
   const bindUpcoming = () => {
     const box = document.getElementById('upcoming');
     if (!box) return;
+    const fold = box.querySelector('details.ov-more');
+    if (fold) fold.ontoggle = () => { moreOpenState = fold.open; };
     const more = box.querySelector('[data-recent-all]');
     if (more) more.onclick = () => { recentAll = true; drawUpcoming(); };
     box.querySelectorAll('[data-upcoming-comp]').forEach(el => {

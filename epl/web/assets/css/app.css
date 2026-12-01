@@ -1230,3 +1230,25 @@ table.tfold:not(.open) tbody tr:nth-child(n+7) { display: none; }
 .cal-sub > summary::-webkit-details-marker { display: none; }
 .cal-sub-body { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; max-width: 560px; }
 .cal-sub-body .tiny { flex-basis: 100%; }
+
+/* 總覽首屏「今天看什麼」(N2,2026-11-28):橫向卡片列,手機左右滑 */
+.td-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; }
+.td-strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(210px, 240px); gap: 10px;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; padding-bottom: 6px; margin-bottom: 6px; }
+.td-card { display: flex; flex-direction: column; gap: 6px; scroll-snap-align: start; color: inherit; text-decoration: none; min-width: 0; margin: 0; }
+.td-card:hover { border-color: var(--accent); }
+.td-card.is-live { border-color: var(--loss); }
+.td-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-width: 0; }
+.td-state { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.td-team { display: flex; align-items: center; gap: 7px; min-width: 0; font-size: 14px; }
+.td-team .nm { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.td-team b { font-size: 17px; }
+.td-bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; gap: 2px; margin-top: 2px; }
+.td-bar span:nth-child(1) { background: var(--accent); }
+.td-bar span:nth-child(2) { background: var(--line); }
+.td-bar span:nth-child(3) { background: var(--info, #6aa8ff); }
+.td-pct { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; }
+.td-tag { align-self: flex-start; }
+.td-rules { margin: 0 0 12px; }
+.ov-more > summary { list-style: none; cursor: pointer; display: inline-flex; margin-bottom: 8px; }
+.ov-more > summary::-webkit-details-marker { display: none; }

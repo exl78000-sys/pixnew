@@ -41,6 +41,8 @@ export const STEPS = [
   ['scripts/test-whatif.mjs', []],
   /* 總覽「我的球隊」條(2026-11-27,N5):純函式 + 各聯賽 overview.json 的性質。 */
   ['scripts/test-glance.mjs', []],
+  /* 總覽首屏「今天看什麼」(2026-11-28,N2)。 */
+  ['scripts/test-today.mjs', []],
   /* 球隊行事曆(2026-11-27,N6)。 */
   ['scripts/test-ics.mjs', []],
   /* 分享圖卡(2026-11-27,N7)。 */

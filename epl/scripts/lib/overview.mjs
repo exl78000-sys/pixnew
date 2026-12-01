@@ -19,7 +19,9 @@ const slimLive = live => (live ? {
   })),
 } : null);
 
-export function overviewFrom({ meta, teams, fixtures, news, live }) {
+const round3 = x => Math.round(Number(x) * 1000) / 1000;
+
+export function overviewFrom({ meta, teams, fixtures, news, live, table = null }) {
   if (!meta || !Array.isArray(teams) || !Array.isArray(fixtures)) {
     throw new Error('overviewFrom:meta / teams / fixtures 要先寫出去才抽得出總覽摘要');
   }
@@ -39,7 +41,15 @@ export function overviewFrom({ meta, teams, fixtures, news, live }) {
       ...(f.played && f.scoreProvisional ? { scoreProvisional: true } : {}),
       ...(!f.played && f.provisional?.fh != null && f.provisional?.fa != null
         ? { provisional: { fh: f.provisional.fh, fa: f.provisional.fa, source: f.provisional.source ?? null } } : {}),
+      /* 未賽的賽前勝率(2026-11-28,N2「今天看什麼」):首屏卡片的勝率條與「冷門機會」標籤用。
+         只給未賽、只給三個數字,四捨五入到千分位 —— 畫面印的是整數百分比,多給位數只是多下載。 */
+      ...(!f.played && f.prediction?.home != null
+        ? { prob: { h: round3(f.prediction.home), d: round3(f.prediction.draw), a: round3(f.prediction.away) } } : {}),
     })),
+    /* 積分榜的名次與積分(N2):站上積分榜就是 table.json 的 current,**陣列順序就是名次**(各聯賽自己的同分規則,
+       英冠的扣分說明在 meta.tableCaveat)。不在這裡自己排一次 —— 排兩次,兩個地方的「第四名」就可能不是同一隊。 */
+    standings: Array.isArray(table?.current)
+      ? table.current.map((r, i) => ({ code: r.code, pos: i + 1, pts: r.pts, p: r.p })) : null,
     // 總覽每個聯賽只列前 4 則(page-overview 的 slice(0, 4)),多給只是多下載
     news: (Array.isArray(news) ? news : []).slice(0, 4).map(n => ({
       title: n.title, date: n.date ?? null, link: n.link ?? null, cat: n.cat ?? null,
