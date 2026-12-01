@@ -1,4 +1,4 @@
-import * as C from './core.js?v=662b4d9f';
+import * as C from './core.js?v=e7326cd8';
 import { matchCardSpec, shareCard } from './share-card.js?v=27148ee5';
 
 const app = document.getElementById('app');

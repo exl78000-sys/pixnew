@@ -60,7 +60,7 @@ async function main() {
      (共用模組引用共用模組,照相依排)。 */
   'follow', 'fixture-list', 'sim-table',
   /* 「如果…會怎樣」(2026-11-27):season-sim 是建站與瀏覽器共用的整季模擬,whatif-view 引用它與 follow;排在 live-board 前面 */
-  'season-sim', 'whatif-view', 'glance', 'my-strip', 'share-card', 'today',
+  'season-sim', 'whatif-view', 'glance', 'my-strip', 'share-card', 'today', 'search-core', 'search-view',
   /* 聯賽頁的比賽現況與積分榜(2026-11-07 實時戰況併進聯賽頁時抽出來的);它引用 follow 與 sim-table,排在它們後面 */
   'live-board', 'ucl-view', 'predict-core', 'predict-score',
   /* 戰術那幾段(2026-11-07 戰術頁併進球隊頁時抽出來的),page-teams 引用它 */
@@ -123,19 +123,25 @@ async function main() {
       .replace(/^export /gm, ''));
   }
 
+  /* 動態 import() → 「馬上就有」的 Promise(單檔版沒有模組檔可載,而那個模組已經攤平在同一個作用域)。
+     **core 與共用模組也會有**(2026-12-01:core 的全站搜尋點到才 import search-view)—— 原本只換頁面那一份,
+     core 裡那一行留著,打包器自己的守門擋下來(「單檔版裡還有沒換掉的動態 import」)。三個地方走同一支。 */
+  const inlineDynamic = (text, where) => text.replace(/import\('\.\/([\w-]+)\.js(\?v=[0-9a-f]+)?'\)/g, (m, name) => {
+    const names = exportsOf.get(name);
+    if (!names) throw new Error(`${where} 動態 import 了 ${name}.js,但它不在 bundle 的 SHARED 清單裡`);
+    return `Promise.resolve({ ${names.join(', ')} })`;
+  });
+  const coreOut = inlineDynamic(core, 'core.js');
+  for (let i = 0; i < sharedSrc.length; i++) sharedSrc[i] = inlineDynamic(sharedSrc[i], `${SHARED[i]}.js`);
+
   const pageSrc = {};
   for (const p of PAGES) {
     const src = await readFile(join(WEB, 'assets', 'js', `page-${p}.js`), 'utf8');
     pageSrc[p] = src
       .replace(/^import \* as C from '\.\/core\.js(\?v=[0-9a-f]+)?';\s*/m, '')
-      .replace(/^import \{[^}]*\} from '\.\/[\w-]+\.js(\?v=[0-9a-f]+)?';\s*/gm, '')
-      /* 動態 import()(探索頁的 game-view,2026-09-26 起點到分頁才載):單檔版沒有模組檔可載,
-         而那個模組已經攤平在同一個作用域 —— 換成「馬上就有」的 Promise,裡面列它的匯出(從原始碼解析)。 */
-      .replace(/import\('\.\/([\w-]+)\.js(\?v=[0-9a-f]+)?'\)/g, (m, name) => {
-        const names = exportsOf.get(name);
-        if (!names) throw new Error(`page-${p}.js 動態 import 了 ${name}.js,但它不在 bundle 的 SHARED 清單裡`);
-        return `Promise.resolve({ ${names.join(', ')} })`;
-      });
+      .replace(/^import \{[^}]*\} from '\.\/[\w-]+\.js(\?v=[0-9a-f]+)?';\s*/gm, '');
+    // 動態 import()(探索頁的 game-view,2026-09-26 起點到分頁才載)走上面那一支
+    pageSrc[p] = inlineDynamic(pageSrc[p], `page-${p}.js`);
   }
 
   /* matchstats.json(4 MB)不進單檔版:沒有任何頁面直接載它 —— 單場用 reports.json 的 advanced、
@@ -205,7 +211,7 @@ ${css}
 <main class="wrap" id="app"><div class="loading">載入資料中…</div></main>
 <script>window.__WARROOM_BUNDLE__ = true; window.__DATASETS__ = ${datasetsJson}; window.__DATA__ = window.__DATASETS__.pl;</script>
 <script type="module">
-${core}
+${coreOut}
 
 const C = { ${exportNames.join(', ')} };
 

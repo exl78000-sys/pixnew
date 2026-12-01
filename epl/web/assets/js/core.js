@@ -1103,6 +1103,7 @@ const NAV_ICON = {
   person: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/>',
   trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M9 20h6"/>',
   dots: '<circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
 };
 /* 目前這一頁屬於哪一區、亮哪一格。npm test 直接呼叫它驗「每一頁都找得到自己的區」。 */
 export function navState(page = currentPage(), view = qs('view'), lg = league()) {
@@ -1221,6 +1222,7 @@ export function nav() {
       ${/* 站名連到**總覽**(2026-09-30,使用者要求):品牌是每一頁都在同一個位置的那一個連結,給全站的入口最合適。 */''}
       <a class="brand" href="${link('overview')}" title="回總覽"><span class="dot"></span>${L.brand}<small>${L.en}</small></a>
       <nav class="tabs sections" aria-label="主選單">${top}</nav>
+      <button type="button" class="nav-search" data-open-search aria-label="搜尋隊名、球員或比賽(快捷鍵 /)" title="搜尋(/)">${icon('search')}</button>
     </div>${sub}${lgbar}</header>`);
   /* 手機的底部列(桌機 display:none):跟頂列同一組格子 —— 總覽、聯賽(切換鈕)、盃賽、更多。
      單檔版換頁時連同 .topbar 一起拿掉(bundle.mjs),這裡先清舊的(含清單),不會疊兩條。 */
@@ -1238,6 +1240,21 @@ export function nav() {
   document.body.insertAdjacentHTML('beforeend', `<nav class="bottombar" aria-label="主選單">${sections.map(s => (s.flat ? s.items.map(bottomItem).join('')
     : `<a href="${secLink(s)}" class="${s === hereSection ? 'on' : ''}">${icon(s.icon)}<span>${s.label}</span></a>`)).join('')}</nav>${
       sections.some(s => s.items.some(isLeagueItem)) ? leagueList : ''}`);
+
+  /* 全站搜尋(2026-12-01,N3):頂列的放大鏡,或在沒有打字的地方按 `/`。面板與索引點到才載(動態 import);
+     委派掛在 document 一次就好(單檔版每次換頁都重畫導覽列)。面板那支不 import core(見它的檔頭),要用的交進去。 */
+  if (!globalThis.__siteSearch) {
+    globalThis.__siteSearch = true;
+    const openIt = () => import('./search-view.js?v=82a6a0f7').then(m => m.openSearch({ esc, link, loadFrom, LEAGUES, allowLeague: bundledLeague }));
+    document.addEventListener('click', e => { if (e.target.closest?.('[data-open-search]')) openIt(); });
+    document.addEventListener('keydown', e => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      if (t?.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t?.tagName ?? '')) return;   // 在打字的地方 / 就是 /
+      e.preventDefault();
+      openIt();
+    });
+  }
 
   /* 聯賽格的下拉:點按鈕開關、點外面或按 Esc 收起。委派掛在 document 一次就好(單檔版每次換頁都重畫導覽列)。
      清單是 body 底下的 fixed 元素,打開時照按下的那顆按鈕擺:頂列的往下開,底部列的往上開。 */

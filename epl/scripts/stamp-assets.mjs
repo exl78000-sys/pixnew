@@ -75,13 +75,25 @@ async function main() {
   // 共用模組 = 不是 page-* 的那些(core.js、fixture-list.js…)
   const shared = jsFiles.filter(f => !f.startsWith('page-'));
 
-  /* 共用模組之間也可能互相 import(fixture-list 引用 core),
-     所以先照「被引用的次數」由少到多排,確保被依賴的先定版。
-     目前只有兩層,不做完整拓撲排序 —— 真的變複雜時這裡會需要改。 */
+  /* 共用模組之間也會互相 import(fixture-list 引用 core),被依賴的要先定版。
+     **拓撲排序**(2026-12-01 改):原本照「自己 import 幾個」由少到多排,註解寫著「真的變複雜時這裡會需要改」——
+     全站搜尋讓 core.js 動態 import search-view、search-view 再 import search-core,兩支都是 import 一個,
+     照字母 core 排前面,於是 core 定版時 search-view 還沒有戳,core 裡那一行 import 永遠沒帶戳(改版後讀者拿到快取的舊面板)。
+     有環就直接失敗:有環的話兩邊的戳互相依賴,算不出來(search-view 刻意不 import core 就是為了這個)。 */
   const srcs = new Map();
   for (const f of jsFiles) srcs.set(f, await read(join(JS, f)));
-  const importsOf = f => shared.filter(s => srcs.get(f).includes(`'./${s}'`));
-  const order = [...shared].sort((a, b) => importsOf(a).length - importsOf(b).length);
+  const importsOf = f => shared.filter(s => s !== f && srcs.get(f).includes(`'./${s}'`));
+  const order = [];
+  const state = new Map();   // undefined 未訪、1 訪問中、2 完成
+  const visit = (f, path = []) => {
+    if (state.get(f) === 2) return;
+    if (state.get(f) === 1) throw new Error(`stamp-assets:模組互相 import 成環,版本戳算不出來:${[...path, f].join(' → ')}`);
+    state.set(f, 1);
+    for (const d of importsOf(f).sort()) visit(d, [...path, f]);
+    state.set(f, 2);
+    order.push(f);
+  };
+  for (const f of [...shared].sort()) visit(f);
 
   const stamped = new Map();   // 檔名 → 雜湊
   const applyImports = text => {
