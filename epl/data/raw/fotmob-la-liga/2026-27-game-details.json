@@ -235670,16 +235670,1630 @@
      }
     ]
    }
+  },
+  "ESP|GET": {
+   "key": "ESP|GET",
+   "season": "2026-27",
+   "date": "2026-11-30",
+   "matchId": "5868145",
+   "home": "ESP",
+   "away": "GET",
+   "score": [
+    0,
+    0
+   ],
+   "providerScore": [
+    0,
+    0
+   ],
+   "teamStats": {
+    "ESP": {
+     "possession": 70,
+     "shots": 12,
+     "shotsOn": 3,
+     "shotsOff": 6,
+     "blockedShots": 3,
+     "blocksMade": 1,
+     "corners": 4,
+     "offsides": 1,
+     "fouls": 12,
+     "saves": 3,
+     "passes": 626,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 1.39
+    },
+    "GET": {
+     "possession": 30,
+     "shots": 11,
+     "shotsOn": 3,
+     "shotsOff": 7,
+     "blockedShots": 1,
+     "blocksMade": 3,
+     "corners": 3,
+     "offsides": 7,
+     "fouls": 20,
+     "saves": 3,
+     "passes": 270,
+     "passesAccurate": null,
+     "passAccuracy": null,
+     "xG": 0.43
+    }
+   },
+   "unmappedStats": [
+    "touches_opp_box",
+    "big_chance",
+    "big_chance_missed_title",
+    "yellow_cards",
+    "shots_woodwork",
+    "shots_inside_box",
+    "shots_outside_box",
+    "expected_goals_open_play",
+    "expected_goals_set_play",
+    "expected_goals_non_penalty",
+    "expected_goals_on_target",
+    "own_half_passes",
+    "opposition_half_passes",
+    "long_balls_accurate",
+    "accurate_crosses",
+    "player_throws",
+    "matchstats.headers.tackles",
+    "interceptions",
+    "clearances",
+    "duel_won",
+    "ground_duels_won",
+    "aerials_won",
+    "dribbles_succeeded",
+    "red_cards"
+   ],
+   "teamExtra": {
+    "ESP": {
+     "touches_opp_box": 20,
+     "big_chance": 5,
+     "big_chance_missed_title": 5,
+     "yellow_cards": 2,
+     "shots_woodwork": 0,
+     "shots_inside_box": 10,
+     "shots_outside_box": 2,
+     "expected_goals_open_play": 0.69,
+     "expected_goals_set_play": 0.7,
+     "expected_goals_non_penalty": 1.39,
+     "expected_goals_on_target": 0.54,
+     "own_half_passes": 281,
+     "opposition_half_passes": 258,
+     "long_balls_accurate": 27,
+     "long_balls_accurate_pct": 47,
+     "accurate_crosses": 6,
+     "accurate_crosses_pct": 24,
+     "player_throws": 20,
+     "matchstats.headers.tackles": 13,
+     "interceptions": 7,
+     "clearances": 18,
+     "duel_won": 50,
+     "ground_duels_won": 42,
+     "ground_duels_won_pct": 57,
+     "aerials_won": 8,
+     "aerials_won_pct": 29,
+     "dribbles_succeeded": 11,
+     "dribbles_succeeded_pct": 50,
+     "red_cards": 0
+    },
+    "GET": {
+     "touches_opp_box": 10,
+     "big_chance": 0,
+     "big_chance_missed_title": 0,
+     "yellow_cards": 3,
+     "shots_woodwork": 0,
+     "shots_inside_box": 5,
+     "shots_outside_box": 6,
+     "expected_goals_open_play": 0.33,
+     "expected_goals_set_play": 0.1,
+     "expected_goals_non_penalty": 0.43,
+     "expected_goals_on_target": 0.21,
+     "own_half_passes": 85,
+     "opposition_half_passes": 100,
+     "long_balls_accurate": 23,
+     "long_balls_accurate_pct": 38,
+     "accurate_crosses": 4,
+     "accurate_crosses_pct": 36,
+     "player_throws": 12,
+     "matchstats.headers.tackles": 16,
+     "interceptions": 9,
+     "clearances": 36,
+     "duel_won": 52,
+     "ground_duels_won": 32,
+     "ground_duels_won_pct": 43,
+     "aerials_won": 20,
+     "aerials_won_pct": 71,
+     "dribbles_succeeded": 4,
+     "dribbles_succeeded_pct": 50,
+     "red_cards": 0
+    }
+   },
+   "possession": {
+    "all": [
+     70,
+     30
+    ],
+    "h1": [
+     66,
+     34
+    ],
+    "h2": [
+     74,
+     26
+    ]
+   },
+   "events": [
+    {
+     "minute": 12,
+     "extra": null,
+     "team": "ESP",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Alejandro Santiago"
+    },
+    {
+     "minute": 43,
+     "extra": null,
+     "team": "GET",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Martín Satriano"
+    },
+    {
+     "minute": 55,
+     "extra": null,
+     "team": "GET",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Andrés García"
+    },
+    {
+     "minute": 62,
+     "extra": 0,
+     "team": "ESP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Javi Hernández",
+     "injured": false
+    },
+    {
+     "minute": 63,
+     "extra": 0,
+     "team": "ESP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Tyrhys Dolan",
+     "injured": false
+    },
+    {
+     "minute": 70,
+     "extra": 0,
+     "team": "GET",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Iván Azón",
+     "injured": false
+    },
+    {
+     "minute": 71,
+     "extra": 0,
+     "team": "GET",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Francho Serrano",
+     "injured": true
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "ESP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Edu Expósito",
+     "injured": false
+    },
+    {
+     "minute": 74,
+     "extra": 0,
+     "team": "ESP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Jofre Carreras",
+     "injured": false
+    },
+    {
+     "minute": 77,
+     "extra": null,
+     "team": "GET",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Orel Mangala"
+    },
+    {
+     "minute": 83,
+     "extra": 0,
+     "team": "ESP",
+     "type": "subst",
+     "detail": "Substitution",
+     "player": "Marcos Fernández",
+     "injured": false
+    },
+    {
+     "minute": 83,
+     "extra": null,
+     "team": "ESP",
+     "type": "Card",
+     "detail": "Yellow Card",
+     "player": "Leandro Cabrera"
+    }
+   ],
+   "shots": [
+    {
+     "min": 10,
+     "extra": null,
+     "team": "ESP",
+     "player": "Roberto Fernández",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87.3,
+     "y": 35.8,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 15,
+     "extra": null,
+     "team": "ESP",
+     "player": "Javi Puado",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.107,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.2,
+     "y": 39.8,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 15,
+     "extra": null,
+     "team": "ESP",
+     "player": "Rafel Bauzà",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.082,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 90.8,
+     "y": 36.6,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 16,
+     "extra": null,
+     "team": "GET",
+     "player": "Enes Ünal",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.017,
+     "xgot": 0.016,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 83.7,
+     "y": 17.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "GET",
+     "player": "Orel Mangala",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.048,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 87,
+     "y": 43,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 17,
+     "extra": null,
+     "team": "GET",
+     "player": "Andrés García",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.023,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 77,
+     "y": 25.2,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 18,
+     "extra": null,
+     "team": "GET",
+     "player": "Martín Satriano",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.025,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.7,
+     "y": 30.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 19,
+     "extra": null,
+     "team": "ESP",
+     "player": "Rafel Bauzà",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.07,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.1,
+     "y": 38.1,
+     "foot": "LeftFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 32,
+     "extra": null,
+     "team": "GET",
+     "player": "Martín Satriano",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.013,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.2,
+     "y": 52.1,
+     "foot": "RightFoot",
+     "period": "FirstHalf"
+    },
+    {
+     "min": 48,
+     "extra": null,
+     "team": "GET",
+     "player": "Martín Satriano",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.045,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.9,
+     "y": 23.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 49,
+     "extra": null,
+     "team": "GET",
+     "player": "Mario Martín",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.133,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 92.6,
+     "y": 29.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 58,
+     "extra": null,
+     "team": "GET",
+     "player": "Zaid Abner Romero",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.013,
+     "xgot": 0.012,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91.9,
+     "y": 34.6,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 61,
+     "extra": null,
+     "team": "ESP",
+     "player": "Javi Puado",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.123,
+     "xgot": 0.402,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 97.1,
+     "y": 39.4,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "team": "ESP",
+     "player": "Leandro Cabrera",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.079,
+     "xgot": 0.062,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 95.6,
+     "y": 35.5,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 73,
+     "extra": null,
+     "team": "ESP",
+     "player": "Rafel Bauzà",
+     "type": "Miss",
+     "situation": "FromCorner",
+     "xg": 0.559,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.3,
+     "y": 31.3,
+     "foot": "OtherBodyParts",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 74,
+     "extra": null,
+     "team": "ESP",
+     "player": "Roberto Fernández",
+     "type": "AttemptSaved",
+     "situation": "ThrowInSetPiece",
+     "xg": 0.105,
+     "xgot": 0,
+     "onTarget": true,
+     "blocked": true,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 100.4,
+     "y": 27.4,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 81,
+     "extra": null,
+     "team": "ESP",
+     "player": "Roberto Fernández",
+     "type": "AttemptSaved",
+     "situation": "RegularPlay",
+     "xg": 0.082,
+     "xgot": 0.076,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 94.4,
+     "y": 46.6,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 84,
+     "extra": null,
+     "team": "GET",
+     "player": "Sebastián Boselli",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.011,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.7,
+     "y": 45.5,
+     "foot": "LeftFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 87,
+     "extra": null,
+     "team": "ESP",
+     "player": "Javi Hernández",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.027,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 79.3,
+     "y": 37.7,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 89,
+     "extra": null,
+     "team": "ESP",
+     "player": "Marcos Fernández",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.039,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91,
+     "y": 45.6,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 3,
+     "team": "ESP",
+     "player": "Roberto Fernández",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.115,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 96.9,
+     "y": 32.8,
+     "foot": "Header",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 4,
+     "team": "GET",
+     "player": "Martín Satriano",
+     "type": "Miss",
+     "situation": "RegularPlay",
+     "xg": 0.015,
+     "xgot": 0,
+     "onTarget": false,
+     "blocked": false,
+     "inBox": false,
+     "ownGoal": false,
+     "x": 70.7,
+     "y": 48.8,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    },
+    {
+     "min": 90,
+     "extra": 6,
+     "team": "GET",
+     "player": "Orel Mangala",
+     "type": "AttemptSaved",
+     "situation": "FromCorner",
+     "xg": 0.086,
+     "xgot": 0.179,
+     "onTarget": true,
+     "blocked": false,
+     "inBox": true,
+     "ownGoal": false,
+     "x": 91,
+     "y": 31.9,
+     "foot": "RightFoot",
+     "period": "SecondHalf"
+    }
+   ],
+   "momentum": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -8
+    ],
+    [
+     2,
+     -24
+    ],
+    [
+     3,
+     -30
+    ],
+    [
+     4,
+     -16
+    ],
+    [
+     5,
+     -8
+    ],
+    [
+     6,
+     -24
+    ],
+    [
+     7,
+     -30
+    ],
+    [
+     8,
+     -8
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     10,
+     -3
+    ],
+    [
+     11,
+     -16
+    ],
+    [
+     12,
+     -27
+    ],
+    [
+     13,
+     -16
+    ],
+    [
+     14,
+     -16
+    ],
+    [
+     15,
+     54
+    ],
+    [
+     16,
+     49
+    ],
+    [
+     17,
+     33
+    ],
+    [
+     18,
+     -22
+    ],
+    [
+     19,
+     -14
+    ],
+    [
+     20,
+     0
+    ],
+    [
+     21,
+     -8
+    ],
+    [
+     22,
+     -22
+    ],
+    [
+     23,
+     -14
+    ],
+    [
+     24,
+     -5
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     26,
+     43
+    ],
+    [
+     27,
+     54
+    ],
+    [
+     28,
+     27
+    ],
+    [
+     29,
+     11
+    ],
+    [
+     30,
+     5
+    ],
+    [
+     31,
+     5
+    ],
+    [
+     32,
+     0
+    ],
+    [
+     33,
+     0
+    ],
+    [
+     34,
+     11
+    ],
+    [
+     35,
+     5
+    ],
+    [
+     36,
+     11
+    ],
+    [
+     37,
+     11
+    ],
+    [
+     38,
+     30
+    ],
+    [
+     39,
+     19
+    ],
+    [
+     40,
+     8
+    ],
+    [
+     41,
+     -5
+    ],
+    [
+     42,
+     -11
+    ],
+    [
+     43,
+     -5
+    ],
+    [
+     44,
+     5
+    ],
+    [
+     45,
+     57
+    ],
+    [
+     45.5,
+     57
+    ],
+    [
+     46,
+     5
+    ],
+    [
+     47,
+     22
+    ],
+    [
+     48,
+     -11
+    ],
+    [
+     49,
+     -38
+    ],
+    [
+     50,
+     -46
+    ],
+    [
+     51,
+     -19
+    ],
+    [
+     52,
+     3
+    ],
+    [
+     53,
+     16
+    ],
+    [
+     54,
+     43
+    ],
+    [
+     55,
+     46
+    ],
+    [
+     56,
+     46
+    ],
+    [
+     57,
+     8
+    ],
+    [
+     58,
+     -5
+    ],
+    [
+     59,
+     -11
+    ],
+    [
+     60,
+     22
+    ],
+    [
+     61,
+     68
+    ],
+    [
+     62,
+     52
+    ],
+    [
+     63,
+     52
+    ],
+    [
+     64,
+     27
+    ],
+    [
+     65,
+     33
+    ],
+    [
+     66,
+     38
+    ],
+    [
+     67,
+     27
+    ],
+    [
+     68,
+     16
+    ],
+    [
+     69,
+     -5
+    ],
+    [
+     70,
+     -5
+    ],
+    [
+     71,
+     -11
+    ],
+    [
+     72,
+     -8
+    ],
+    [
+     73,
+     11
+    ],
+    [
+     74,
+     100
+    ],
+    [
+     75,
+     100
+    ],
+    [
+     76,
+     100
+    ],
+    [
+     77,
+     24
+    ],
+    [
+     78,
+     11
+    ],
+    [
+     79,
+     11
+    ],
+    [
+     80,
+     19
+    ],
+    [
+     81,
+     14
+    ],
+    [
+     82,
+     35
+    ],
+    [
+     83,
+     22
+    ],
+    [
+     84,
+     5
+    ],
+    [
+     85,
+     -11
+    ],
+    [
+     86,
+     0
+    ],
+    [
+     87,
+     27
+    ],
+    [
+     88,
+     27
+    ],
+    [
+     89,
+     43
+    ],
+    [
+     90,
+     38
+    ],
+    [
+     90.5,
+     52
+    ],
+    [
+     90.75,
+     0
+    ]
+   ],
+   "lineups": {
+    "ESP": {
+     "team": "ESP",
+     "formation": "5-3-2",
+     "coach": "Eder Sarabia",
+     "xi": [
+      {
+       "name": "Ángel Fortuño",
+       "shirt": 1,
+       "pos": "G"
+      },
+      {
+       "name": "Omar El Hilali",
+       "shirt": 23,
+       "pos": "D"
+      },
+      {
+       "name": "Leandro Cabrera",
+       "shirt": 6,
+       "pos": "D"
+      },
+      {
+       "name": "Quilindschy Hartman",
+       "shirt": 3,
+       "pos": "D"
+      },
+      {
+       "name": "Alejandro Santiago",
+       "shirt": 36,
+       "pos": "?"
+      },
+      {
+       "name": "Bryan Zaragoza",
+       "shirt": 15,
+       "pos": "?"
+      },
+      {
+       "name": "Rafel Bauzà",
+       "shirt": 26,
+       "pos": "M"
+      },
+      {
+       "name": "Pol Lozano",
+       "shirt": 10,
+       "pos": "M"
+      },
+      {
+       "name": "Roger Hinojo",
+       "shirt": 21,
+       "pos": "M"
+      },
+      {
+       "name": "Roberto Fernández",
+       "shirt": 9,
+       "pos": "F"
+      },
+      {
+       "name": "Javi Puado",
+       "shirt": 7,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Javi Hernández",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Tyrhys Dolan",
+       "shirt": 24,
+       "pos": "?"
+      },
+      {
+       "name": "Edu Expósito",
+       "shirt": 8,
+       "pos": "?"
+      },
+      {
+       "name": "Jofre Carreras",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Marcos Fernández",
+       "shirt": 18,
+       "pos": "?"
+      },
+      {
+       "name": "Marko Dmitrović",
+       "shirt": 13,
+       "pos": "?"
+      },
+      {
+       "name": "Andoni Gorosabel",
+       "shirt": 2,
+       "pos": "?"
+      },
+      {
+       "name": "Unai Núñez",
+       "shirt": 14,
+       "pos": "?"
+      },
+      {
+       "name": "Vanja Drkušić",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Gabriel Moscardo",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Makar Kotovshchikov",
+       "shirt": 34,
+       "pos": "?"
+      },
+      {
+       "name": "Pere Milla",
+       "shirt": 11,
+       "pos": "?"
+      }
+     ]
+    },
+    "GET": {
+     "team": "GET",
+     "formation": "5-3-2",
+     "coach": "José Bordalás",
+     "xi": [
+      {
+       "name": "David Soria",
+       "shirt": 13,
+       "pos": "G"
+      },
+      {
+       "name": "Sebastián Boselli",
+       "shirt": 15,
+       "pos": "D"
+      },
+      {
+       "name": "Nemanja Gudelj",
+       "shirt": 8,
+       "pos": "D"
+      },
+      {
+       "name": "Zaid Abner Romero",
+       "shirt": 24,
+       "pos": "D"
+      },
+      {
+       "name": "Andrés García",
+       "shirt": 21,
+       "pos": "?"
+      },
+      {
+       "name": "Johan Mojica",
+       "shirt": 22,
+       "pos": "?"
+      },
+      {
+       "name": "Ramón Terrats",
+       "shirt": 11,
+       "pos": "M"
+      },
+      {
+       "name": "Mario Martín",
+       "shirt": 6,
+       "pos": "M"
+      },
+      {
+       "name": "Orel Mangala",
+       "shirt": 23,
+       "pos": "M"
+      },
+      {
+       "name": "Enes Ünal",
+       "shirt": 19,
+       "pos": "F"
+      },
+      {
+       "name": "Martín Satriano",
+       "shirt": 10,
+       "pos": "F"
+      }
+     ],
+     "bench": [
+      {
+       "name": "Iván Azón",
+       "shirt": 20,
+       "pos": "?"
+      },
+      {
+       "name": "Francho Serrano",
+       "shirt": 16,
+       "pos": "?"
+      },
+      {
+       "name": "Diego Ferrer",
+       "shirt": 35,
+       "pos": "?"
+      },
+      {
+       "name": "Jirí Letácek",
+       "shirt": 1,
+       "pos": "?"
+      },
+      {
+       "name": "Abdelkabir Abqar",
+       "shirt": 5,
+       "pos": "?"
+      },
+      {
+       "name": "Davinchi",
+       "shirt": 3,
+       "pos": "?"
+      },
+      {
+       "name": "Jean Ives Valou",
+       "shirt": 26,
+       "pos": "?"
+      },
+      {
+       "name": "Kiko",
+       "shirt": 17,
+       "pos": "?"
+      },
+      {
+       "name": "Saba Sazonov",
+       "shirt": 4,
+       "pos": "?"
+      },
+      {
+       "name": "Alberto Risco",
+       "shirt": 28,
+       "pos": "?"
+      },
+      {
+       "name": "Borja Mayoral",
+       "shirt": 9,
+       "pos": "?"
+      },
+      {
+       "name": "Ibrahima Danfakha",
+       "shirt": 36,
+       "pos": "?"
+      }
+     ]
+    }
+   },
+   "physical": null,
+   "zones": {
+    "home": {
+     "total": {
+      "left": 42,
+      "center": 25,
+      "right": 33
+     },
+     "firstHalf": {
+      "left": 46,
+      "center": 25,
+      "right": 29
+     },
+     "secondHalf": {
+      "left": 41,
+      "center": 25,
+      "right": 34
+     }
+    },
+    "away": {
+     "total": {
+      "left": 44,
+      "center": 24,
+      "right": 32
+     },
+     "firstHalf": {
+      "left": 42,
+      "center": 24,
+      "right": 34
+     },
+     "secondHalf": {
+      "left": 46,
+      "center": 24,
+      "right": 30
+     }
+    }
+   },
+   "checks": {
+    "shotmapGoals": 0,
+    "shotmapComplete": true
+   },
+   "injuryFlag": true,
+   "extractVersion": 2,
+   "fetchedAt": "2026-12-01T03:47:17.803Z",
+   "heat": {
+    "gridX": 6,
+    "gridY": 4,
+    "players": [
+     {
+      "team": "GET",
+      "name": "Enes Ünal",
+      "n": 36,
+      "cx": 58,
+      "cy": 35.1,
+      "spread": 28.6,
+      "grid": "0,0,0,7,1,1,0,0,4,1,0,1,1,2,2,3,3,0,0,2,2,3,2,1"
+     },
+     {
+      "team": "GET",
+      "name": "Martín Satriano",
+      "n": 46,
+      "cx": 64.9,
+      "cy": 28.9,
+      "spread": 26.4,
+      "grid": "0,1,2,5,7,2,2,0,4,0,3,0,0,0,5,4,5,2,0,0,0,2,0,2"
+     },
+     {
+      "team": "GET",
+      "name": "Orel Mangala",
+      "n": 50,
+      "cx": 41.9,
+      "cy": 41.2,
+      "spread": 25.9,
+      "grid": "0,0,2,2,0,0,0,5,1,2,1,0,5,4,9,2,5,1,4,3,3,1,0,0"
+     },
+     {
+      "team": "GET",
+      "name": "Nemanja Gudelj",
+      "n": 53,
+      "cx": 38.5,
+      "cy": 34.3,
+      "spread": 21.2,
+      "grid": "0,1,1,1,0,0,2,8,9,3,0,0,2,11,8,3,0,0,0,2,0,0,1,1"
+     },
+     {
+      "team": "GET",
+      "name": "Ramón Terrats",
+      "n": 52,
+      "cx": 48.6,
+      "cy": 47.1,
+      "spread": 27.8,
+      "grid": "1,0,0,1,0,0,0,2,1,3,2,2,0,6,4,5,1,0,5,2,7,6,3,1"
+     },
+     {
+      "team": "ESP",
+      "name": "Quilindschy Hartman",
+      "n": 111,
+      "cx": 45.7,
+      "cy": 17.2,
+      "spread": 23.2,
+      "grid": "1,22,18,15,9,0,9,8,9,9,6,0,0,2,0,1,0,1,0,0,0,0,0,1"
+     },
+     {
+      "team": "ESP",
+      "name": "Ángel Fortuño",
+      "n": 94,
+      "cx": 14.4,
+      "cy": 34.6,
+      "spread": 12.2,
+      "grid": "1,2,0,0,0,0,32,11,0,0,0,0,26,18,0,0,0,0,1,3,0,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Omar El Hilali",
+      "n": 111,
+      "cx": 46.4,
+      "cy": 53.4,
+      "spread": 21.7,
+      "grid": "0,0,0,0,0,0,1,2,1,1,0,0,2,8,12,10,4,0,4,19,20,15,9,3"
+     },
+     {
+      "team": "ESP",
+      "name": "Leandro Cabrera",
+      "n": 140,
+      "cx": 37.8,
+      "cy": 34.5,
+      "spread": 19.7,
+      "grid": "2,1,2,2,0,0,0,38,20,6,0,1,5,18,19,11,2,2,3,5,3,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Roberto Fernández",
+      "n": 44,
+      "cx": 69.1,
+      "cy": 34.3,
+      "spread": 23.9,
+      "grid": "0,0,0,2,2,0,0,0,0,9,6,5,0,0,3,3,5,3,0,2,2,1,1,0"
+     },
+     {
+      "team": "GET",
+      "name": "Johan Mojica",
+      "n": 60,
+      "cx": 48,
+      "cy": 11.2,
+      "spread": 32.5,
+      "grid": "8,6,7,11,10,4,5,2,3,1,0,0,0,0,0,0,0,0,0,1,0,0,0,2"
+     },
+     {
+      "team": "GET",
+      "name": "Sebastián Boselli",
+      "n": 62,
+      "cx": 37.3,
+      "cy": 49,
+      "spread": 21.9,
+      "grid": "0,0,0,1,0,0,2,2,0,1,2,0,4,12,9,1,1,0,3,9,11,2,2,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Bryan Zaragoza",
+      "n": 52,
+      "cx": 71.8,
+      "cy": 11,
+      "spread": 25.2,
+      "grid": "0,3,7,10,20,5,0,0,0,1,0,2,0,0,0,0,0,0,0,0,0,0,0,4"
+     },
+     {
+      "team": "ESP",
+      "name": "Pol Lozano",
+      "n": 83,
+      "cx": 55.4,
+      "cy": 33.9,
+      "spread": 21.5,
+      "grid": "0,0,4,2,3,0,0,3,11,9,10,0,1,4,12,12,5,0,0,0,1,2,4,0"
+     },
+     {
+      "team": "GET",
+      "name": "David Soria",
+      "n": 35,
+      "cx": 10.3,
+      "cy": 33.4,
+      "spread": 9.7,
+      "grid": "0,1,0,0,0,0,17,2,0,0,0,0,14,1,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "GET",
+      "name": "Zaid Abner Romero",
+      "n": 52,
+      "cx": 40.5,
+      "cy": 17.2,
+      "spread": 27.2,
+      "grid": "4,6,9,8,4,0,4,3,2,3,2,1,5,1,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Rafel Bauzà",
+      "n": 59,
+      "cx": 55.2,
+      "cy": 41.8,
+      "spread": 29.6,
+      "grid": "0,0,1,2,1,3,1,2,3,3,2,2,3,2,2,6,2,1,1,1,10,7,4,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Javi Puado",
+      "n": 36,
+      "cx": 60.7,
+      "cy": 22.4,
+      "spread": 27.2,
+      "grid": "0,2,1,3,2,4,0,1,4,3,4,3,0,2,5,1,0,0,0,0,1,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Roger Hinojo",
+      "n": 82,
+      "cx": 52.8,
+      "cy": 13.7,
+      "spread": 27.9,
+      "grid": "7,9,11,14,12,3,2,3,3,9,4,1,0,0,0,1,0,2,0,0,1,0,0,0"
+     },
+     {
+      "team": "GET",
+      "name": "Mario Martín",
+      "n": 45,
+      "cx": 52.6,
+      "cy": 24.7,
+      "spread": 28.8,
+      "grid": "0,6,6,7,0,1,2,2,0,7,1,1,1,2,1,3,0,1,0,1,0,0,1,2"
+     },
+     {
+      "team": "GET",
+      "name": "Andrés García",
+      "n": 61,
+      "cx": 46.2,
+      "cy": 59.2,
+      "spread": 30.6,
+      "grid": "0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,1,1,1,10,15,5,8,8,7"
+     },
+     {
+      "team": "ESP",
+      "name": "Alejandro Santiago",
+      "n": 31,
+      "cx": 60.2,
+      "cy": 58.6,
+      "spread": 22.4,
+      "grid": "0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,1,1,0,0,3,5,5,11,1"
+     },
+     {
+      "team": "ESP",
+      "name": "Tyrhys Dolan",
+      "n": 21,
+      "cx": 68.1,
+      "cy": 36.8,
+      "spread": 31.9,
+      "grid": "0,0,0,0,3,1,0,0,1,0,6,0,1,0,0,1,0,0,0,2,0,2,2,2"
+     },
+     {
+      "team": "ESP",
+      "name": "Javi Hernández",
+      "n": 22,
+      "cx": 69,
+      "cy": 37.7,
+      "spread": 26.9,
+      "grid": "0,0,1,1,0,2,0,0,0,0,4,0,0,0,2,0,5,0,0,1,2,1,2,1"
+     },
+     {
+      "team": "GET",
+      "name": "Iván Azón",
+      "n": 22,
+      "cx": 52.9,
+      "cy": 28,
+      "spread": 32,
+      "grid": "0,0,0,3,2,0,4,1,0,2,2,1,0,3,0,2,2,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Edu Expósito",
+      "n": 32,
+      "cx": 66.2,
+      "cy": 38,
+      "spread": 29.1,
+      "grid": "0,0,0,3,1,1,0,0,1,0,6,0,2,0,2,2,2,0,0,0,2,3,4,3"
+     },
+     {
+      "team": "ESP",
+      "name": "Jofre Carreras",
+      "n": 15,
+      "cx": 73.8,
+      "cy": 59.3,
+      "spread": 28,
+      "grid": "0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,4,3,6"
+     },
+     {
+      "team": "GET",
+      "name": "Francho Serrano",
+      "n": 6,
+      "cx": 57.1,
+      "cy": 18.3,
+      "spread": 20,
+      "grid": "0,0,1,2,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0"
+     },
+     {
+      "team": "ESP",
+      "name": "Marcos Fernández",
+      "n": 4,
+      "cx": 86.4,
+      "cy": 21.4,
+      "spread": 13.4,
+      "grid": "0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0"
+     }
+    ]
+   }
   }
  },
  "attempts": {
   "SEV|OSA": {
-   "at": "2026-12-01T01:22:01.050Z",
+   "at": "2026-12-01T03:47:17.184Z",
    "reason": "日期不一致(FotMob 2026-10-26)",
    "matchId": "5868109",
    "label": "SEV–OSA"
   }
  },
- "updatedAt": "2026-12-01T01:22:01.050Z",
+ "updatedAt": "2026-12-01T03:47:18.571Z",
  "deferred": {}
 }
