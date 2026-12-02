@@ -108,7 +108,7 @@
    "officialId": 17072
   }
  },
- "managersFetchedAt": "2026-11-30T06:48:34.384Z",
+ "managersFetchedAt": "2026-12-02T10:22:46.693Z",
  "matches": {
   "CRY|MCI": {
    "fixtureId": 128937,
@@ -85448,7 +85448,689 @@
     "retryCount": 0,
     "nextRetryAt": null
    }
+  },
+  "COV|IPS": {
+   "fixtureId": 129047,
+   "kickoff": "2026-12-01T20:00:00.000Z",
+   "status": "C",
+   "final": true,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "homeId": 5,
+   "awayId": 8,
+   "home": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      55556
+     ],
+     [
+      75413,
+      63836,
+      22043,
+      128136
+     ],
+     [
+      118036,
+      8650
+     ],
+     [
+      122134,
+      66304,
+      51730
+     ],
+     [
+      19694
+     ]
+    ],
+    "xi": [
+     {
+      "id": 55556,
+      "playerId": null,
+      "name": "Carl Rushworth",
+      "shirt": 19,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 8650,
+      "playerId": null,
+      "name": "Matt Grimes",
+      "shirt": 6,
+      "pos": "M",
+      "posInfo": "Defensive Midfielder",
+      "captain": true
+     },
+     {
+      "id": 51730,
+      "playerId": null,
+      "name": "Yann Gboho",
+      "shirt": 34,
+      "pos": "M",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 22043,
+      "playerId": null,
+      "name": "Ethan Pinnock",
+      "shirt": 2,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 118036,
+      "playerId": null,
+      "name": "Victor Torp",
+      "shirt": 29,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 128136,
+      "playerId": null,
+      "name": "Stephen Mfuni",
+      "shirt": 12,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 19694,
+      "playerId": null,
+      "name": "Brandon Thomas-Asante",
+      "shirt": 23,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 75413,
+      "playerId": null,
+      "name": "Milan van Ewijk",
+      "shirt": 27,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 63836,
+      "playerId": null,
+      "name": "Bobby Thomas",
+      "shirt": 4,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 66304,
+      "playerId": null,
+      "name": "Jack Rudoni",
+      "shirt": 5,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 122134,
+      "playerId": null,
+      "name": "Tatsuhiro Sakamoto",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 19925,
+      "playerId": null,
+      "name": "Ellis Simms",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 20361,
+      "playerId": null,
+      "name": "Gustavo Hamer",
+      "shirt": 38,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 337821,
+      "playerId": null,
+      "name": "Sidiki Cherif",
+      "shirt": 49,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 10438,
+      "playerId": null,
+      "name": "Jay Dasilva",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 108612,
+      "playerId": null,
+      "name": "Frank Onyeka",
+      "shirt": 16,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 9651,
+      "playerId": null,
+      "name": "Dan Bentley",
+      "shirt": 25,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 14776,
+      "playerId": null,
+      "name": "Joël Latibeaudiere",
+      "shirt": 22,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 53074,
+      "playerId": null,
+      "name": "Kaine Kesler-Hayden",
+      "shirt": 20,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 20930,
+      "playerId": null,
+      "name": "Ephron Mason-Clark",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Left/Right Attacking Midfielder",
+      "captain": false
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      8159
+     ],
+     [
+      126111,
+      15154,
+      49884,
+      51454
+     ],
+     [
+      16044,
+      40161
+     ],
+     [
+      127644,
+      125827,
+      64519
+     ],
+     [
+      313194
+     ]
+    ],
+    "xi": [
+     {
+      "id": 125827,
+      "playerId": null,
+      "name": "Julio Enciso",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Centre Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 8159,
+      "playerId": null,
+      "name": "Christian Walton",
+      "shirt": 28,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 15154,
+      "playerId": null,
+      "name": "Dara O'Shea",
+      "shirt": 26,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": true
+     },
+     {
+      "id": 64519,
+      "playerId": null,
+      "name": "Jaden Philogene",
+      "shirt": 11,
+      "pos": "M",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 126111,
+      "playerId": null,
+      "name": "Abdoul Ouattara",
+      "shirt": 42,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 127644,
+      "playerId": null,
+      "name": "Abdul Fatawu Issahaku",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Right Winger",
+      "captain": false
+     },
+     {
+      "id": 51454,
+      "playerId": null,
+      "name": "Leif Davis",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 313194,
+      "playerId": null,
+      "name": "Emersonn",
+      "shirt": 19,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 40161,
+      "playerId": null,
+      "name": "Exequiel Palacios",
+      "shirt": 25,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 16044,
+      "playerId": null,
+      "name": "Sasa Lukic",
+      "shirt": 23,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 49884,
+      "playerId": null,
+      "name": "Issa Diop",
+      "shirt": 6,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 32715,
+      "playerId": null,
+      "name": "Jack Clarke",
+      "shirt": 47,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 75735,
+      "playerId": null,
+      "name": "Zian Flemming",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 127605,
+      "playerId": null,
+      "name": "Marcelino Núñez",
+      "shirt": 32,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 122002,
+      "playerId": null,
+      "name": "Daizen Maeda",
+      "shirt": 38,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 4482,
+      "playerId": null,
+      "name": "Chuba Akpom",
+      "shirt": 29,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 67189,
+      "playerId": null,
+      "name": "Kjell Scherpen",
+      "shirt": 37,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 63851,
+      "playerId": null,
+      "name": "Florentino",
+      "shirt": 12,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 49308,
+      "playerId": null,
+      "name": "Azor Matusiwa",
+      "shirt": 5,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 49254,
+      "playerId": null,
+      "name": "Jacob Greaves",
+      "shirt": 24,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     }
+    ]
+   },
+   "goals": [
+    {
+     "side": "H",
+     "person": 19694,
+     "assist": null,
+     "team": 5,
+     "min": 42,
+     "label": "42'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "H",
+     "person": 19694,
+     "assist": 66304,
+     "team": 5,
+     "min": 88,
+     "label": "88'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 0
+    }
+   ],
+   "timeline": {
+    "cards": [
+     {
+      "person": 127644,
+      "team": 8,
+      "min": 57,
+      "label": "57'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 32715,
+      "team": 8,
+      "min": 78,
+      "label": "78'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     }
+    ],
+    "subs": [
+     {
+      "person": 32715,
+      "team": 8,
+      "min": 58,
+      "label": "58'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 64519,
+      "team": 8,
+      "min": 58,
+      "label": "58'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 75735,
+      "team": 8,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 313194,
+      "team": 8,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 108612,
+      "team": 5,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 118036,
+      "team": 5,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 20930,
+      "team": 5,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 51730,
+      "team": 5,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 63851,
+      "team": 8,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 40161,
+      "team": 8,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 4482,
+      "team": 8,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 126111,
+      "team": 8,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 20361,
+      "team": 5,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 8650,
+      "team": 5,
+      "min": 85,
+      "label": "85'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 49308,
+      "team": 8,
+      "min": 86,
+      "label": "86'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 16044,
+      "team": 8,
+      "min": 86,
+      "label": "86'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 337821,
+      "team": 5,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 66304,
+      "team": 5,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
+    "periods": [
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+3'00",
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+4'00",
+      "phase": "2"
+     }
+    ]
+   },
+   "clock": "90+4'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-02T10:22:47.062Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   }
  },
- "fetchedAt": "2026-12-01T05:55:32.669Z"
+ "fetchedAt": "2026-12-02T10:22:47.062Z"
 }
