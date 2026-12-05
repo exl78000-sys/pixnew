@@ -1,5 +1,5 @@
-import * as C from './core.js?v=e7326cd8';
-import { mountMyStrip } from './my-strip.js?v=ee8e82d5';
+import * as C from './core.js?v=e16c2d1a';
+import { mountMyStrip } from './my-strip.js?v=1da19b17';
 import { matchTag, pickToday, TAG_RULES } from './today.js?v=51d10034';
 
 const app = document.getElementById('app');
@@ -321,7 +321,7 @@ try {
         if (!kick || !inBack(kick)) continue;
         let hs = null, as = null, tag = null;
         const m = liveBy.get(`${f.home}|${f.away}`);
-        if (f.played && f.fh != null) { hs = f.fh; as = f.fa; if (f.scoreProvisional) tag = { t: '暫定', title: 'FotMob 的比分;社群賽果檔還沒到,到了會逐場核對' }; }
+        if (f.played && f.fh != null) { hs = f.fh; as = f.fa; if (f.scoreProvisional) tag = { t: '暫定', title: C.provisionalTitle(f) }; }
         else if (!f.played && f.provisional) { hs = f.provisional.fh; as = f.provisional.fa; tag = { t: '暫定', title: `暫定比分來自 ${f.provisional.source ?? '即時來源'};獨立賽果核對後才進積分榜` }; }
         else if (!f.played && m?.finished && m.hs != null && m.as != null) {
           hs = m.hs; as = m.as;

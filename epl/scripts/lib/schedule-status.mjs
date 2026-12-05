@@ -16,15 +16,25 @@ const ZH = { POSTPONED: '延期', SUSPENDED: '腰斬待續', CANCELLED: '取消'
 export const statusZh = s => ZH[s] ?? s;
 
 /* API 回應 → 精簡列。只收聯賽正規賽(ELC 的升級附加賽 stage 不同,
-   而且它跟聯賽撞主客組合 —— 附加賽那條老坑)。codeOf 用 clubs 登錄表建。 */
-export function normalizeMatches(apiMatches, codeOf) {
+   而且它跟聯賽撞主客組合 —— 附加賽那條老坑)。codeOf 用 clubs 登錄表建。
+   隊名**全名與 shortName 都要比**(兩份名單對照只比全名會整隊漏掉那條坑:Inter 的全名是
+   FC Internazionale Milano),對不上的放進 unknown 讓呼叫端印出來。
+   2026-12-05 起已完賽的場次帶 `score`(fullTime):FotMob 401 之後,這是英冠與德義法西
+   「社群檔到之前」唯一的賽果來源。聯賽沒有延長賽與 PK,fullTime 就是比分
+   (盃賽那條「fullTime 是累加值」的坑在這裡不會發生,但仍只在 duration 是 REGULAR 時收)。 */
+export function normalizeMatches(apiMatches, codeOf, unknown = null) {
   const out = [];
+  const code = t => codeOf(t?.name ?? '') ?? (t?.shortName ? codeOf(t.shortName) : null);
   for (const m of apiMatches ?? []) {
     if (m.stage && m.stage !== 'REGULAR_SEASON') continue;
-    const home = codeOf(m.homeTeam?.name ?? m.homeTeam?.shortName);
-    const away = codeOf(m.awayTeam?.name ?? m.awayTeam?.shortName);
+    const home = code(m.homeTeam), away = code(m.awayTeam);
+    if (!home) unknown?.add(m.homeTeam?.name);
+    if (!away) unknown?.add(m.awayTeam?.name);
     if (!home || !away) continue;
-    out.push({ fdId: m.id, home, away, utcDate: m.utcDate, status: m.status, matchday: m.matchday ?? null });
+    const ft = m.score?.fullTime;
+    const score = m.status === 'FINISHED' && (m.score?.duration ?? 'REGULAR') === 'REGULAR'
+      && Number.isInteger(ft?.home) && Number.isInteger(ft?.away) ? [ft.home, ft.away] : null;
+    out.push({ fdId: m.id, home, away, utcDate: m.utcDate, status: m.status, matchday: m.matchday ?? null, ...(score ? { score } : {}) });
   }
   return out;
 }

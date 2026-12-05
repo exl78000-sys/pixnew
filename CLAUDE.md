@@ -42,6 +42,12 @@ build 逐季量三個數字,**涵蓋全部場次而且缺口等於烏龍球數**
 (實測過的否定,永遠不會有),德甲只是沙箱的出口代理不放行 understat.com、要在 runner 上抓。
 這兩句對讀者的意義完全不同,不要互相抄。
 
+**FotMob 2026-12-02 起每個 API 端點回 401(要授權)。本站不繞過**(不偽裝成瀏覽器、不偽造簽名 —— 那是繞過存取控制)。
+上面每一句「由 FotMob 供」現在都停在 12-01。打 FotMob API 的抓取器**一律走 `lib/fotmob-gate.mjs` 的 `fotmobFetch`**
+(被拒就一小時內不再發請求、記進 `data/raw/status-fotmob.json`;新抓取器不可以自己 `fetch` FotMob,`npm test` 守著),
+畫面由 `sourceAlerts` 講明停在哪一天;英冠西甲德義法的賽果與開球時間改由 football-data.org 逐場核對後補(第四來源)。
+付費或 ESPN 內部 API 要不要接是使用者的決定,見補齊規劃「FotMob 401 之後」。
+
 **本站有兩種合法的球員層,前端看 `leaders.source` 分岔**:`match-aggregate`(英冠與盃賽,
 逐場逐人統計累加)與 `Understat`(西甲與德甲,整季彙總)。兩者形狀本來就不同,
 新接一個聯賽時**要跟同一種的那個聯賽比形狀**,不是跟隨便一個比。

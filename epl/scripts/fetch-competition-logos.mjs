@@ -26,6 +26,7 @@
  *   npm run competition-logos
  *   npm run competition-logos -- --force --width=64
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起 401:被拒就不再敲門(football-data.org 的請求原樣放行)
 import { existsSync } from 'node:fs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -79,7 +80,7 @@ const COMPETITIONS = [
 const fresh = e => e?.retrievedAt && (Date.now() - Date.parse(e.retrievedAt)) < TTL_DAYS * 86400000;
 
 async function getJson(url, headers) {
-  const res = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { accept: 'application/json', ...headers } });
+  const res = await fotmobFetch(url, { signal: AbortSignal.timeout(30000), headers: { accept: 'application/json', ...headers } });
   const text = await res.text();
   let body;
   try { body = JSON.parse(text); } catch { throw new Error(`HTTP ${res.status} 回傳不是 JSON`); }

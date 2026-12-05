@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 
 
 /* 歐冠頁。跟聯賽頁不一樣、而且會影響怎麼寫的四件事:

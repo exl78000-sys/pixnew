@@ -14,6 +14,7 @@
  *   node scripts/fetch-league-teams-fotmob.mjs --league=de1   (也可 it1 / fr1;不帶就三個都跑)
  *   寫 data/raw/fotmob-teams/{聯賽}.json(--out= 可改目錄,探測用)
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { mkdirSync, readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -29,7 +30,7 @@ export const LEAGUES = {
 };
 const arg = k => process.argv.find(a => a.startsWith(`--${k}=`))?.split('=').slice(1).join('=');
 const get = async url => {
-  const res = await fetch(url, { signal: AbortSignal.timeout(25000), headers: { accept: 'application/json', 'user-agent': UA, referer: `${FM}/` } });
+  const res = await fotmobFetch(url, { signal: AbortSignal.timeout(25000), headers: { accept: 'application/json', 'user-agent': UA, referer: `${FM}/` } });
   if (!res.ok) return { status: res.status, j: null };
   const j = await res.json().catch(() => null);
   return { status: res.status, j: j?.error ? null : j };

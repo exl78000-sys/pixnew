@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // 把原始資料 + 分析引擎的結果,產生成前端可直接讀的 JSON 資料集。
 // 用法: npm run build [--as-of=YYYY-MM-DD] [--runs=10000]
+import { fotmobAlerts, NO_SUBSTITUTE } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起 401:畫面講明哪些東西停了
 import { playedPrematch, prematchKey } from './lib/played-prematch.mjs';
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync, readFileSync } from 'node:fs';
@@ -1051,6 +1052,9 @@ async function main() {
     asOf: AS_OF,
     // 人工整理外電實際涵蓋了哪幾段日子(含斷檔)——不講的話讀者會以為是連續的
     curatedNews: curatedCoverage,
+    /* 英超的賽果與賽後報告走 FPL + 官方 feed,不受影響;停的是 FotMob 那幾樣 */
+    sourceAlerts: fotmobAlerts('fotmob-epl', '單場頁的 FotMob 逐場統計(控球、射門、跑動)與模擬遊玩的球隊側寫', undefined,
+      '英超的賽程、比分與賽後報告走 FPL 與英超官方,不受影響;這幾樣沒有合法免費的替代來源,暫停更新。'),
     currentSeason: CURRENT_SEASON,
     lastSeason: LAST_SEASON,
     historySeasons: HISTORY_SEASONS,
@@ -1373,6 +1377,12 @@ async function main() {
     if (cups.length) {
       await write('cups.json', {
         source: 'FotMob',
+        /* FotMob 401(2026-12-05):盃賽沒有合法免費的替代來源,畫面講明停在哪一天 ——
+           抓取器每輪都把頂層 retrievedAt 改成這一輪,所以「停在哪天」看各季自己的 retrievedAt(被拒時保留的是上一次的) */
+        sourceAlerts: fotmobAlerts(null, '足總盃與聯賽盃的賽程、賽果與單場詳情', (() => {
+          const ts = ['facup', 'eflcup'].flatMap(k => { try { return (JSON.parse(readFileSync(join(ROOT, 'data', 'raw', 'fotmob-cups', `${k}.json`), 'utf8')).seasons ?? []).map(s => s.retrievedAt); } catch { return []; } }).filter(Boolean).sort();
+          return ts.at(-1) ?? null;
+        })(), NO_SUBSTITUTE),
         sources: CUPS_ATTRIBUTION,
         builtAt: BUILT_AT,
         /* 比分快速通道的網址放在**這裡**不是 meta:cups.json 是跨聯賽的一份(三個聯賽的盃賽頁都讀它),

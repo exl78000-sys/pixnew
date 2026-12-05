@@ -1,6 +1,6 @@
-import * as C from './core.js?v=e7326cd8';
-import { renderModelView } from './model-view.js?v=a19c1fae';
-import { renderKnowledge } from './knowledge-view.js?v=4b5c89b7';
+import * as C from './core.js?v=e16c2d1a';
+import { renderModelView } from './model-view.js?v=ad699526';
+import { renderKnowledge } from './knowledge-view.js?v=d360e9f7';
 
 /* 模型驗證與足球知識(model.html,?view=knowledge 是知識)。
  *

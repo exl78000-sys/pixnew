@@ -1,6 +1,6 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 import { followStar, bindFollowStars } from './follow.js?v=02130043';
-import { tacticsGroups, tacticsStamps, tacticsBoundaries, mountTactics, tacticsColumns, coverageNote } from './tactics-view.js?v=8873a712';
+import { tacticsGroups, tacticsStamps, tacticsBoundaries, mountTactics, tacticsColumns, coverageNote } from './tactics-view.js?v=4e7fd522';
 
 const app = document.getElementById('app');
 

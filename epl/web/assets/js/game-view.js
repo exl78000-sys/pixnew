@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 import { blendPair, inPlaySim, seededRng } from './predict-core.js?v=4403ca81';
 import { mountPitch } from './game-pitch.js?v=cea8f765';
 import { createLiveMatch, defaultSetup, LIVE_SPEEDS, engineTacticLevels, MENT_STEP, INJURY_SLOW } from './game-live.js?v=661ea70f';

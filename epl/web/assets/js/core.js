@@ -2989,3 +2989,8 @@ export function absenceRows(list) {
 export const absenceNote = e => `FotMob 賽前缺陣名單,${kickoffLocal(e.fetchedAt)} 抓的(開賽前 24 小時內每一場抓一次)。`
   /* 聯賽名從目前聯賽讀(2026-11-19 德義法接上之前這裡寫死「英冠」,德甲頁就印著英冠) */
   + `單一來源 —— ${LEAGUES[league()]?.zh ?? '這個聯賽'}沒有第二份傷停可以核對;「出賽成疑」的人不一定缺陣。`;
+
+/* 「暫定」比分的說明(2026-12-05):原本三個地方寫死「FotMob 的比分」,FotMob 12-02 起 401 之後補比分的換成
+   football-data.org —— 寫死來源是「寫死的不是聯賽名,是資料來源」那條坑。照產物的 scoreSource 講。 */
+const PROV_SRC = { fotmob: 'FotMob', 'football-data.org': 'football-data.org' };
+export const provisionalTitle = f => `${PROV_SRC[f?.scoreSource] ?? '即時來源'} 的比分;社群賽果檔還沒到,到了會逐場核對`;

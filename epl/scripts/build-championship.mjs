@@ -33,6 +33,7 @@
  *
  *   npm run en2:build
  */
+import { fotmobAlerts } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起 401:畫面講明哪些東西停了
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { playedPrematch, prematchKey } from './lib/played-prematch.mjs';
 import { existsSync, readFileSync } from 'node:fs';
@@ -190,10 +191,11 @@ async function main() {
      所以拒收要進產物,讓兩邊都講得出話。 */
   const scoreRefusals = [];
   const load = season => {
-    const { matches, backfill, fotmob } = leagueMatches(ROOT, season, {
+    const { matches, backfill, fotmob, fdOrg } = leagueMatches(ROOT, season, {
       codeOf, kickoffOf: londonKickoff, zone: LONDON,   // zone:FotMob 補的開球時間換成當地時間(不留 UTC 的 Z)
       competition: COMPETITION, rawDir: RAW_DIR, fillDir: FILL_DIR, div: 'E1',
       fotmobDir: 'fotmob-championship',   // 第三來源:FotMob 賽果(暫定,逐場核對),2026-09-04
+      fdOrgLeague: 'en2',                 // 第四來源:football-data.org(FotMob 12-02 起 401),2026-12-05
       /* 升級附加賽不是聯賽比賽:場地中立、單場定生死,而且只有四隊打。
          算進積分榜會多算分,進 Poisson 訓練會把季末四強的額外樣本混進主客場參數。
          **而且它跟聯賽撞「主客組合」這個鍵**,所以要在補比分之前就標出來。
@@ -202,10 +204,9 @@ async function main() {
     });
     const line = backfillLine(season, backfill);
     if (line) console.log(line);
-    const fmLine = fotmobBackfillLine(season, fotmob);
-    if (fmLine) console.log(fmLine);
+    for (const r of [fotmob, fdOrg]) { const l = fotmobBackfillLine(season, r); if (l) console.log(l); }
     if (backfill?.filled) backfills.push({ season, ...backfill });
-    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob]]) {
+    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob], ['football-data.org', fdOrg]]) {
       if (r?.mismatches?.length) {
         scoreRefusals.push({ season, source: src, count: r.mismatches.length,
           sample: r.mismatches.slice(0, 5) });
@@ -680,6 +681,7 @@ async function main() {
           + (unavailN ? '傷停來自 FotMob 的賽前缺陣名單(單一來源),在單場頁與球隊頁。' : '')
         : '這個聯賽只做到球隊與比賽這一層 —— 沒有球員數據、沒有 xG、沒有陣容與傷停,'
           + '因為英冠沒有免費的球員級資料源(下方「目前資料界線」有實測細節)。'),
+    sourceAlerts: fotmobAlerts('fotmob-championship', '賽後報告、逐場統計、球員榜、傷停與比賽夜的賽果'),
     boundaries: [
       '✓ 賽程、比分、積分榜、近期戰績、單場預測與賽季模擬(前 2 直升、3~6 附加賽、後 3 降級)',
       '✓ 兩個獨立來源逐場核對:openfootball(en.2)與 football-data.co.uk(E1),對不上就整份不採用',

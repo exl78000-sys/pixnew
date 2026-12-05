@@ -10,6 +10,7 @@
  *
  *   npm run unavailable:fetch -- --league=en2 [--dry-run]
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -51,7 +52,7 @@ async function main() {
     const rec = { matchId: m.matchId, home: m.home, away: m.away, utcTime: m.utcTime, fetchedAt: new Date().toISOString(),
       attempts: (prev?.ok === false ? prev.attempts ?? 1 : 0) + 1 };
     try {
-      const res = await fetch(`https://www.fotmob.com/api/data/matchDetails?matchId=${m.matchId}`, { signal: AbortSignal.timeout(20000),
+      const res = await fotmobFetch(`https://www.fotmob.com/api/data/matchDetails?matchId=${m.matchId}`, { signal: AbortSignal.timeout(20000),
         headers: { accept: 'application/json', 'user-agent': UA, referer: 'https://www.fotmob.com/' } });
       /* HTTP 失敗不記 —— 那是「這一次沒問到」,不是「上游沒有」,下一次部署照樣算沒抓過 */
       if (!res.ok) { console.log(`  ✗ ${m.home} vs ${m.away}:HTTP ${res.status},下一次部署再試`); continue; }

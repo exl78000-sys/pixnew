@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 import { followedIn } from './follow.js?v=02130043';
 
 // 有英格蘭盃賽(足總盃/聯賽盃)的聯賽。用集合不用「是不是某一個」的二元式
@@ -75,7 +75,7 @@ export function mountFixtureList({
       { key: 'home', label: '主隊', value: f => C.name(f.home), render: f => `${star(f.home)}${C.teamCell(f.home)}` },
       { key: 'score', label: '比分 / 預期', value: f => (f.played ? f.fh - f.fa : 0), sortable: false,
         render: f => f.played
-          ? `<b class="mono" style="font-size:14px">${f.fh} - ${f.fa}</b>${f.scoreProvisional ? ' <span class="pill warn tiny" title="FotMob 的比分;社群賽果檔還沒到,到了會逐場核對">暫定</span>' : ''}`
+          ? `<b class="mono" style="font-size:14px">${f.fh} - ${f.fa}</b>${f.scoreProvisional ? ` <span class="pill warn tiny" title="${C.esc(C.provisionalTitle(f))}">暫定</span>` : ''}`
           : `<span class="mono dim">${f.prediction.xgHome} : ${f.prediction.xgAway}</span>` },
       { key: 'away', label: '客隊', value: f => C.name(f.away), render: f => `${star(f.away)}${C.teamCell(f.away)}` },
       { key: 'prob', label: isCurrent ? '主 / 和 / 客' : '賽前機率', value: f => f.prediction?.home ?? 0, sortable: false,
@@ -122,7 +122,7 @@ export function mountFixtureList({
           ? (hasReport(f) ? '<span class="pill accent tiny">有賽後分析</span>' : '<span class="dim">完場</span>')
           : (f.kickoff ? C.countdown(f.kickoff, { seconds: false }) : '<span class="dim">時間待定</span>');
         const mid = f.played
-          ? `<b class="mono">${f.fh} - ${f.fa}</b>${f.scoreProvisional ? '<div><span class="pill warn tiny" title="FotMob 的比分;社群賽果檔還沒到,到了會逐場核對">暫定</span></div>' : ''}`
+          ? `<b class="mono">${f.fh} - ${f.fa}</b>${f.scoreProvisional ? `<div><span class="pill warn tiny" title="${C.esc(C.provisionalTitle(f))}">暫定</span></div>` : ''}`
           : (f.prediction ? `<span class="mono dim small" title="預期進球">${f.prediction.xgHome} : ${f.prediction.xgAway}</span>` : '<span class="dim">vs</span>');
         return `<div class="mcard-top"><span class="left">${f.kickoff ? C.kickoffLocal(f.kickoff) : C.dateFull(f.date)}<span>・第 ${f.round} 輪</span></span><span>${state}</span></div>
           <div class="mcard-row">${side(f.home, true)}<span class="mid">${mid}</span>${side(f.away, false)}</div>
@@ -225,7 +225,7 @@ export function mountFixtureList({
         <div class="spread"><span class="small dim">${f.kickoff ? C.kickoffLocal(f.kickoff) : C.dateFull(f.date)}・${f.season}・第 ${f.round} 輪
           ${f.kickoff && !f.played ? `・開賽倒數 ${C.countdown(f.kickoff)}` : ''}
           ${f.kickoff && f.date < meta.asOf && !f.played ? '<span class="pill warn tiny">賽果待更新</span>' : ''}</span>
-          ${f.scoreProvisional ? '<span class="pill warn tiny" title="FotMob 的比分;社群賽果檔還沒到,到了會逐場核對">暫定</span>' : ''}
+          ${f.scoreProvisional ? `<span class="pill warn tiny" title="${C.esc(C.provisionalTitle(f))}">暫定</span>` : ''}
           <span class="pill ${f.played ? '' : 'info'}">${f.played ? '完場' : '未開賽'}</span></div>
         ${f.played ? `<div class="scoreline" style="margin:14px 0">
             <div class="side">${C.badge(f.home)}<b>${C.name(f.home)}</b></div>

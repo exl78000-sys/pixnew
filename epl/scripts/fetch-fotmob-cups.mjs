@@ -26,6 +26,7 @@
  *   npm run cups:fetch -- --force --max-details=20
  *   npm run cups:fetch -- --live            # 比賽窗內才抓,只抓本季
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -62,7 +63,7 @@ async function get(url) {
   if (requests >= MAX_REQUESTS) throw new Error(`已達本次 ${MAX_REQUESTS} 個請求上限`);
   if (requests) await sleep(GAP);
   requests++;
-  const res = await fetch(url, { signal: AbortSignal.timeout(30000),
+  const res = await fotmobFetch(url, { signal: AbortSignal.timeout(30000),
     headers: { accept: 'application/json', 'user-agent': UA, referer: `${BASE}/` } });
   const text = await res.text();
   if (!res.ok) throw new Error(`HTTP ${res.status} ${text.slice(0, 100)}`);

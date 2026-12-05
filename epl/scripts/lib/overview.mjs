@@ -38,7 +38,7 @@ export function overviewFrom({ meta, teams, fixtures, news, live, table = null }
       id: f.id, round: f.round, date: f.date, kickoff: f.kickoff ?? null,
       home: f.home, away: f.away, played: !!f.played,
       ...(f.played && f.fh != null && f.fa != null ? { fh: f.fh, fa: f.fa } : {}),
-      ...(f.played && f.scoreProvisional ? { scoreProvisional: true } : {}),
+      ...(f.played && f.scoreProvisional ? { scoreProvisional: true, ...(f.scoreSource ? { scoreSource: f.scoreSource } : {}) } : {}),
       ...(!f.played && f.provisional?.fh != null && f.provisional?.fa != null
         ? { provisional: { fh: f.provisional.fh, fa: f.provisional.fa, source: f.provisional.source ?? null } } : {}),
       /* 未賽的賽前勝率(2026-11-28,N2「今天看什麼」):首屏卡片的勝率條與「冷門機會」標籤用。

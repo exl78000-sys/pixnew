@@ -11,7 +11,7 @@
 
    **跨聯賽的一頁,球隊身分不能查「目前聯賽」的名冊**(CLAUDE.md:跨聯賽的東西不能有「目前聯賽」這個隱含參數;
    隊碼跨聯賽會重複,BUR 在英超與英冠都是)—— 所以隊名與隊徽一律從**那個聯賽自己的** teams 查,不走 C.badge / C.name。 */
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 import { readFollows, toggleFollow, FOLLOW_STORAGE_NOTE } from './follow.js?v=02130043';
 import { teamGlance } from './glance.js?v=31cf66dc';
 

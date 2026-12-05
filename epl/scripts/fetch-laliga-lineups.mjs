@@ -8,6 +8,7 @@
 // FotMob 是網站公開資料端點,不是穩定的官方 API。這支刻意不放進每 15 分鐘的
 // 即時流程:成功資料永久快取,每日硬上限 20 次,失敗場次記錄原因,避免重複燒額度。
 // 目前只快取 canonical lineup 所需欄位;完整賽後統計仍由既有 API-Football 管線處理。
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -57,7 +58,7 @@ async function get(path, budget) {
   if (budget.used) await sleep(DELAY);
   budget.spend();
   try {
-    const res = await fetch(`${BASE}${path}`, {
+    const res = await fotmobFetch(`${BASE}${path}`, {
       signal: AbortSignal.timeout(20000),
       headers: { accept: 'application/json', referer: `${BASE}/`, 'user-agent': UA },
     });

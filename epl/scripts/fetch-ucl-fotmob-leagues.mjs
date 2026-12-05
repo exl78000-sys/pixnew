@@ -21,6 +21,7 @@
  *
  *   npm run ucl:fotmob-leagues
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -96,7 +97,7 @@ async function main() {
     const url = `${BASE}/api/data/leagues?id=${lg.fotmobId}&ccode3=${lg.ccode3}&season=${encodeURIComponent(fotmobSeason(season, lg))}`;
     let j;
     try {
-      const res = await fetch(url, { signal: AbortSignal.timeout(25000),
+      const res = await fotmobFetch(url, { signal: AbortSignal.timeout(25000),
         headers: { accept: 'application/json', 'user-agent': UA, referer: `${BASE}/` } });
       reqs++;
       if (!res.ok) { console.log(`  ${lg.zh} ${season}:HTTP ${res.status}`); continue; }

@@ -2,6 +2,7 @@
 // 西甲資料版：模型只使用 2025-26 完整賽季與 2026-27 本季資料；
 // 球隊風格另取 2025-26 已逐場核對的 Understat 球隊摘要。
 // 輸出維持既有前端的核心資料形狀，但明確關閉沒有可靠來源的球員、傷停、即時與戰術模組。
+import { fotmobAlerts } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起 401:畫面講明哪些東西停了
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { playedPrematch, prematchKey } from './lib/played-prematch.mjs';
 import { existsSync, readFileSync } from 'node:fs';
@@ -206,13 +207,12 @@ async function main() {
      測試也分不出「依設計拒收」與「補比分壞了」。 */
   const scoreRefusals = [];
   const load = season => {
-    const { matches, backfill, fotmob } = laligaMatches(ROOT, season, { codeOf: T.codeOf, kickoffOf: madridKickoff, zone: MADRID });
+    const { matches, backfill, fotmob, fdOrg } = laligaMatches(ROOT, season, { codeOf: T.codeOf, kickoffOf: madridKickoff, zone: MADRID });
     const line = backfillLine(season, backfill);
-    const fmLine = fotmobBackfillLine(season, fotmob);
-    if (fmLine) console.log(fmLine);
+    for (const r of [fotmob, fdOrg]) { const l = fotmobBackfillLine(season, r); if (l) console.log(l); }
     if (line) console.log(line);
     if (backfill?.filled) backfills.push({ season, ...backfill });
-    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob]]) {
+    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob], ['football-data.org', fdOrg]]) {
       if (r?.mismatches?.length) {
         scoreRefusals.push({ season, source: src, count: r.mismatches.length, sample: r.mismatches.slice(0, 5) });
       } else if (r?.duplicateKeys) {
@@ -1028,6 +1028,7 @@ async function main() {
     teamsIntro: `卡片上的期望積分來自賽季模擬。除戰績、近期表現與模型模擬外,`
       + `回歸球隊另有 ${LAST_SEASON} 真實 xG、射門、實際陣型與進球情境;`
       + `球員與教練資料已由可用來源接入,傷停目前沒有可靠來源。`,
+    sourceAlerts: fotmobAlerts('fotmob-la-liga', '賽後報告、逐場統計與比賽夜的即時比分'),
     boundaries: [
       '✓ 賽程、比分、積分榜、近期戰績、單場預測與賽季模擬',
       '✓ 上季球隊 xG/xGA、射門、實際陣型、五種進球情境與風格百分位',

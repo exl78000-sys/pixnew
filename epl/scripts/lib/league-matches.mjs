@@ -76,7 +76,12 @@ export function backfillScores(matches, csvText, codeOf, { div = 'SP1' } = {}) {
    社群靜態檔(openfootball、football-data.co.uk)更新慢好幾天,西甲 9/3、英冠 9/1–9/2 的比賽到 9/4 還是「未賽」。
    FotMob 完賽的場次在社群檔到之前先補上,標 `scoreProvisional`;兩邊都有的場次要一致 —— 對不上就整份不採用
    (跟 football-data 那條同一個規矩),而且印出來。只補**該賽季**(scores.json 是本季)。 */
-export function fotmobBackfill(matches, scores, { season, zone = null } = {}) {
+export function fotmobBackfill(matches, scores, opts = {}) { return scoresBackfill(matches, scores, { ...opts, source: 'fotmob' }); }
+
+/* 「暫定賽果」的共用那一支(2026-12-05 抽出來):FotMob 與 football-data.org 同一套規矩 ——
+   兩邊都有的場次逐場一致才採用、只補主來源還沒有的、補的標 scoreProvisional 與來源。
+   source 寫進 scoreSource,畫面照它講是誰的比分(不寫死 FotMob)。 */
+export function scoresBackfill(matches, scores, { season, zone = null, source = 'fotmob' } = {}) {
   if (!scores?.matches?.length || (season && scores.season !== season)) return null;
   const byKey = new Map(matches.filter(m => !m.stage).map(m => [`${m.home}|${m.away}`, m]));
   const dup = matches.filter(m => !m.stage).length !== byKey.size;
@@ -90,7 +95,7 @@ export function fotmobBackfill(matches, scores, { season, zone = null } = {}) {
        記在比賽上(`status`),前端照它講「中止・待補賽」,不再當成接下來的比賽。已經有比分的不動。 */
     if (f.cancelled) {
       const m = byKey.get(`${f.home}|${f.away}`);
-      if (m && !m.played) m.status = f.reason === 'Ab' ? 'abandoned' : /^p/i.test(f.reason ?? '') ? 'postponed' : 'cancelled';
+      if (m && !m.played) m.status = f.statusKind ?? (f.reason === 'Ab' ? 'abandoned' : /^p/i.test(f.reason ?? '') ? 'postponed' : 'cancelled');
       continue;
     }
     if (!f.finished || !f.score) continue;
@@ -104,7 +109,7 @@ export function fotmobBackfill(matches, scores, { season, zone = null } = {}) {
   if (mismatches.length) return { duplicateKeys: false, filled: 0, checked, mismatches };
   for (const [m, f] of fills) {
     m.played = true; m.fh = f.score[0]; m.fa = f.score[1];
-    m.scoreSource = 'fotmob'; m.scoreProvisional = true;   // 不叫 provisional:西甲賽程物件那個名字已經是「未賽但即時來源記到終場」的物件
+    m.scoreSource = source; m.scoreProvisional = true;   // 不叫 provisional:西甲賽程物件那個名字已經是「未賽但即時來源記到終場」的物件
     /* **改期的比賽要跟著 FotMob 的日期走**(2026-10-24):西甲 ALA–MAL 從週日 10/25 改到週五 10/23,
        openfootball 還是 10/25。這裡補成已完賽,build 接著「日期在基準日之後一律當未賽」又把它清掉 ——
        於是一場踢完的比賽顯示未賽,自我檢查兩條紅線擋了部署(#682、#683)。FotMob 說完賽的那一天就是比賽日。
@@ -118,17 +123,54 @@ export function fotmobBackfill(matches, scores, { season, zone = null } = {}) {
     if (localDate && localDate !== m.date) { m.date = localDate; if (local) m.kickoff = local; }
     if (!m.kickoff && local) m.kickoff = local;
   }
-  return { duplicateKeys: false, filled: fills.length, checked, mismatches: [], fetchedAt: scores.fetchedAt };
+  /* 還沒踢的場次補開球時間(2026-12-05):openfootball 逐月才公布時間,FotMob 停了之後德義法西英冠的
+     下幾輪全是「只有日期」—— 開賽倒數跳過它們,直接倒數到唯一有時間的那一輪(實測德甲跳到第 34 輪)。
+     只補「主來源沒有時間」而且**同一個當地日期**的:日期不同是改期,那要逐場確認,不在這裡猜。
+     只收來源說時間已確定的(football-data.org 的 TIMED;SCHEDULED 的時間是佔位)。 */
+  let kickoffs = 0;
+  for (const f of scores.matches) {
+    if (!f.timeKnown || f.finished || f.cancelled || !f.utcTime) continue;
+    const m = byKey.get(`${f.home}|${f.away}`);
+    if (!m || m.played || m.kickoff) continue;
+    const local = zone ? europeanFromUtc(zone)(f.utcTime) : f.utcTime;
+    if (!local || local.slice(0, 10) !== m.date) continue;
+    m.kickoff = local; m.kickoffSource = source; kickoffs++;
+  }
+  return { duplicateKeys: false, filled: fills.length, checked, mismatches: [], fetchedAt: scores.fetchedAt, source, kickoffs };
+}
+
+/* football-data.org 的賽程狀態快照(fetch-schedule-status.mjs 寫的 data/raw/schedule-status.json 裡的一個聯賽)
+   → scoresBackfill 吃的形狀。FotMob 2026-12-02 起 401 之後,這是英冠與德義法西「社群檔到之前」的賽果來源。
+   快照不記賽季,所以用日期判:每一場都要落在這一季(7/1 到隔年 7/1)才用 —— 換季那幾天快照已經是新一季,
+   拿去補上一季會補到錯的場次。延期 / 腰斬 / 取消照樣帶狀態(前端講「延期・待補賽」),不補比分。 */
+const FD_KIND = { POSTPONED: 'postponed', SUSPENDED: 'abandoned', CANCELLED: 'cancelled' };
+export function fdOrgScores(lgSnap, season) {
+  if (!lgSnap?.matches?.length || !season) return null;
+  const y = Number(String(season).slice(0, 4));
+  const inSeason = d => d >= `${y}-07-01` && d < `${y + 1}-07-01`;
+  if (!lgSnap.matches.every(m => inSeason(String(m.utcDate ?? '').slice(0, 10)))) return null;
+  return {
+    season, fetchedAt: lgSnap.fetchedAt, source: 'football-data.org',
+    matches: lgSnap.matches.map(m => ({
+      home: m.home, away: m.away, utcTime: m.utcDate ?? null, date: String(m.utcDate ?? '').slice(0, 10),
+      finished: m.status === 'FINISHED' && Array.isArray(m.score), score: m.score ?? null,
+      cancelled: m.status in FD_KIND, statusKind: FD_KIND[m.status] ?? null,
+      timeKnown: m.status === 'TIMED',   // SCHEDULED 的 utcDate 時間是佔位,不拿來當開球時間
+    })),
+  };
 }
 export function fotmobBackfillLine(season, r) {
   if (!r) return null;
-  if (r.duplicateKeys) return `  ⚠ ${season} 主客組合有重複,FotMob 賽果不補`;
-  if (r.mismatches.length) return `  ⚠ ${season} FotMob 賽果與主來源有 ${r.mismatches.length} 場不符,整份不採用(${r.mismatches.slice(0, 3).map(m => `${m.key} ${m.ours.join('-')}≠${m.theirs.join('-')}`).join('、')})`;
-  return r.filled ? `  ${season}:主來源缺 ${r.filled} 場賽果,由 FotMob 暫定補上(${r.checked} 場重疊逐場核對一致;抓取 ${String(r.fetchedAt ?? '').slice(0, 16)}Z)` : null;
+  const who = r.source === 'football-data.org' ? 'football-data.org' : 'FotMob';
+  if (r.duplicateKeys) return `  ⚠ ${season} 主客組合有重複,${who} 賽果不補`;
+  if (r.mismatches.length) return `  ⚠ ${season} ${who} 賽果與主來源有 ${r.mismatches.length} 場不符,整份不採用(${r.mismatches.slice(0, 3).map(m => `${m.key} ${m.ours.join('-')}≠${m.theirs.join('-')}`).join('、')})`;
+  const ko = r.kickoffs ? `;另補 ${r.kickoffs} 場還沒踢的開球時間` : '';
+  return r.filled ? `  ${season}:主來源缺 ${r.filled} 場賽果,由 ${who} 暫定補上(${r.checked} 場重疊逐場核對一致;抓取 ${String(r.fetchedAt ?? '').slice(0, 16)}Z)${ko}`
+    : r.kickoffs ? `  ${season}:${who} 賽果 ${r.checked} 場重疊逐場核對一致${ko}` : r.checked ? `  ${season}:${who} 賽果 ${r.checked} 場重疊逐場核對一致,沒有要補的` : `  ${season}:${who} 沒有已完賽的比分可用`;
 }
 
 export function leagueMatches(root, season, {
-  codeOf, kickoffOf, competition, rawDir, fillDir, div, fill = true, stageOf = null, fotmobDir = null, zone = null,
+  codeOf, kickoffOf, competition, rawDir, fillDir, div, fill = true, stageOf = null, fotmobDir = null, zone = null, fdOrgLeague = null,
 } = {}) {
   const matches = loadMatches({
     root, competition, season, codeOf, rawDir, ...(kickoffOf ? { kickoffOf } : {}),
@@ -156,7 +198,19 @@ export function leagueMatches(root, season, {
       try { fotmob = fotmobBackfill(matches, JSON.parse(readFileSync(sp, 'utf8')), { season, zone }); } catch { fotmob = null; }
     }
   }
-  return { matches, backfill, fotmob };
+  /* 第四來源(2026-12-05):football-data.org。FotMob 12-02 起 401 之後,社群檔到之前只剩它。
+     放在 FotMob 後面:FotMob 的快取停在 12-01,補得到的它都補過了;兩邊重疊的場次照樣逐場核對。 */
+  let fdOrg = null;
+  if (fill && fdOrgLeague) {
+    const sp = join(root, 'data', 'raw', 'schedule-status.json');
+    if (existsSync(sp)) {
+      try {
+        const sc = fdOrgScores(JSON.parse(readFileSync(sp, 'utf8')).leagues?.[fdOrgLeague], season);
+        if (sc) fdOrg = scoresBackfill(matches, sc, { season, zone, source: 'football-data.org' });
+      } catch { fdOrg = null; }
+    }
+  }
+  return { matches, backfill, fotmob, fdOrg };
 }
 
 /* 歐洲夏令時間的開球時間。openfootball 給當地鐘面時間但不帶時區,

@@ -30,6 +30,7 @@
  *   英冠德義法與歐冠盃賽不抓(沒有任何消費端,2026-09-16 數過),一場一個。
  *   npm run game:fetch -- --dry-run
  */
+import { fotmobFetch } from '../lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -135,7 +136,7 @@ async function get(url, headers = {}) {
   used++;
   await sleep(INTERVAL_MS);
   try {
-    const res = await fetch(url, { signal: AbortSignal.timeout(20000),
+    const res = await fotmobFetch(url, { signal: AbortSignal.timeout(20000),
       headers: { accept: 'application/json', 'user-agent': UA, ...headers } });
     const text = await res.text();
     if (!res.ok) return { error: `HTTP ${res.status}` };

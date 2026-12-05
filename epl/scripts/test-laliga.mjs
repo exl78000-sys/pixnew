@@ -672,7 +672,7 @@ check('摘要漏掉大部分數字 → 擋下',
 {
   const fx = JSON.parse(readFileSync(join(ROOT, 'web', 'data', 'leagues', 'es1', 'fixtures.json'), 'utf8'));
   const prov = fx.filter(f => f.scoreProvisional);
-  check('暫定賽果只出現在已完賽場次、來源標 fotmob', prov.every(f => f.played && f.fh != null && f.scoreSource === 'fotmob'), String(prov.length));
+  check('暫定賽果只出現在已完賽場次、來源標 fotmob 或 football-data.org', prov.every(f => f.played && f.fh != null && ['fotmob', 'football-data.org'].includes(f.scoreSource)), String(prov.length));
   const sp = join(ROOT, 'data', 'raw', 'fotmob-la-liga', 'scores.json');
   if (existsSync(sp)) {
     const sc = JSON.parse(readFileSync(sp, 'utf8'));

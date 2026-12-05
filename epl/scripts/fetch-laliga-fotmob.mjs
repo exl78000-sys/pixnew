@@ -14,6 +14,7 @@
  * 這支只**寫快取**,不產生前端產物;轉換在 `lib/adapters/fotmob-match.mjs`,
  * 發布與否由 `build-laliga` 那邊的 `buildProviderMatchReport` 決定(它自己還會再核對一次)。
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -53,7 +54,7 @@ async function getMatch(matchId) {
   used++;
   await sleep(400);
   try {
-    const res = await fetch(`${BASE}/api/data/matchDetails?matchId=${matchId}`, {
+    const res = await fotmobFetch(`${BASE}/api/data/matchDetails?matchId=${matchId}`, {
       signal: AbortSignal.timeout(20000),
       headers: { accept: 'application/json', referer: `${BASE}/`, 'user-agent': UA },
     });

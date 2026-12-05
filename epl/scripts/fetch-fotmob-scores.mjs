@@ -12,6 +12,7 @@
  *
  *   npm run scores:fetch -- --league=es1      # 六個聯賽都可(見下面的表);一次一個聯賽,一個請求
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -44,7 +45,7 @@ async function main() {
   const season = arg('season') ?? meta.currentSeason;
   const T = loadTeams(ROOT, { file: LG.teamFile });
   const url = `https://www.fotmob.com/api/data/leagues?id=${LG.id}&ccode3=${LG.ccode3}&season=${encodeURIComponent(fotmobSeason(season))}`;
-  const res = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { accept: 'application/json', 'user-agent': UA, referer: 'https://www.fotmob.com/' } });
+  const res = await fotmobFetch(url, { signal: AbortSignal.timeout(20000), headers: { accept: 'application/json', 'user-agent': UA, referer: 'https://www.fotmob.com/' } });
   if (!res.ok) { console.log(`✗ FotMob HTTP ${res.status},保留上一份`); return; }
   const j = await res.json();
   if (j?.error) { console.log(`✗ FotMob 回了 200 但帶 error:${String(j.error).slice(0, 80)}`); return; }

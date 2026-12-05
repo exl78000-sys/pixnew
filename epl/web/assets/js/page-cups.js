@@ -1,7 +1,7 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 import { followedAnywhere } from './follow.js?v=02130043';
-import { renderUclView } from './ucl-view.js?v=a1bbf2b3';
-import { renderIntlView } from './intl-view.js?v=11640ec7';
+import { renderUclView } from './ucl-view.js?v=3389a473';
+import { renderIntlView } from './intl-view.js?v=2b3364b2';
 
 const app = document.getElementById('app');
 
@@ -423,6 +423,8 @@ try {
     <h1>盃賽</h1>
     <div id="compIntro"></div>
   </div>
+  ${/* 資料來源停了(2026-12-05,FotMob 401):歐冠分頁不受影響(football-data.org),所以只在英格蘭盃賽與國家隊分頁畫 */''}
+  <div id="srcAlert"></div>
   ${C.tabs(COMPS.map(c => ({ key: c.key, html: `${C.compBadge(c.key)}${C.esc(c.zh)}` })), comp, { attr: 'data-comp', label: '盃賽', cls: 'seg-one' })}
   <div id="compBody"></div>
   <div id="compFoot"></div>`;
@@ -432,6 +434,9 @@ try {
   const compFoot = document.getElementById('compFoot');
   const renderComp = () => {
     const isIntl = comp === 'intl';
+    /* 英格蘭盃賽(list 裡的那些)才畫 cups.json 的警示;歐冠不走 FotMob,國家隊由 intl-view 自己畫 */
+    document.getElementById('srcAlert').innerHTML = list.some(c => c.key === comp)
+      ? (cups?.sourceAlerts ?? []).map(x => `<div class="note warn" style="margin-top:10px">${C.esc(x)}</div>`).join('') : '';
     compIntro.innerHTML = isIntl ? '' : cupIntro;
     compFoot.innerHTML = isIntl ? '' : C.foot(meta, { sources: cupSources });
     if (isIntl) {

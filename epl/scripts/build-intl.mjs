@@ -21,6 +21,7 @@
  *
  *   npm run intl:build        (也掛在 npm run build 裡,排在資產戳之前)
  */
+import { fotmobAlerts, NO_SUBSTITUTE } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起 401:畫面講明哪些東西停了
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { mkdir, writeFile, rename } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -384,6 +385,8 @@ async function main() {
   const flags = existsSync(flagsPath) ? JSON.parse(readFileSync(flagsPath, 'utf8')) : null;
   const out = assembleIntl({ mj, shootouts, mjMeta, params, table: loadIntlTeamTable(ROOT),
     raws: loadRaws(join(ROOT, 'data', 'raw', 'fotmob-intl')), builtAt: new Date().toISOString(), flags });
+  /* FotMob 401(2026-12-05):賽程與這一窗的賽果只有 FotMob 一個來源,畫面講明停在哪一天(各賽事快取裡最新的那一份) */
+  out.sourceAlerts = fotmobAlerts(null, '國家隊的賽程與最近的賽果', out.comps.map(c => c.retrievedAt).filter(Boolean).sort().at(-1) ?? null, NO_SUBSTITUTE);
 
   const h = out.model.holdout;
   console.log(`▶ 國家隊:martj42 ${mj.length} 場(到 ${out.model.ratingsAsOf})・驗收 ${h?.n} 場 改善 ${h?.gain} ± ${h?.se}(${h?.z} SE)→ ${out.model.passed ? '通過,給勝率' : '沒通過,整批不給勝率'}`);

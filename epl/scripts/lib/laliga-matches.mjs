@@ -17,5 +17,6 @@ export function laligaMatches(root, season, { codeOf, kickoffOf, fill = true, zo
     codeOf, kickoffOf, fill, zone,
     competition: COMPETITION, rawDir: RAW_DIR, fillDir: FILL_DIR, div: 'SP1',
     fotmobDir: 'fotmob-la-liga',   // 第三來源:FotMob 賽果(暫定,逐場核對),2026-09-04
+    fdOrgLeague: 'es1',            // 第四來源:football-data.org(FotMob 12-02 起 401),2026-12-05
   });
 }

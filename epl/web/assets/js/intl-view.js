@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e7326cd8';
+import * as C from './core.js?v=e16c2d1a';
 
 /* 國家隊 2026-11-07 併進「盃賽」那一頁的一個分頁(使用者:「國家隊 整合進杯賽」)。
    這支原本是 page-intl.js 整頁,現在是盃賽頁呼叫的 renderIntlView(host, { team }) —— 畫在 host 裡,
@@ -519,6 +519,7 @@ function render() {
   const h = D.model.holdout;
   const y = window.scrollY;
   intlApp.innerHTML = `
+  ${(D.sourceAlerts ?? []).map(x => `<div class="note warn" style="margin-bottom:10px">${C.esc(x)}</div>`).join('')}
   <div class="intl-head">
     <p class="small muted" style="margin:0 0 8px">${D.comps.filter(c => c.status === 'ok').length} 個賽事的賽程與賽果,加上本站自己算的國家隊 Elo 與勝率。
       勝率只給兩隊都踢過 ${D.model.minGames} 場以上的比賽,評分只從獨立來源的歷史賽果算。</p>

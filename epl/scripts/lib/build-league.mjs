@@ -28,6 +28,7 @@
  * 德甲與法甲的第 16 名打的是**跨聯賽**的附加賽(對德乙 / 法乙第 3 名),
  * 而義甲是後 3 名直接降級、沒有附加賽 —— 三句話對讀者的意義完全不同。
  */
+import { fotmobAlerts } from './fotmob-gate.mjs';   // FotMob 12-02 起 401:畫面講明哪些東西停了
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { playedPrematch, prematchKey } from './played-prematch.mjs';
 import { existsSync, readFileSync } from 'node:fs';
@@ -252,18 +253,18 @@ export async function buildLeague(L) {
        比分還是只能等 football-data.co.uk 的天級節奏(2026-09-16 補)。
        採用規矩跟英冠西甲同一份:FotMob 補的標暫定,兩邊都有的場次要逐場一致,
        對不上整份不採用而且記進 `scoreRefusals`(鐵則五)。 */
-    const { matches, backfill, fotmob } = leagueMatches(ROOT, season, {
+    const { matches, backfill, fotmob, fdOrg } = leagueMatches(ROOT, season, {
       codeOf, kickoffOf: berlinKickoff, zone: L.timezone,   // zone:FotMob 補的開球時間換成當地時間(不留 UTC 的 Z)
       competition: COMPETITION, rawDir: RAW_DIR, fillDir: FILL_DIR, div: DIV,
       fotmobDir: L.fotmobDir,
+      fdOrgLeague: L.key,   // 第四來源:football-data.org(FotMob 12-02 起 401),2026-12-05
       fill: hasFill(season),
     });
     const line = backfillLine(season, backfill);
     if (line) console.log(line);
-    const fmLine = fotmobBackfillLine(season, fotmob);
-    if (fmLine) console.log(fmLine);
+    for (const r of [fotmob, fdOrg]) { const l = fotmobBackfillLine(season, r); if (l) console.log(l); }
     if (backfill?.filled) backfills.push({ season, ...backfill });
-    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob]]) {
+    for (const [src, r] of [['football-data.co.uk', backfill], ['FotMob', fotmob], ['football-data.org', fdOrg]]) {
       if (r?.mismatches?.length) {
         scoreRefusals.push({ season, source: src, count: r.mismatches.length, sample: r.mismatches.slice(0, 5) });
       } else if (r?.duplicateKeys) {
@@ -924,6 +925,7 @@ export async function buildLeague(L) {
         : '這個聯賽目前只做到球隊與比賽這一層 —— 還沒有球員數據、xG、陣容與傷停。'
           + `${L.zh}是 Understat 有涵蓋的五大聯賽之一,所以球員層是「還沒接」,不是「拿不到」(`
           + '下方「目前資料界線」有細節)。'),
+    sourceAlerts: fotmobAlerts(L.fotmobDir, '賽後報告、逐場統計、背號與防守數據、教練、傷停與比賽夜的賽果'),
     boundaries: [
       /* **隊數與輪次一律從資料算。** 這一行原本寫死「18 隊 × 34 輪」(德甲的事實),
          義甲照抄就在畫面上印一個假數字 —— 義甲是 20 隊 38 輪。

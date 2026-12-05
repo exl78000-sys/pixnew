@@ -25,6 +25,7 @@
  *   npm run intl:fetch -- --force
  *   npm run intl:fetch -- --out=/tmp/fotmob-intl     # 探測用:寫到別的地方,不動倉庫
  */
+import { fotmobFetch } from './lib/fotmob-gate.mjs';   // FotMob 12-02 起回 401:被拒就不再敲門(lib/fotmob-gate.mjs)
 import { existsSync, readFileSync } from 'node:fs';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -68,7 +69,7 @@ export async function fetchIntl({ outDir = INTL_RAW_DIR, force = false, maxReque
     if (requests >= maxRequests) throw new Error(`已達本次 ${maxRequests} 個請求上限`);
     if (requests && gapMs) await sleep(gapMs);
     requests++;
-    const res = await fetch(url, { signal: AbortSignal.timeout(30000),
+    const res = await fotmobFetch(url, { signal: AbortSignal.timeout(30000),
       headers: { accept: 'application/json', 'user-agent': UA, referer: `${BASE}/` } });
     const text = await res.text();
     if (!res.ok) throw new Error(`HTTP ${res.status} ${text.slice(0, 100)}`);

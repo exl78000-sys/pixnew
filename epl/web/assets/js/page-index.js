@@ -1,8 +1,8 @@
-import * as C from './core.js?v=e7326cd8';
-import { mountFixtureList } from './fixture-list.js?v=e429e00d';
+import * as C from './core.js?v=e16c2d1a';
+import { mountFixtureList } from './fixture-list.js?v=cbb3b8b8';
 import { followedIn, bindFollowStars, followStar } from './follow.js?v=02130043';
-import { mountLiveBoard } from './live-board.js?v=e0912fd9';
-import { renderNewsView } from './news-view.js?v=a1de5123';
+import { mountLiveBoard } from './live-board.js?v=5099efe8';
+import { renderNewsView } from './news-view.js?v=efe446f1';
 
 const app = document.getElementById('app');
 
@@ -79,6 +79,9 @@ try {
       meta.live?.available ? C.stamp('即時比分', { iso: meta.live.fetchedAt, kind: 'live', note: '來源:' + meta.live.sourceLabel }) : null,
     ])}
   </div>
+
+  ${/* 資料來源停了(2026-12-05,FotMob 401):異常直接在畫面上、不收進摺疊(tidyPage 不收 .note.warn) */''}
+  ${(meta.sourceAlerts ?? []).map(x => `<div class="note warn" style="margin-top:10px">${C.esc(x)}</div>`).join('')}
 
   <div id="myTeams"></div>
 
