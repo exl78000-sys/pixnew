@@ -93685,6 +93685,24 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 24797,
+      "team": 6,
+      "min": 69,
+      "label": "69'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 135512,
+      "team": 6,
+      "min": 69,
+      "label": "69'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
@@ -93714,7 +93732,7 @@
      }
     ]
    },
-   "clock": "66'00"
+   "clock": "69'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -94150,16 +94168,16 @@
    "goals": [
     {
      "side": "A",
-     "person": 75264,
+     "person": 137549,
      "assist": null,
      "team": 41,
-     "min": 29,
-     "label": "29'00",
-     "phase": "1",
+     "min": 67,
+     "label": "67'00",
+     "phase": "2",
      "type": "G",
      "kind": "G",
      "hs": 0,
-     "as": 1
+     "as": 2
     }
    ],
    "timeline": {
@@ -94302,7 +94320,7 @@
      }
     ]
    },
-   "clock": "66'00"
+   "clock": "70'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94311,7 +94329,7 @@
    "final": false,
    "score": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "homeId": 9,
    "awayId": 8,
@@ -94740,16 +94758,16 @@
    "goals": [
     {
      "side": "H",
-     "person": 9576,
-     "assist": 12337,
-     "team": 9,
-     "min": 4,
-     "label": "04'00",
-     "phase": "1",
+     "person": 63851,
+     "assist": 32715,
+     "team": 8,
+     "min": 68,
+     "label": "68'00",
+     "phase": "2",
      "type": "G",
      "kind": "G",
      "hs": 1,
-     "as": 0
+     "as": 1
     }
    ],
    "timeline": {
@@ -94883,7 +94901,7 @@
      }
     ]
    },
-   "clock": "65'00"
+   "clock": "70'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -95680,5 +95698,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T16:26:03.508Z"
+ "fetchedAt": "2026-12-05T16:28:25.894Z"
 }
