@@ -93601,7 +93601,7 @@
      }
     ]
    },
-   "clock": "27'00"
+   "clock": "31'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -93610,7 +93610,7 @@
    "final": false,
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "homeId": 127,
    "awayId": 41,
@@ -94034,7 +94034,21 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "A",
+     "person": 75264,
+     "assist": null,
+     "team": 41,
+     "min": 29,
+     "label": "29'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 1
+    }
+   ],
    "timeline": {
     "cards": [
      {
@@ -94063,7 +94077,7 @@
      }
     ]
    },
-   "clock": "28'00"
+   "clock": "31'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94541,7 +94555,7 @@
      }
     ]
    },
-   "clock": "26'00"
+   "clock": "31'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -94941,5 +94955,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T15:29:20.013Z"
+ "fetchedAt": "2026-12-05T15:31:41.477Z"
 }
