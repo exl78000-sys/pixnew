@@ -7470,6 +7470,14 @@ async function checkUclDetails() {
           const next = (scj.matches ?? []).filter(m => !m.finished && !m.cancelled && m.utcTime && cnt.get(`${m.home}|${m.away}`) === 1
             && Date.parse(m.utcTime) > Date.parse(scj.fetchedAt ?? '')).sort((a, b) => a.utcTime.localeCompare(b.utcTime))[0];
           if (!next) continue;
+          /* 快取過期就只回報(2026-12-05):FotMob 從 12-02 起每個端點都回 401,賽程快取停在 12-01 —— 它的「下一場」(COV–IPS)
+             早就踢完了,站上別的來源知道,進場判斷看的是真正的下一場,這條就紅,部署連四天被擋、整站凍結。
+             這條守的是「快取說要開賽了,迴圈會進場」,前提是快取還新;快取的下一場已經在現在之前,那是上游抓不到的事,
+             不是本站算錯(「上游時差寫成 CI 紅線」那條坑)。 */
+          if (Date.parse(next.utcTime) + 10 * 60e3 < Date.now()) {
+            console.log(`  · ${lg}:FotMob 賽程快取過期(抓取於 ${scj.fetchedAt ?? '不明'},它的下一場 ${next.date} ${next.home}–${next.away} 已經過了),進場判斷這一條略過`);
+            continue;
+          }
           const w = liveWindow(Date.parse(next.utcTime) + 10 * 60e3, lg);
           ok(w.active === true, `${lg}:FotMob 賽程快取裡的下一場(${next.date} ${next.home}–${next.away})開賽 10 分鐘時,比賽夜迴圈會進場`, w.reason);
         }
