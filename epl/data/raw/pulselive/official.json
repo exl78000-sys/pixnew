@@ -92376,7 +92376,461 @@
     "retryCount": 0,
     "nextRetryAt": null
    }
+  },
+  "CHE|LIV": {
+   "fixtureId": 129056,
+   "kickoff": "2026-12-05T12:30:00.000Z",
+   "status": "L",
+   "final": false,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "homeId": 4,
+   "awayId": 10,
+   "home": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      4245
+     ],
+     [
+      140055,
+      125075,
+      51229,
+      70585
+     ],
+     [
+      99282,
+      112203
+     ],
+     [
+      21998,
+      49293,
+      23968
+     ],
+     [
+      3452
+     ]
+    ],
+    "xi": [
+     {
+      "id": 4245,
+      "playerId": null,
+      "name": "Emiliano Martínez",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 49293,
+      "playerId": null,
+      "name": "Cole Palmer",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 112203,
+      "playerId": null,
+      "name": "Moisés Caicedo",
+      "shirt": 25,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": true
+     },
+     {
+      "id": 125075,
+      "playerId": null,
+      "name": "Josh Acheampong",
+      "shirt": 34,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 23968,
+      "playerId": null,
+      "name": "Morgan Rogers",
+      "shirt": 17,
+      "pos": "M",
+      "posInfo": "Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 70585,
+      "playerId": null,
+      "name": "Pep Chavarría",
+      "shirt": 29,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 21998,
+      "playerId": null,
+      "name": "Pedro Neto",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 99282,
+      "playerId": null,
+      "name": "Roméo Lavia",
+      "shirt": 45,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 140055,
+      "playerId": null,
+      "name": "Marco Palestra",
+      "shirt": 2,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 51229,
+      "playerId": null,
+      "name": "Levi Colwill",
+      "shirt": 6,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 3452,
+      "playerId": null,
+      "name": "Danny Welbeck",
+      "shirt": 18,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 68827,
+      "playerId": null,
+      "name": "Malo Gusto",
+      "shirt": 27,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 3712,
+      "playerId": null,
+      "name": "Jordan Henderson",
+      "shirt": 14,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 121704,
+      "playerId": null,
+      "name": "Mike Penders",
+      "shirt": 39,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 68583,
+      "playerId": null,
+      "name": "Jamie Gittens",
+      "shirt": 11,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 129425,
+      "playerId": null,
+      "name": "Geovany Quenda",
+      "shirt": 23,
+      "pos": "M",
+      "posInfo": "Right Winger",
+      "captain": false
+     },
+     {
+      "id": 120417,
+      "playerId": null,
+      "name": "Valentín Barco",
+      "shirt": 4,
+      "pos": "M",
+      "posInfo": "Left/Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 108291,
+      "playerId": null,
+      "name": "Emmanuel Emegha",
+      "shirt": 22,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 66284,
+      "playerId": null,
+      "name": "Wesley Fofana",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 304474,
+      "playerId": null,
+      "name": "Estêvão",
+      "shirt": 41,
+      "pos": "F",
+      "posInfo": "Right Winger",
+      "captain": false
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      20559
+     ],
+     [
+      66133,
+      133104,
+      5140,
+      116665
+     ],
+     [
+      33231,
+      63633
+     ],
+     [
+      119386,
+      75382,
+      68840
+     ],
+     [
+      21737
+     ]
+    ],
+    "xi": [
+     {
+      "id": 20559,
+      "playerId": null,
+      "name": "Alisson Becker",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 66133,
+      "playerId": null,
+      "name": "Ronald Araujo",
+      "shirt": 33,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 63633,
+      "playerId": null,
+      "name": "Alexis Mac Allister",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 75382,
+      "playerId": null,
+      "name": "Florian Wirtz",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 116665,
+      "playerId": null,
+      "name": "Milos Kerkez",
+      "shirt": 6,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 68840,
+      "playerId": null,
+      "name": "Bradley Barcola",
+      "shirt": 29,
+      "pos": "M",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 21737,
+      "playerId": null,
+      "name": "Alexander Isak",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 5140,
+      "playerId": null,
+      "name": "Virgil van Dijk",
+      "shirt": 4,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": true
+     },
+     {
+      "id": 33231,
+      "playerId": null,
+      "name": "Dominik Szoboszlai",
+      "shirt": 8,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 133104,
+      "playerId": null,
+      "name": "Jérémy Jacquet",
+      "shirt": 5,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 119386,
+      "playerId": null,
+      "name": "Víctor Muñoz",
+      "shirt": 23,
+      "pos": "M",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 16006,
+      "playerId": null,
+      "name": "Kostas Tsimikas",
+      "shirt": 21,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 130665,
+      "playerId": null,
+      "name": "Trey Nyoni",
+      "shirt": 42,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 73893,
+      "playerId": null,
+      "name": "Luke Chambers",
+      "shirt": 44,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 15802,
+      "playerId": null,
+      "name": "Federico Chiesa",
+      "shirt": 14,
+      "pos": "F",
+      "posInfo": "Left/Centre/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 116496,
+      "playerId": null,
+      "name": "Giorgi Mamardashvili",
+      "shirt": 25,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 134796,
+      "playerId": null,
+      "name": "Rio Ngumoha",
+      "shirt": 73,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 129671,
+      "playerId": null,
+      "name": "Lewis Koumas",
+      "shirt": 67,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 10651,
+      "playerId": null,
+      "name": "Joe Gomez",
+      "shirt": 2,
+      "pos": "D",
+      "posInfo": "Left/Centre/Right Central Defender",
+      "captain": false
+     },
+     {
+      "id": 109138,
+      "playerId": null,
+      "name": "James McConnell",
+      "shirt": 53,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     }
+    ]
+   },
+   "goals": [],
+   "timeline": {
+    "cards": [],
+    "subs": [],
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
+   },
+   "clock": "03'00"
   }
  },
- "fetchedAt": "2026-12-05T06:34:15.127Z"
+ "fetchedAt": "2026-12-05T12:33:41.999Z"
 }
