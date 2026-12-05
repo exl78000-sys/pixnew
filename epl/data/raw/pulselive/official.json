@@ -93138,7 +93138,7 @@
   "AVL|CRY": {
    "fixtureId": 129053,
    "kickoff": "2026-12-05T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -93147,9 +93147,31 @@
    "homeId": 2,
    "awayId": 6,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      125556
+     ],
+     [
+      13344,
+      5066,
+      21529,
+      51223
+     ],
+     [
+      25447,
+      133679
+     ],
+     [
+      51423,
+      26408,
+      304175
+     ],
+     [
+      110526
+     ]
+    ],
     "xi": [
      {
       "id": 125556,
@@ -93165,7 +93187,7 @@
       "playerId": null,
       "name": "Taylor Harwood-Bellis",
       "shirt": 4,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Centre Central Defender",
       "captain": false
      },
@@ -93336,16 +93358,38 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      13988
+     ],
+     [
+      50842,
+      54893,
+      147312
+     ],
+     [
+      50909,
+      69595,
+      49759,
+      13491
+     ],
+     [
+      135512,
+      109117
+     ],
+     [
+      20874
+     ]
+    ],
     "xi": [
      {
       "id": 109117,
       "playerId": null,
       "name": "Yéremy Pino",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -93354,7 +93398,7 @@
       "playerId": null,
       "name": "Darío Osorio",
       "shirt": 24,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -93363,7 +93407,7 @@
       "playerId": null,
       "name": "Ben Chilwell",
       "shirt": 33,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -93435,7 +93479,7 @@
       "playerId": null,
       "name": "Óscar Mingueza",
       "shirt": 30,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Central Defender",
       "captain": false
      }
@@ -93528,14 +93572,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
    "kickoff": "2026-12-05T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -93544,9 +93601,31 @@
    "homeId": 127,
    "awayId": 41,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      134403
+     ],
+     [
+      3512,
+      51942,
+      120109,
+      74965
+     ],
+     [
+      42894,
+      74976
+     ],
+     [
+      134234,
+      21519,
+      14846
+     ],
+     [
+      33032
+     ]
+    ],
     "xi": [
      {
       "id": 33032,
@@ -93589,7 +93668,7 @@
       "playerId": null,
       "name": "Justin Kluivert",
       "shirt": 19,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -93598,7 +93677,7 @@
       "playerId": null,
       "name": "Rayan",
       "shirt": 37,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Centre/Right Striker",
       "captain": false
      },
@@ -93733,9 +93812,29 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "5-4-1",
+    "formationRaw": "5-4-1",
+    "rows": [
+     [
+      55642
+     ],
+     [
+      108919,
+      10424,
+      4394,
+      133314,
+      20081
+     ],
+     [
+      75264,
+      8885,
+      21385,
+      21455
+     ],
+     [
+      126447
+     ]
+    ],
     "xi": [
      {
       "id": 133314,
@@ -93760,7 +93859,7 @@
       "playerId": null,
       "name": "Sorba Thomas",
       "shirt": 7,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Winger",
       "captain": false
      },
@@ -93925,7 +94024,20 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
@@ -94724,5 +94836,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T14:58:37.784Z"
+ "fetchedAt": "2026-12-05T15:00:56.496Z"
 }
