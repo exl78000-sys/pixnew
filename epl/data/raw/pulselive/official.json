@@ -92867,6 +92867,12 @@
     "subs": [],
     "periods": [
      {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -92877,11 +92883,17 @@
       "min": 45,
       "label": "45+5'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+5'00"
+   "clock": "45'00"
   }
  },
- "fetchedAt": "2026-12-05T13:34:48.913Z"
+ "fetchedAt": "2026-12-05T13:37:09.696Z"
 }
