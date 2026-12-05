@@ -2107,6 +2107,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
        攔截的定義照 FotMob 的語意 ——「球是對方踢出來的,而我控到了」。 */
     intercepts: { home: 0, away: 0 }, passBy: { home: 0, away: 0 }, tacklesBy: { home: 0, away: 0 }, passOk: { home: 0, away: 0 },
     offsides: { home: 0, away: 0 },
+    pstats: new Map(),   // 逐人數據(見 PS)
     /* 射門的**離門距離分佈**:本站倉庫裡有 10,631 顆真實射門的座標(FotMob 逐場 shotmap),
        平均離門 16.4 m、禁區內 67%、每球 xG 0.1125。模擬要對得上的是這個分佈,
        不是只對「每球平均 xG」—— 只對平均值的話,一堆六公尺的射門配一個很小的係數也會「對上」,
@@ -2796,6 +2797,19 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
      **這個要由呼叫端明講,不可以在這裡自己讀 `ball.passTo`** —— 呼叫端在叫 giveTo 之前
      就把 passTo / passSide 清掉了(那是攔截統計那一段),所以在這裡讀永遠是 null。
      第一版就是這樣寫的,結果助攻整場 0 筆而**一個錯都不報**:對不上永遠是安靜的。 */
+  /* 逐人數據(2026-12-05,比賽日的球員評分與數據表):傳球(踢出 / 隊友控到)、搶斷、過人、攔截、關鍵傳球、解圍。
+     「傳球成功」與「攔截」記在全隊那兩個計數器 +1 的同一行(門將在禁區接到回傳不走 giveTo,記在 giveTo 會漏掉)。
+     **純計數、不呼叫 rng** —— 同一顆種子改動前後逐場事件一字不差(test-game 守)。
+     存在表裡而不是球員物件上:被換下的人會從場上名單移除,掛在物件上的數字會跟著消失。
+     引擎與畫面同步推進(畫面每一格只推到「現在」),所以畫面讀它不會提前洩露。 */
+  function PS(p) {
+    const k = `${p.side}|${p.code}`;
+    let r = st.pstats.get(k);
+    if (!r) { r = { pass: 0, passOk: 0, tkl: 0, won: 0, drb: 0, kp: 0, clr: 0, dist: 0 }; st.pstats.set(k, r); }
+    return r;
+  }
+  /* 射門的位置(射門圖用):離對方門線多遠(sx)與橫向位置(sy,0 = 一側邊線),跟進攻方向無關。純讀。 */
+  const shotAt = (p, goalX) => ({ sx: Math.round(Math.abs(goalX - p.x) * 10) / 10, sy: Math.round(p.y * 10) / 10 });
   function giveTo(p, from = null) {
     noteNearBall(p); noteAerial(p);
     if (st.crossLive) { if (p.side === st.crossLive.side && st.t <= st.crossLive.until) st.crossOk[p.side]++; st.crossLive = null; }   // 5r:傳中第一個碰到的是誰
@@ -2880,7 +2894,8 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
     /* 傳球的成敗要**逐球**判,不能事後用「誰控到」回推 —— 中間可能被捅了好幾次,
        那樣算出來的成功率會把一次爭搶算成好幾次失敗。 */
     // passer 是給助攻用的(階段 4b):只有真的傳球才記,解圍與射門一律清掉
-    if (why === 'pass') { st.passBy[from.side]++; ball.passSide = from.side; ball.passer = from; }
+    if (why === 'pass') { st.passBy[from.side]++; PS(from).pass++; ball.passSide = from.side; ball.passer = from; }
+    else if (why === 'clear') PS(from).clr++;
     else { ball.passSide = null; ball.passTo = null; ball.passer = null; }
   }
 
@@ -3057,8 +3072,9 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
            吃的是這條事件流,而它原本找的是 `e.situation` 與 `e.x` —— 這裡一個都沒有,
            於是「禁區內射門」「定位球射門」兩項**永遠是 0**,靠它們的兩則判讀從來沒有響過。
            `inBox` 由引擎給(不要讓下游拿 `dist` 自己劃一條線 —— 那就是本輪修掉的那個圓)。 */
+        if (p.assistBy) PS(p.assistBy).kp++;
         emit({ type: 'shot', side: p.side, player: p.code, name: p.name, xg,
-               dist: Math.round(dGoal * 10) / 10, sit, inBox: inBoxAt(p.x, p.y, goalX) });
+               dist: Math.round(dGoal * 10) / 10, sit, inBox: inBoxAt(p.x, p.y, goalX), ...shotAt(p, goalX) });
         closeChain('shot', p.x);
         st.shotBins[Math.min(6, Math.floor(dGoal / 5))]++; st.shotDsum += dGoal;
         noteShotLane(p, dGoal);
@@ -3850,11 +3866,11 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
             /* 攔截 = 球是**對方**踢出來的而我控到了。射門被撿走不算(那是撲救 / 解圍那一側的事)。 */
             if (ball.passSide) {
               if (ball.passSide === best.side) {
-                st.passOk[best.side]++;
+                st.passOk[best.side]++; if (ball.passer) PS(ball.passer).passOk++;
                 if ((ball.passDist ?? 0) >= LONG_BALL) st.longOk++;
                 if ((ball.passDist ?? 0) >= LONG_BALL_25) st.longOk25++;
               }
-              else { st.intercepts[best.side]++;
+              else { st.intercepts[best.side]++; PS(best).won++;
                 st.why ??= { defl: 0, near: 0, far: 0 };
                 if (ball.wasDeflected) st.why.defl++;
                 else if (ball.passTo && hypot(ball.passTo.x - ball.x, ball.passTo.y - ball.y) < 4) st.why.near++;
@@ -4106,6 +4122,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
     /* 換上場的人 `dist` 從 0 開始,所以 `vmax` 也要回到新鮮值 ——
        少這一行的話生力軍會繼承替補席上那個(沒跑過所以本來就是滿的)值,
        看起來對,但只要以後有「熱身也算跑動」之類的東西就會靜靜錯掉。 */
+    PS(out).dist = Math.round(out.dist);   // 下場的人跑了多遠,存起來(他離開場上名單之後就讀不到了)
     const now = { ...spare.p, side, slot: out.slot, role: out.role,
       x: out.x, y: out.y, vx: 0, vy: 0, dist: 0, vtop: 0, off: false, going: false, yellow: 0,
       fatigue: 1, vmax: spare.p.vmax0 ?? spare.p.vmax, injured: false };
@@ -4218,7 +4235,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
          **只計數,不發事件**:一場 14 次過人成功放進時間軸會把進球與牌淹掉,
          而「要不要顯示」是另一個決定(鐵則三:沒做的不放欄位)。錨守的是數字本身。 */
       by.beaten = BEATEN_T;
-      st.dribbles++; st.dribblesBy[on.side]++;
+      st.dribbles++; st.dribblesBy[on.side]++; PS(on).drb++;
       return;
     }
     /* 抄截:球被捅開變成**鬆球**,不是直接換人持球(理由見 `TACKLE_COOLDOWN` 那一段)。
@@ -4228,7 +4245,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
     ball.holder = null; ball.z = 0; ball.vz = 0;
     ball.x = on.x; ball.y = on.y;
     ball.vx = Math.cos(ang) * sp; ball.vy = Math.sin(ang) * sp; st.lastKick = 'tackle';
-    st.tackles++; st.tacklesBy[by.side]++;
+    st.tackles++; st.tacklesBy[by.side]++; PS(by).tkl++;
   }
 
   /* 這一次犯規給不給牌(2026-11-07 起含直接紅牌)。**只抽一個亂數**:
@@ -4255,7 +4272,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
      玩家要換替補門將上來就照一般換人(換上來的人接手被換下那個人的角色)。 */
   function sendOff(p) {
     const s = sideOf(p.side);
-    p.off = true; st.reds[p.side]++;
+    p.off = true; PS(p).dist = Math.round(p.dist); st.reds[p.side]++;
     if (s.gk === p) {
       const gx = s.att > 0 ? 0 : PITCH_W;
       const cand = s.players.filter(q => !q.off);
@@ -4322,7 +4339,7 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
     st.shotSit.Penalty = (st.shotSit.Penalty ?? 0) + 1;
     noteShotDist('Penalty', 11);
     st.xg[p.side] = Math.round((st.xg[p.side] + xg) * 1000) / 1000;
-    emit({ type: 'shot', side: p.side, player: p.code, name: p.name, xg, dist: Math.round(dGoal * 10) / 10, sit: 'Penalty', inBox: inBoxAt(p.x, p.y, goalX) });
+    emit({ type: 'shot', side: p.side, player: p.code, name: p.name, xg, dist: Math.round(dGoal * 10) / 10, sit: 'Penalty', inBox: inBoxAt(p.x, p.y, goalX), ...shotAt(p, goalX) });
     st.shotBins[Math.min(6, Math.floor(dGoal / 5))]++; st.shotDsum += dGoal;
     noteShotLane(p, dGoal);
     if (inBoxAt(p.x, p.y, goalX)) st.shotInBox++;
@@ -4437,7 +4454,8 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
     }
     noteShotDist(sit, dGoal);
     st.xg[p.side] = Math.round((st.xg[p.side] + xg) * 1000) / 1000;
-    emit({ type: 'shot', side: p.side, player: p.code, name: p.name, xg, dist: Math.round(dGoal * 10) / 10, sit, inBox: inBoxAt(p.x, p.y, goalX) });
+    if (p.assistBy) PS(p.assistBy).kp++;
+    emit({ type: 'shot', side: p.side, player: p.code, name: p.name, xg, dist: Math.round(dGoal * 10) / 10, sit, inBox: inBoxAt(p.x, p.y, goalX), ...shotAt(p, goalX) });
     st.shotBins[Math.min(6, Math.floor(dGoal / 5))]++; st.shotDsum += dGoal;
     noteShotLane(p, dGoal);
     noteShotBox(p, sit);                       // 階段 5h
@@ -4562,6 +4580,13 @@ export function createSim({ profile, home, away, seed = 1, setup = {}, pred = nu
       ball: { x: ball.x, y: ball.y, z: ball.z, vx: ball.vx, vy: ball.vy, holder: ball.holder?.code ?? null, holderSide: ball.holder?.side ?? null },
       players: all().map(p => ({ code: p.code, side: p.side, name: p.name, role: p.role, x: p.x, y: p.y, vx: p.vx, vy: p.vy, vmax: p.vmax, vmaxReal: p.vmaxReal, injured: !!p.injured })),
       score: [st.goals.home, st.goals.away], xg: { ...st.xg },
+      /* 逐人數據:鍵是「主客|球員碼」;跑動距離在場上的人讀即時的、下場的人讀離場那一刻存下來的 */
+      pstats: (() => {
+        const out = {};
+        for (const [k, r] of st.pstats) out[k] = { ...r };
+        for (const p of all()) { const k = `${p.side}|${p.code}`; out[k] = { ...(out[k] ?? { pass: 0, passOk: 0, tkl: 0, won: 0, drb: 0, kp: 0, clr: 0 }), dist: Math.round(p.dist) }; }
+        return out;
+      })(),
       diag: { willScore: st.willScore, crossedLine: st.crossedLine, lostShot: st.lostShot, lostGoal: st.lostGoal, ctlTooFast: st.ctlTooFast ?? 0 },
       poss: { ...st.possSec },
       counts: { outs: st.outs, tackles: st.tackles, passes: st.passes, loose: st.loose, shots: st.shots, onTarget: st.onTarget,

@@ -122,6 +122,7 @@
     "game:sim": "node scripts/game/check-sim.mjs",
     "game:home": "node scripts/game/check-home.mjs",
     "game:strength": "node scripts/game/check-strength.mjs",
+    "game:ratings": "node scripts/game/check-ratings.mjs",
     "game:statsbomb": "node scripts/game/fetch-statsbomb-shots.mjs",
     "probe:possession": "node scripts/probe-possession.mjs",
     "tune:xg": "node scripts/tune-xg.mjs",

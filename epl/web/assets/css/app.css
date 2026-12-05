@@ -1275,3 +1275,28 @@ html.sx-open { overflow: hidden; }
 .sx-nocrest { width: 22px; height: 22px; flex: none; }
 .sx-hint { padding: 14px 10px; line-height: 1.6; }
 @media (max-width: 520px) { .sx-overlay { padding: 8px; } .sx-panel { max-height: calc(100vh - 16px); } .sx-meta { max-width: 40%; } }
+
+/* 模擬遊玩:球員評分表與比賽分析圖(2026-12-05) */
+.gp-wrap { overflow-x: auto; margin-top: 6px; }
+.gp-table { border-collapse: collapse; width: 100%; font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gp-table th, .gp-table td { padding: 5px 6px; text-align: center; border-bottom: 1px solid var(--line-soft); }
+.gp-table th { color: var(--ink-3); font-weight: 600; font-size: 11.5px; }
+.gp-table .l { text-align: left; }
+.gp-table tr.gp-motm td { background: rgba(0, 255, 133, .07); }
+.rt-top { color: var(--accent); }
+.rt-good { color: var(--win); }
+.rt-bad { color: var(--loss); }
+.lu-meta { margin-left: 4px; font-size: 11px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.ga-svg { width: 100%; height: auto; display: block; margin-top: 6px; }
+.ga-svg .ga-grid { stroke: var(--line); stroke-width: .6; }
+.ga-svg .ga-ax { fill: var(--ink-3); font-size: 9px; }
+.ga-svg .ga-pitch { fill: #0f2a1c; stroke: rgba(255, 255, 255, .35); stroke-width: .3; }
+.ga-svg .ga-line { fill: none; stroke: rgba(255, 255, 255, .35); stroke-width: .3; }
+.ga-svg .ga-goal { stroke: #fff; stroke-width: .8; }
+.ga-svg .ga-dot { fill: rgba(255, 255, 255, .5); }
+.ga-svg .ga-num { fill: #0b0710; font-size: 2.6px; font-weight: 700; pointer-events: none; }
+.ga-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.ga-key { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; }
+.ga-key i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+/* 場上球員的按鈕是綠底(.btn.on):評分與跑動跟著按鈕的字色,不用評分的顏色 —— 綠字、灰字在綠底上看不見 */
+.btn.on .lu-meta, .btn.on .lu-meta b { color: inherit; opacity: .8; }

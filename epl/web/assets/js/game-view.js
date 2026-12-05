@@ -1,8 +1,10 @@
 import * as C from './core.js?v=e7326cd8';
 import { blendPair, inPlaySim, seededRng } from './predict-core.js?v=4403ca81';
 import { mountPitch } from './game-pitch.js?v=cea8f765';
-import { createLiveMatch, defaultSetup, LIVE_SPEEDS, engineTacticLevels, MENT_STEP, INJURY_SLOW } from './game-live.js?v=9247e28a';
+import { createLiveMatch, defaultSetup, LIVE_SPEEDS, engineTacticLevels, MENT_STEP, INJURY_SLOW } from './game-live.js?v=661ea70f';
 import { tally, diagnose, recap, chainBrief } from './game-diag.js?v=6e21cde7';
+import { matchRatings, MIN_MINUTES } from './game-rating.js?v=7055bb02';
+import { xgTimelineSvg, shotMapSvg, shapeSvg, createShapeAcc, visibleColor } from './game-analysis.js?v=82d4c719';
 
 /* 模擬遊玩(2026-09-03,取代對戰模擬)。FM24 2D classic 的配置:記分板、球場、右側四個分頁
    (比賽統計 / 事件流 / 陣容與換人 / 戰術)、下方勝率條 + 動能條 + 文字播報。
@@ -92,6 +94,8 @@ export async function renderGame(app) {
     const squadOf = side => new Map(profile.teams[state[side]].squad.map(p => [p.code, p]));
 
     let match = null, pitch = null, paused = false, tab = 'stats';
+    /* 評分要知道每個人的角色、分析圖要每個人的平均站位:都在畫面推進引擎的同一個地方取樣(見 sampleNow) */
+    let roles = {}, shape = createShapeAcc();
     let running = false, raf = 0, lastTs = 0;
     /* 顯示狀態:引擎推進出來的事件照順序套進這裡(見檔頭) */
     let disp = null;
@@ -271,6 +275,7 @@ export async function renderGame(app) {
       match = createLiveMatch({ profile, home: state.home, away: state.away, pred: p, seed: state.seed, neutral: state.neutral, injuries: state.injuries,
         setup: { home: { ...setupOf('home') }, away: { ...setupOf('away') } } });
       disp = freshDisp();
+      roles = {}; shape = createShapeAcc();
       subPick = { home: null, away: null }; subMsg = { home: '', away: '' };
       if (tab === 'recap') tab = 'stats';
       paused = false; running = true;
@@ -364,7 +369,9 @@ export async function renderGame(app) {
       const real = lastTs ? Math.min(0.5, (now - lastTs) / 1000) : 0;
       lastTs = now;
       if (!paused && !disp.finished) {
-        const evs = match.advance(real * (LIVE_SPEEDS[state.speed]?.mult ?? 8), { stopAtBreak: true });
+        const dtSim = real * (LIVE_SPEEDS[state.speed]?.mult ?? 8);
+        const evs = match.advance(dtSim, { stopAtBreak: true });
+        sampleNow(dtSim);
         for (const e of evs) applyEvent(e);
         /* 中場休息自動暫停,打開陣容分頁:這時換的人不佔比賽中的三次換人機會(規則見 game-sim 的 MAX_SUB_WINDOWS)。
            引擎在上半場結束那一格就停(stopAtBreak),所以停下來的那一刻真的還在中場。 */
@@ -384,6 +391,18 @@ export async function renderGame(app) {
       }
       pitch.draw(match.pitch());
     }
+    /* 推完一段就取樣一次:角色(評分用)與站位(平均站位圖用,權重 = 這一段推了幾秒)。
+       正常播放與「跳到結果」走同一支,兩條路算出來的平均站位才是同一個東西。 */
+    function sampleNow(sec) {
+      const ps = match?.pitch();
+      if (!ps) return;
+      for (const p of ps.players) roles[`${p.side}|${p.code}`] = p.role;
+      shape.sample(ps, sec);
+    }
+    function ratingsNow() {
+      if (!match || !disp) return { players: {}, motm: null };
+      return matchRatings({ events: disp.events, pstats: match.pitch().pstats ?? {}, roles });
+    }
     function finish() {
       running = false;
       if (disp) { disp.finished = true; tab = 'recap'; renderTabs(); }
@@ -397,6 +416,7 @@ export async function renderGame(app) {
       running = false;                     // 先關:這段是同步的,而 applyEvent 看它決定要不要畫事件提示
       while (!match.state().finished && guard++ < 20000) {
         for (const e of match.advance(0.5)) applyEvent(e);
+        sampleNow(0.5);
       }
       paused = false;
       disp.finished = true;
@@ -528,7 +548,7 @@ export async function renderGame(app) {
        掛一個點了沒東西的按鈕比不掛更糟。反過來,完場時 finish() / skipToEnd() 會自己切過去,
        不靠讀者去找(「東西在但沒有按鈕」那條坑的反面)。 */
     function panelTabs() {
-      const base = [['stats', '比賽統計'], ['events', '事件流'], ['lineup', '陣容與換人'], ['tactics', '戰術']];
+      const base = [['stats', '比賽統計'], ['players', '球員'], ['analysis', '分析'], ['events', '事件流'], ['lineup', '陣容與換人'], ['tactics', '戰術']];
       return disp?.finished ? [...base, ['recap', '賽後解讀']] : base;
     }
     /* 分頁列要**重畫**,不能只在開賽時寫一次 —— 完場才長出來的那一頁不重畫就沒有按鈕。
@@ -542,7 +562,7 @@ export async function renderGame(app) {
     function renderPanel() {
       const host = document.getElementById('gPanel');
       if (!host || !match || !disp) return;
-      const html = tab === 'stats' ? statsHtml() : tab === 'events' ? eventsHtml() : tab === 'lineup' ? lineupHtml()
+      const html = tab === 'stats' ? statsHtml() : tab === 'players' ? playersHtml() : tab === 'analysis' ? analysisHtml() : tab === 'events' ? eventsHtml() : tab === 'lineup' ? lineupHtml()
         : tab === 'recap' ? recapHtml() : tacticsHtml();
       /* frame() 每 250 毫秒叫一次這裡。內容沒變就**不重寫** —— 重寫的話按鈕每 250 毫秒換一顆新的,
          滑鼠按下與放開落在不同的兩顆上就不算一次點擊(2026-11-07 換人那一輪在中場暫停時實際點不到)。 */
@@ -550,6 +570,62 @@ export async function renderGame(app) {
       host.innerHTML = html; host.__html = html; host.dataset.tab = tab;
       if (tab === 'lineup') bindSubs();
       if (tab === 'tactics') bindTactics();
+    }
+    /* 球員分頁(2026-12-05):每個人的評分與數據。評分是**遊戲規則**(game-rating.js),不是本站的真實球員評分。 */
+    const ROLE_ORDER = { GK: 0, DEF: 1, MID: 2, FWD: 3 };
+    const ROLE_ZH = { GK: '門將', DEF: '後衛', MID: '中場', FWD: '前鋒' };
+    const ratingCls = r => (r == null ? 'dim' : r >= 8 ? 'rt-top' : r >= 7 ? 'rt-good' : r < 6 ? 'rt-bad' : '');
+    const km = m => (m ? (m / 1000).toFixed(1) : '0.0');
+    const rt = r => (r == null ? '—' : r.toFixed(1));   // 7 要印成 7.0,一欄才對得齊
+    function playersHtml() {
+      const R = ratingsNow();
+      const side = sd => {
+        const sq = squadOf(sd);
+        const rows = Object.entries(R.players).filter(([, p]) => p.side === sd)
+          .sort(([, a], [, b]) => (ROLE_ORDER[a.role] ?? 9) - (ROLE_ORDER[b.role] ?? 9) || b.mins - a.mins);
+        const rated = rows.map(([, p]) => p.rating).filter(r => r != null);
+        const avg = rated.length ? (rated.reduce((t, r) => t + r, 0) / rated.length).toFixed(1) : '—';
+        const pct = (a, b) => (b ? `${a}/${b}` : '0');
+        return `<div class="card" style="margin-bottom:8px"><div class="spread"><h3 style="margin:0">${C.esc(nameOf(state[sd]))}</h3><span class="tiny dim">全隊平均評分 <b>${avg}</b></span></div>
+          <div class="gp-wrap"><table class="gp-table"><thead><tr><th>#</th><th class="l">球員</th><th>位置</th><th>分鐘</th><th>評分</th><th>進球</th><th>助攻</th><th>射門(正)</th><th>傳球(成功/踢出)</th><th>關鍵傳球</th><th>搶斷</th><th>攔截</th><th>過人</th><th>撲救</th><th>跑動 km</th></tr></thead><tbody>
+          ${rows.map(([k, p]) => { const q = sq.get(p.code); const star = disp.finished && R.motm === k;
+            return `<tr${star ? ' class="gp-motm"' : ''}><td class="dim">${q?.shirt ?? '–'}</td><td class="l">${C.esc(q?.name ?? p.code)}${star ? ' <span class="pill accent tiny">全場最佳</span>' : ''}</td>
+              <td class="dim">${ROLE_ZH[p.role] ?? p.role}</td><td>${Math.round(p.mins)}</td><td><b class="${ratingCls(p.rating)}">${rt(p.rating)}</b></td>
+              <td>${p.goals || ''}</td><td>${p.assists || ''}</td><td>${p.shots ? `${p.shots}(${p.onT})` : ''}</td><td>${pct(p.passOk, p.pass)}</td><td>${p.kp || ''}</td>
+              <td>${p.tkl || ''}</td><td>${p.won || ''}</td><td>${p.drb || ''}</td><td>${p.saves || ''}</td><td>${km(p.dist)}</td></tr>`; }).join('')}
+          </tbody></table></div></div>`;
+      };
+      const m = R.motm && disp.finished ? R.players[R.motm] : null;
+      return `${m ? `<div class="note" data-no-tidy><b>全場最佳</b>:${C.esc(playerName(m.side, m.code))}(${C.esc(nameOf(state[m.side]))})・評分 <b>${rt(m.rating)}</b></div>` : ''}${side('home')}${side('away')}
+        <details class="game-help"><summary>評分怎麼算</summary><div class="tiny dim" style="margin-top:6px"><b>這是遊戲的評分規則,不是本站的真實球員評分。</b>
+          從 6.8 起算:進球、助攻、射正、關鍵傳球、搶斷、攔截、過人、解圍、封阻加分,傳球失誤、射偏、犯規、黃紅牌扣分;
+          門將看撲救、失球與零封,後衛看失球與零封;贏球全隊加一點、輸球扣一點。
+          傳球、搶斷、攔截、過人、解圍、關鍵傳球與射門<b>跟同位置比</b>(比同位置每 90 分鐘的平均多幾次才加分)——
+          這個引擎的分工跟真實不同(前鋒傳得比後衛多很多),照絕對次數給分的話前鋒會平白高一截。
+          上場不到 ${MIN_MINUTES} 分鐘不給分。權重在 40 場模擬上調、另外 120 場驗收:全體平均約 6.8、各位置平均差距在 0.4 以內、全場最佳約 8 分。
+          數字全部是<b>已經演過的</b>:引擎跟畫面同步推進,不會提前算到未來。「攔截」是球從對方腳下出來而他控到;「跑動」是引擎算的距離。</div></details>`;
+    }
+    /* 分析分頁(2026-12-05):xG 走勢、射門圖、平均站位。圖由 game-analysis.js 畫(純函式,測得到)。 */
+    function analysisHtml() {
+      const kit = pitch?.colors?.() ?? {};
+      const colors = { home: visibleColor(kit.home, '#00ff85'), away: visibleColor(kit.away, '#04f5ff') };
+      const names = { home: nameOf(state.home), away: nameOf(state.away) };
+      const xg = sd => statsOf(sd).xg.toFixed(2);
+      const legend = sd => `<span class="ga-key"><i style="background:${colors[sd]}"></i>${C.esc(names[sd])} <b>${xg(sd)}</b></span>`;
+      const shots = sd => shotMapSvg(disp.events, sd, { color: colors[sd], name: names[sd] });
+      const H = shots('home'), A = shots('away');
+      const pos = shape.positions();
+      const shapeOf = sd => shapeSvg(pos, sd, { color: colors[sd], shirtOf: c => squadOf(sd).get(c)?.shirt ?? String(playerName(sd, c) ?? '').slice(0, 1), nameOf: c => playerName(sd, c) });
+      return `<div class="card" style="margin-bottom:8px"><div class="spread"><h3 style="margin:0">xG 走勢</h3><span class="tiny">${legend('home')} ${legend('away')}</span></div>
+          ${xgTimelineSvg(disp.events, { colors, names })}<div class="tiny dim">累計 xG,圓點是進球。</div></div>
+        <div class="card" style="margin-bottom:8px"><h3 style="margin:0 0 6px">射門圖</h3><div class="ga-two">
+          <div><div class="tiny">${C.esc(names.home)}・${H.n} 腳・進 ${H.goals}・xG ${H.xg.toFixed(2)}</div>${H.svg}</div>
+          <div><div class="tiny">${C.esc(names.away)}・${A.n} 腳・進 ${A.goals}・xG ${A.xg.toFixed(2)}</div>${A.svg}</div></div>
+          <div class="tiny dim">球門在上;圓越大 xG 越高,實心是進球。離門 40 公尺以外的貼在下緣。</div></div>
+        <div class="card" style="margin-bottom:8px"><h3 style="margin:0 0 6px">平均站位</h3><div class="ga-two">
+          <div><div class="tiny">${C.esc(names.home)}(往右進攻)</div>${shapeOf('home')}</div>
+          <div><div class="tiny">${C.esc(names.away)}(往右進攻)</div>${shapeOf('away')}</div></div>
+          <div class="tiny dim">這一場到目前為止每個人的平均位置(有球、沒球都算),上場不到 10 分鐘的不畫;兩隊都畫成往右進攻,下半場換邊已經翻過來。</div></div>`;
     }
     function statsHtml() {
       const H = statsOf('home'), A = statsOf('away');
@@ -602,7 +678,10 @@ export async function renderGame(app) {
       /* 「你調過的指令」那一區在連續引擎裡還沒有對應的紀錄(setTactics 不留歷史),
          所以先不畫 —— 畫一個永遠空的區塊比不畫更糟。 */
       const tac = '';
-      return `<div style="display:grid;gap:8px">${paras.map(x => `<div>${C.esc(x.text)}</div>`).join('')}</div>${list}${tac}
+      const R = ratingsNow(), mo = R.motm ? R.players[R.motm] : null;
+      const motm = mo ? `<div class="note" data-no-tidy style="margin-bottom:8px"><b>全場最佳</b>:${C.esc(playerName(mo.side, mo.code))}(${C.esc(byName(mo.side))})・評分 ${rt(mo.rating)}${
+        mo.goals ? `・進 ${mo.goals} 球` : ''}${mo.assists ? `・助攻 ${mo.assists}` : ''}${mo.saves ? `・撲救 ${mo.saves}` : ''}<span class="tiny dim">(遊戲評分,完整表在「球員」分頁)</span></div>` : '';
+      return `${motm}<div style="display:grid;gap:8px">${paras.map(x => `<div>${C.esc(x.text)}</div>`).join('')}</div>${list}${tac}
         <div class="tiny dim" style="margin-top:8px">這是<b>這一場模擬</b>的讀法,不是本站對真實比賽的賽後報告 ——
         數字全部來自這一場演過的 ${match.chains().length} 次進攻,判讀的門檻是兩隊互比或這一場的絕對次數,沒有拿聯賽平均當尺。
         單場的樣本很小:同一組先發換一個亂數種子,結論可能就不一樣。</div>`;
@@ -615,7 +694,11 @@ export async function renderGame(app) {
     let subPick = { home: null, away: null };
     /* 換人按鈕回的那一句(引擎的 reason)。存在狀態裡、畫進 html —— 直接寫進 DOM 的話,下一次內容一變就被洗掉 */
     let subMsg = { home: '', away: '' };
+    /* 場上的人帶評分與跑動(2026-12-05):換人時一眼看出誰踢得差、誰跑最多 —— 引擎的體能只差幾個百分點,
+       印成「體能 %」永遠停在九十幾,沒有資訊;跑動距離是引擎真的算的那一個數字。 */
+    const lineupBadge = (r, ps) => ` <span class="lu-meta"><b class="${ratingCls(r?.rating)}">${rt(r?.rating)}</b> ${km(ps?.dist)}km</span>`;
     function lineupHtml() {
+      const R = ratingsNow(), PS = match?.pitch()?.pstats ?? {};
       const side = sd => {
         const L = disp.lineup[sd], sq = squadOf(sd);
         /* 換人規則的現況由引擎給(subStatus),畫面不自己數 —— 自己數的話排隊中的那幾個就對不上 */
@@ -629,7 +712,7 @@ export async function renderGame(app) {
           const p = sq.get(c); const y = L.yellows.get(c);
           const picked = pk[where] === c;
           const cand = where === 'bench' && pk.on && !full;
-          return `<button class="btn tiny${where === 'on' ? ' on' : ''}${picked ? ' primary' : ''}${cand ? ' sub-cand' : ''}" data-sub-side="${sd}" data-sub-code="${c}" data-sub-where="${where}"${full ? ' disabled' : ''}>${p?.shirt ?? '–'} ${C.esc(p?.name ?? c)} <span class="dim">${L.gk === c ? '代守門' : (p?.role ?? p?.pos ?? '')}</span>${y ? ' 🟨' : ''}${L.injured.has(c) ? ' 🩹' : ''}</button>`;
+          return `<button class="btn tiny${where === 'on' ? ' on' : ''}${picked ? ' primary' : ''}${cand ? ' sub-cand' : ''}" data-sub-side="${sd}" data-sub-code="${c}" data-sub-where="${where}"${full ? ' disabled' : ''}>${p?.shirt ?? '–'} ${C.esc(p?.name ?? c)} <span class="dim">${L.gk === c ? '代守門' : (p?.role ?? p?.pos ?? '')}</span>${y ? ' 🟨' : ''}${L.injured.has(c) ? ' 🩹' : ''}${where === 'on' ? lineupBadge(R.players[`${sd}|${c}`], PS[`${sd}|${c}`]) : ''}</button>`;
         };
         /* 名額與機會用圓點講(實心 = 用掉、半實心 = 排隊中);數字照樣寫在旁邊,不靠顏色 */
         const dots = (used, queued, max) => Array.from({ length: max }, (_, i) =>

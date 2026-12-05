@@ -2904,3 +2904,104 @@ console.log('\n▶ 模擬遊玩:賽後判讀');
     }
   }
 }
+
+console.log('\n▶ 模擬遊玩:比賽日的球員評分、逐人數據與分析圖(2026-12-05)');
+{
+  /* 只守**不會漂**的規則:逐人計數加總 = 全隊計數、計數不碰亂數、評分加減分的方向、分鐘、撲救記給誰、全場最佳、
+     分析圖的配對與翻面。會漂的校準數字(全體平均、各位置差距)由 `npm run game:ratings` 印,不在這裡擋。 */
+  const JS = join(ROOT, 'web', 'assets', 'js');
+  const SM = await import(pathToFileURL(join(JS, 'game-sim.js')));
+  const GR = await import(pathToFileURL(join(JS, 'game-rating.js')));
+  const GA = await import(pathToFileURL(join(JS, 'game-analysis.js')));
+  const profile = read(join(ROOT, 'web', 'data', 'game', 'pl.json'));
+  const sim = SM.createSim({ profile, home: 'ARS', away: 'LIV', seed: 1, pred: { xgHome: 1.99, xgAway: 0.70 } });
+  const roles = {}, shape = GA.createShapeAcc();
+  while (!sim.state().over) {
+    sim.advance(10);
+    const st = sim.state();
+    for (const p of st.players) roles[`${p.side}|${p.code}`] = p.role;
+    shape.sample(st, 10);
+  }
+  const st = sim.state(), ev = sim.events(), c = st.counts;
+  const ps = Object.entries(st.pstats);
+  const sum = (sd, k) => ps.filter(([key]) => key.startsWith(`${sd}|`)).reduce((t, [, v]) => t + (v[k] ?? 0), 0);
+  check('逐人計數加總 = 全隊計數(傳球、傳球成功、搶斷、攔截、過人,兩隊)',
+    ['home', 'away'].every(sd => sum(sd, 'pass') === c.passBy[sd] && sum(sd, 'passOk') === c.passOk[sd] && sum(sd, 'tkl') === c.tacklesBy[sd]
+      && sum(sd, 'won') === c.intercepts[sd] && sum(sd, 'drb') === c.dribblesBy[sd]),
+    ['home', 'away'].map(sd => `${sd} 傳 ${sum(sd, 'pass')}/${c.passBy[sd]}・成功 ${sum(sd, 'passOk')}/${c.passOk[sd]}`).join('、'));
+  /* 計數不碰亂數:PS(...) 只准出現在定義、`.欄位++` 與存跑動距離;引擎的行為不准讀 st.pstats(那會讓「同一顆種子同一場」靜靜改掉) */
+  const simSrc = readFileSync(join(JS, 'game-sim.js'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
+  const psUses = [...simSrc.matchAll(/PS\(([^)]*)\)([^;\n]{0,24})/g)].map(m => m[0]);
+  const badPS = psUses.filter(u => !/^PS\(p\) \{$|^PS\([\w.]+\)\.\w+\+\+|^PS\([\w.]+\)\.dist = Math\.round\(/.test(u.trim()));
+  const psBody = simSrc.slice(simSrc.indexOf('function PS(p) {'), simSrc.indexOf('function giveTo('));
+  const readsPstats = [...simSrc.matchAll(/st\.pstats/g)].length;
+  check('逐人計數是純計數:只有 ++ 與存跑動,PS 不呼叫 rng,st.pstats 只在 PS 與對外輸出裡出現',
+    !badPS.length && psUses.length >= 8 && !/rng\(/.test(psBody) && readsPstats === 3, `${psUses.length} 處・不合規 ${badPS.slice(0, 2).join(' | ') || 0}・st.pstats ${readsPstats} 次`);
+  const shots = ev.filter(e => e.type === 'shot');
+  check('每一腳射門都帶位置(sx 離門線、sy 橫向),都在球場裡', shots.length > 0 && shots.every(e => e.sx >= 0 && e.sx <= 105 && e.sy >= 0 && e.sy <= 68), `${shots.length} 腳`);
+  const starters = st.players.length;
+  check('場上的每個人都在逐人數據裡(含跑動距離)', st.players.every(p => st.pstats[`${p.side}|${p.code}`]?.dist > 0), `${starters} 人`);
+
+  /* 評分:真的一場 */
+  const R = GR.matchRatings({ events: ev, pstats: st.pstats, roles });
+  const vals = Object.values(R.players);
+  check('評分夾在 3~10、上場不到 10 分鐘的沒有分', vals.every(p => (p.mins < GR.MIN_MINUTES ? p.rating === null : p.rating >= 3 && p.rating <= 10)), `${vals.length} 人`);
+  const best = Math.max(...vals.filter(p => p.rating != null).map(p => p.rating));
+  check('全場最佳就是評分最高的那一位', R.motm && R.players[R.motm].rating === best, `${R.motm} ${best}`);
+  check('評分表的進球數 = 事件流的進球數', vals.reduce((t, p) => t + p.goals, 0) === ev.filter(e => e.type === 'goal').length);
+
+  /* 評分:捏的一場(規則的方向) */
+  const base = GR.W.base;
+  const N = GR.NORM;
+  const mk = (role, mins = 90) => Object.fromEntries(Object.entries(N[role]).filter(([k]) => !['onT', 'offT', 'passFail'].includes(k)).map(([k, v]) => [k, v * mins / 90]));
+  const normPs = { ...mk('MID'), pass: N.MID.passOk + N.MID.passFail };
+  const evs0 = [{ type: 'full', min: 90, extra: 0, side: null }];
+  const roles0 = { 'home|m': 'MID', 'home|g': 'GK', 'away|g2': 'GK', 'away|f': 'FWD', 'home|s': 'MID' };
+  const ps0 = { 'home|m': normPs, 'home|g': mk('GK'), 'away|g2': mk('GK'), 'away|f': mk('FWD') };
+  const r0 = GR.matchRatings({ events: evs0, pstats: ps0, roles: roles0 });
+  check('跟同位置平均一模一樣、什麼事都沒發生的中場 = 基準分(0:0 和局)', Math.abs(r0.players['home|m'].rating - base) < 0.051, `${r0.players['home|m'].rating} vs ${base}`);
+  check('零封踢滿的門將加零封分', Math.abs(r0.players['home|g'].rating - (base + GR.W.cleanSheet.GK)) < 0.051, `${r0.players['home|g'].rating}`);
+  const evs1 = [{ type: 'shot', side: 'away', player: 'f', min: 30, t: 1800 }, { type: 'save', side: 'away', by: 'f', min: 30, t: 1801 },
+    { type: 'shot', side: 'away', player: 'f', min: 60, t: 3600 }, { type: 'goal', side: 'away', by: 'f', min: 60, t: 3601, sit: 'RegularPlay' },
+    { type: 'sub', side: 'home', off: 'm', on: 's', min: 85, t: 5100 }, ...evs0];
+  const r1 = GR.matchRatings({ events: evs1, pstats: ps0, roles: roles0 });
+  check('撲救記給那一刻在場上的門將、失球記給在場上的人', r1.players['home|g'].saves === 1 && r1.players['home|g'].conceded === 1 && r1.players['home|m'].conceded === 1);
+  check('進球的人分數比同一場沒進球時高、輸球那一隊的門將沒有零封分',
+    r1.players['away|f'].rating > r0.players['away|f'].rating && r1.players['home|g'].rating < r0.players['home|g'].rating);
+  check('換人:換下的人分鐘到換人那一刻、換上的人 5 分鐘不給分', r1.players['home|m'].mins === 85 && r1.players['home|s'].mins === 5 && r1.players['home|s'].rating === null);
+  const evs2 = [...Array(12)].flatMap((_, i) => [{ type: 'shot', side: 'away', player: 'f', min: i + 1, t: i }, { type: 'goal', side: 'away', by: 'f', min: i + 1, t: i, sit: 'RegularPlay' }]).concat(evs0);
+  check('評分上限 10(一個人進十二球也是 10)', GR.matchRatings({ events: evs2, pstats: ps0, roles: roles0 }).players['away|f'].rating === 10);
+  const evs3 = [{ type: 'card', side: 'home', player: 'm', card: 'red', min: 20, t: 1200 }, ...evs0];
+  check('紅牌下場的人分鐘停在那一刻、扣紅牌分', GR.matchRatings({ events: evs3, pstats: ps0, roles: roles0 }).players['home|m'].mins === 20);
+
+  /* 分析圖 */
+  const sr = GA.shotsWithResult([{ type: 'shot', side: 'home', player: 'a', xg: 0.1 }, { type: 'shot', side: 'home', player: 'b', xg: 0.3 },
+    { type: 'goal', side: 'home', by: 'a' }, { type: 'shot', side: 'away', player: 'a', xg: 0.2 }]);
+  check('進球配給同一隊、同一個射手最近的那一腳(不是最後一腳)', sr[0].goal && !sr[1].goal && !sr[2].goal);
+  const realShots = GA.shotsWithResult(ev);
+  check('真的一場:射門圖標的進球數 = 事件流的進球數(這一場沒有烏龍球)', realShots.filter(s => s.goal).length === ev.filter(e => e.type === 'goal').length);
+  const svg = GA.xgTimelineSvg(ev, { colors: { home: '#fff', away: '#0ff' }, names: { home: 'H', away: 'A' } });
+  check('xG 走勢的終點 = 兩隊的 xG(跟統計面板同一個加總)',
+    svg.includes(`H ${shots.filter(e => e.side === 'home').reduce((t, e) => t + e.xg, 0).toFixed(2)}`) && svg.includes(`A ${shots.filter(e => e.side === 'away').reduce((t, e) => t + e.xg, 0).toFixed(2)}`));
+  const acc = GA.createShapeAcc();
+  /* 上半場主隊往右攻(門將在左):主隊 p 在 (60, 20)、客隊 q 在 (45, 48)(客隊往左攻,翻過來也是 (60, 20))。
+     下半場換邊,同一個相對位置寫成 x、y 都鏡射過的座標 —— 翻回來兩個半場要一模一樣 */
+  const mkSt = (half, gx, p, q) => ({ half, players: [{ side: 'home', code: 'g', role: 'GK', x: gx, y: 34 }, { side: 'home', code: 'p', role: 'MID', x: p[0], y: p[1] }, { side: 'away', code: 'q', role: 'MID', x: q[0], y: q[1] }] });
+  acc.sample(mkSt(1, 5, [60, 20], [45, 48]), 1); acc.sample(mkSt(2, 100, [45, 48], [60, 20]), 1);
+  const pp = acc.positions().find(p => p.code === 'p'), qq = acc.positions().find(p => p.code === 'q');
+  check('平均站位:下半場換邊之後翻過來(兩隊都畫成往右進攻)', Math.abs(pp.x - 60) < 1e-9 && Math.abs(pp.y - 20) < 1e-9 && Math.abs(qq.x - 60) < 1e-9 && Math.abs(qq.y - 20) < 1e-9, `主 ${pp.x}/${pp.y}・客 ${qq.x}/${qq.y}`);
+  const pos = shape.positions();
+  const homeGK = pos.find(p => p.side === 'home' && p.role === 'GK');
+  check('真的一場:兩隊的門將都是平均站位最深的那一位、每個點都在球場裡',
+    ['home', 'away'].every(sd => { const g = pos.find(p => p.side === sd && p.role === 'GK'); return g && pos.filter(p => p.side === sd).every(p => p.x >= g.x); })
+    && pos.every(p => p.x >= 0 && p.x <= 105 && p.y >= 0 && p.y <= 68), `主隊門將 x ${homeGK?.x.toFixed(1)}`);
+  check('太暗的隊色換成看得見的(黑色球衣在深色底上看不見)', GA.visibleColor(['#000000', '#111111'], '#00ff85') === '#00ff85' && GA.visibleColor(['#000000', '#ffffff'], 'x') === '#ffffff');
+
+  /* 接線:畫面走這兩支、取樣在推進引擎的兩條路上都有(正常播放與跳到結果算出來的站位才是同一個東西) */
+  const viewN = readFileSync(join(JS, 'game-view.js'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  check('畫面有「球員」與「分析」分頁,評分與圖走那兩支模組',
+    /from '\.\/game-rating\.js(\?v=[0-9a-f]{8})?'/.test(viewN) && /from '\.\/game-analysis\.js(\?v=[0-9a-f]{8})?'/.test(viewN)
+    && /\['players', '球員'\]/.test(viewN) && /\['analysis', '分析'\]/.test(viewN) && /matchRatings\(\{ events: disp\.events/.test(viewN));
+  check('取樣在正常播放與「跳到結果」兩條路上都有', (viewN.match(/sampleNow\((dtSim|0\.5)\)/g) ?? []).length === 2);
+  check('評分表講明是遊戲規則、不是本站的真實球員評分', /這是遊戲的評分規則,不是本站的真實球員評分/.test(viewN));
+}

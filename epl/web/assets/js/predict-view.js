@@ -1,7 +1,7 @@
 import * as C from './core.js?v=e7326cd8';
 import { followedIn } from './follow.js?v=02130043';
 import { scorePredictions, outcomeOf, pickOf, matchKey, OUTCOMES } from './predict-score.js?v=ed79f760';
-import { predictCardSpec, shareCard } from './share-card.js?v=27148ee5';
+import { predictCardSpec, shareCard } from './share-card.js?v=0157ec35';
 
 /* 我的預測(跨聯賽單一頁,掛對戰模擬旁邊)。
  *

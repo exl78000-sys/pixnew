@@ -75,7 +75,7 @@ async function main() {
      `game-pitch` 畫球場、`game-view` 是版面 —— 照相依順序排(共用模組引用共用模組)。
      舊的回合制引擎與它的剪接式播放(`game-engine` / `game-playback` / `duel-anim`)2026-09-16 起
      不在這條清單裡、2026-09-25 連檔案一起拆了。 */
-  'knowledge-view', 'allplayers-view', 'game-diag', 'game-sim', 'game-pitch', 'game-live', 'game-view',
+  'knowledge-view', 'allplayers-view', 'game-diag', 'game-rating', 'game-analysis', 'game-sim', 'game-pitch', 'game-live', 'game-view',
   /* 「我的」那一頁的兩個分頁(2026-09-14 併頁時抽出來的)。
      predict-view 引用 predict-score,所以排在它後面。 */
   'follow-view', 'predict-view'];

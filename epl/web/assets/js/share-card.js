@@ -8,7 +8,7 @@
 
    一行 import 都沒有:spec(要畫什麼)是純函式,npm test 在 Node 裡驗;畫圖那一段只在瀏覽器跑。 */
 
-const W = 1200, H = 630;
+const CARD_W = 1200, CARD_H = 630;
 const BG = '#110a1c', PANEL = '#1c1330', INK = '#f4f1fa', DIM = '#a99fbf', ACC = '#00ff85', LINE = '#2e2443';
 const SITE = '英超戰情室';
 
@@ -49,24 +49,24 @@ function fit(ctx, text, maxW, size, weight = 700) {
 }
 
 export async function renderCard(spec) {
-  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const c = document.createElement('canvas'); c.width = CARD_W; c.height = CARD_H;
   const ctx = c.getContext('2d');
-  ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);
-  ctx.fillStyle = ACC; ctx.fillRect(0, 0, W, 8);
+  ctx.fillStyle = BG; ctx.fillRect(0, 0, CARD_W, CARD_H);
+  ctx.fillStyle = ACC; ctx.fillRect(0, 0, CARD_W, 8);
   ctx.textBaseline = 'alphabetic';
   if (spec.kind === 'match') {
-    ctx.fillStyle = DIM; ctx.textAlign = 'center'; fit(ctx, spec.sub, W - 120, 26, 500); ctx.fillText(spec.sub, W / 2, 62);
+    ctx.fillStyle = DIM; ctx.textAlign = 'center'; fit(ctx, spec.sub, CARD_W - 120, 26, 500); ctx.fillText(spec.sub, CARD_W / 2, 62);
     const [hi, ai] = await Promise.all([loadImg(spec.homeCrest), loadImg(spec.awayCrest)]);
     const crest = (img, x) => { if (img) ctx.drawImage(img, x - 60, 100, 120, 120); };
-    crest(hi, 220); crest(ai, W - 220);
+    crest(hi, 220); crest(ai, CARD_W - 220);
     ctx.fillStyle = INK;
     fit(ctx, spec.home, 360, 34); ctx.fillText(spec.home, 220, 262);
-    fit(ctx, spec.away, 360, 34); ctx.fillText(spec.away, W - 220, 262);
-    fit(ctx, spec.big, 400, 110, 800); ctx.fillStyle = spec.bigLabel === '最終比分' ? INK : ACC; ctx.fillText(spec.big, W / 2, 210);
-    ctx.fillStyle = DIM; fit(ctx, spec.bigLabel, 380, 24, 500); ctx.fillText(spec.bigLabel, W / 2, 250);
-    if (spec.extra) { fit(ctx, spec.extra, 400, 20, 500); ctx.fillText(spec.extra, W / 2, 280); }
+    fit(ctx, spec.away, 360, 34); ctx.fillText(spec.away, CARD_W - 220, 262);
+    fit(ctx, spec.big, 400, 110, 800); ctx.fillStyle = spec.bigLabel === '最終比分' ? INK : ACC; ctx.fillText(spec.big, CARD_W / 2, 210);
+    ctx.fillStyle = DIM; fit(ctx, spec.bigLabel, 380, 24, 500); ctx.fillText(spec.bigLabel, CARD_W / 2, 250);
+    if (spec.extra) { fit(ctx, spec.extra, 400, 20, 500); ctx.fillText(spec.extra, CARD_W / 2, 280); }
     if (spec.probs) {
-      const x0 = 120, w = W - 240, y = 360;
+      const x0 = 120, w = CARD_W - 240, y = 360;
       ctx.fillStyle = PANEL; ctx.fillRect(x0 - 30, y - 50, w + 60, 200);
       ctx.fillStyle = DIM; ctx.textAlign = 'left'; fit(ctx, spec.probsLabel, w, 22, 500); ctx.fillText(spec.probsLabel, x0, y - 14);
       spec.probs.forEach(([lab, v], i) => {
@@ -77,20 +77,20 @@ export async function renderCard(spec) {
       });
     }
   } else {
-    ctx.textAlign = 'left'; ctx.fillStyle = DIM; fit(ctx, `我的預測・${spec.comp}`, W - 160, 28, 500); ctx.fillText(`我的預測・${spec.comp}`, 80, 80);
-    ctx.fillStyle = INK; fit(ctx, `已完賽 ${spec.n} 場的命中率`, W - 160, 48); ctx.fillText(`已完賽 ${spec.n} 場的命中率`, 80, 150);
+    ctx.textAlign = 'left'; ctx.fillStyle = DIM; fit(ctx, `我的預測・${spec.comp}`, CARD_W - 160, 28, 500); ctx.fillText(`我的預測・${spec.comp}`, 80, 80);
+    ctx.fillStyle = INK; fit(ctx, `已完賽 ${spec.n} 場的命中率`, CARD_W - 160, 48); ctx.fillText(`已完賽 ${spec.n} 場的命中率`, 80, 150);
     spec.rows.forEach(([lab, v], i) => {
       const y = 250 + i * 90;
-      ctx.fillStyle = i === 0 ? PANEL : 'transparent'; if (i === 0) ctx.fillRect(60, y - 62, W - 120, 84);
+      ctx.fillStyle = i === 0 ? PANEL : 'transparent'; if (i === 0) ctx.fillRect(60, y - 62, CARD_W - 120, 84);
       ctx.fillStyle = i === 0 ? ACC : INK; ctx.textAlign = 'left'; fit(ctx, lab, 700, 34, i === 0 ? 800 : 500); ctx.fillText(lab, 90, y);
-      ctx.textAlign = 'right'; fit(ctx, v, 300, 56, 800); ctx.fillText(v, W - 90, y + 4);
+      ctx.textAlign = 'right'; fit(ctx, v, 300, 56, 800); ctx.fillText(v, CARD_W - 90, y + 4);
     });
-    if (spec.exact) { ctx.textAlign = 'left'; ctx.fillStyle = DIM; fit(ctx, spec.exact, W - 160, 24, 500); ctx.fillText(spec.exact, 80, 250 + spec.rows.length * 90); }
+    if (spec.exact) { ctx.textAlign = 'left'; ctx.fillStyle = DIM; fit(ctx, spec.exact, CARD_W - 160, 24, 500); ctx.fillText(spec.exact, 80, 250 + spec.rows.length * 90); }
   }
-  ctx.strokeStyle = LINE; ctx.beginPath(); ctx.moveTo(60, H - 70); ctx.lineTo(W - 60, H - 70); ctx.stroke();
-  ctx.textAlign = 'left'; ctx.fillStyle = ACC; fit(ctx, SITE, 300, 26, 800); ctx.fillText(SITE, 60, H - 30);
+  ctx.strokeStyle = LINE; ctx.beginPath(); ctx.moveTo(60, CARD_H - 70); ctx.lineTo(CARD_W - 60, CARD_H - 70); ctx.stroke();
+  ctx.textAlign = 'left'; ctx.fillStyle = ACC; fit(ctx, SITE, 300, 26, 800); ctx.fillText(SITE, 60, CARD_H - 30);
   ctx.textAlign = 'right'; ctx.fillStyle = DIM; fit(ctx, '每個數字都查得到出處・不構成投注建議', 640, 20, 500);
-  ctx.fillText('每個數字都查得到出處・不構成投注建議', W - 60, H - 30);
+  ctx.fillText('每個數字都查得到出處・不構成投注建議', CARD_W - 60, CARD_H - 30);
   return c;
 }
 

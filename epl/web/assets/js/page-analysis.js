@@ -1,5 +1,5 @@
 import * as C from './core.js?v=e7326cd8';
-import { matchCardSpec, shareCard } from './share-card.js?v=27148ee5';
+import { matchCardSpec, shareCard } from './share-card.js?v=0157ec35';
 
 const app = document.getElementById('app');
 
