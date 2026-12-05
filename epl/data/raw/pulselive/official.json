@@ -93611,7 +93611,7 @@
      }
     ]
    },
-   "clock": "45'00"
+   "clock": "45+3'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -94087,7 +94087,7 @@
      }
     ]
    },
-   "clock": "45+1'00"
+   "clock": "45+2'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94547,25 +94547,43 @@
       "phase": "1",
       "kindRaw": "Y",
       "kind": "黃牌"
+     },
+     {
+      "person": 125827,
+      "team": 8,
+      "min": 45,
+      "label": "45+1'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 13515,
+      "team": 9,
+      "min": 45,
+      "label": "45+1'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
      }
     ],
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+3'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+1'00"
+   "clock": "45+3'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -94965,5 +94983,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T15:45:50.217Z"
+ "fetchedAt": "2026-12-05T15:48:12.772Z"
 }
