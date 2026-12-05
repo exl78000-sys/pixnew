@@ -93640,6 +93640,42 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 5378,
+      "team": 2,
+      "min": 60,
+      "label": "60'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 133679,
+      "team": 2,
+      "min": 60,
+      "label": "60'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 326851,
+      "team": 2,
+      "min": 60,
+      "label": "60'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 110526,
+      "team": 2,
+      "min": 60,
+      "label": "60'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
@@ -93669,7 +93705,7 @@
      }
     ]
    },
-   "clock": "60'00"
+   "clock": "62'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -94166,7 +94202,7 @@
      }
     ]
    },
-   "clock": "59'00"
+   "clock": "62'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94693,7 +94729,7 @@
      }
     ]
    },
-   "clock": "60'00"
+   "clock": "62'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -95091,7 +95127,404 @@
     "periods": []
    },
    "clock": "00'00"
+  },
+  "NFO|BHA": {
+   "fixtureId": 129061,
+   "kickoff": "2026-12-05T17:30:00.000Z",
+   "status": "U",
+   "final": false,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "homeId": 15,
+   "awayId": 131,
+   "home": {
+    "formation": null,
+    "formationRaw": null,
+    "rows": null,
+    "xi": [
+     {
+      "id": 20335,
+      "playerId": null,
+      "name": "Xaver Schlager",
+      "shirt": 21,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 16723,
+      "playerId": null,
+      "name": "Matz Sels",
+      "shirt": 26,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 76353,
+      "playerId": null,
+      "name": "Daniel Muñoz",
+      "shirt": 27,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 23811,
+      "playerId": null,
+      "name": "Neco Williams",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 50623,
+      "playerId": null,
+      "name": "Dan Ndoye",
+      "shirt": 14,
+      "pos": "F",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 123299,
+      "playerId": null,
+      "name": "Ousmane Diomande",
+      "shirt": 2,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 14238,
+      "playerId": null,
+      "name": "Ryan Yates",
+      "shirt": 22,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": true
+     },
+     {
+      "id": 139648,
+      "playerId": null,
+      "name": "Murillo",
+      "shirt": 5,
+      "pos": "D",
+      "posInfo": "Left/Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 304123,
+      "playerId": null,
+      "name": "Igor Jesus",
+      "shirt": 11,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 304238,
+      "playerId": null,
+      "name": "Jair Cunha",
+      "shirt": 23,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 15259,
+      "playerId": null,
+      "name": "Morgan Gibbs-White",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 16035,
+      "playerId": null,
+      "name": "Nikola Milenkovic",
+      "shirt": 31,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 23702,
+      "playerId": null,
+      "name": "Callum Hudson-Odoi",
+      "shirt": 7,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 68219,
+      "playerId": null,
+      "name": "Arnaud Kalimuendo",
+      "shirt": 15,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 337484,
+      "playerId": null,
+      "name": "Grady McDonnell",
+      "shirt": 49,
+      "pos": "M",
+      "posInfo": "Midfielder",
+      "captain": false
+     },
+     {
+      "id": 76426,
+      "playerId": null,
+      "name": "Luca Netz",
+      "shirt": 25,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 108816,
+      "playerId": null,
+      "name": "Ibrahim Sangaré",
+      "shirt": 6,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 10439,
+      "playerId": null,
+      "name": "Ola Aina",
+      "shirt": 34,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 141639,
+      "playerId": null,
+      "name": "John Victor",
+      "shirt": 12,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 3756,
+      "playerId": null,
+      "name": "Chris Wood",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     }
+    ]
+   },
+   "away": {
+    "formation": null,
+    "formationRaw": null,
+    "rows": null,
+    "xi": [
+     {
+      "id": 50727,
+      "playerId": null,
+      "name": "Ferdi Kadıoğlu",
+      "shirt": 24,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 22542,
+      "playerId": null,
+      "name": "Pascal Groß",
+      "shirt": 13,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": true
+     },
+     {
+      "id": 75709,
+      "playerId": null,
+      "name": "Bart Verbruggen",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 146970,
+      "playerId": null,
+      "name": "Costinha",
+      "shirt": 20,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 67928,
+      "playerId": null,
+      "name": "Maxim De Cuyper",
+      "shirt": 29,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 134333,
+      "playerId": null,
+      "name": "Yasin Ayari",
+      "shirt": 26,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 51830,
+      "playerId": null,
+      "name": "Georginio Rutter",
+      "shirt": 10,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 33124,
+      "playerId": null,
+      "name": "Pascal Struijk",
+      "shirt": 4,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 143240,
+      "playerId": null,
+      "name": "Diego Gómez",
+      "shirt": 25,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 129259,
+      "playerId": null,
+      "name": "Chema Andrés",
+      "shirt": 14,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 134632,
+      "playerId": null,
+      "name": "Luka Vuskovic",
+      "shirt": 44,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 69521,
+      "playerId": null,
+      "name": "Femi Azeez",
+      "shirt": 39,
+      "pos": "F",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 334200,
+      "playerId": null,
+      "name": "Michael Svoboda",
+      "shirt": 30,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 112739,
+      "playerId": null,
+      "name": "Jack Hinshelwood",
+      "shirt": 8,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 136175,
+      "playerId": null,
+      "name": "Yankuba Minteh",
+      "shirt": 11,
+      "pos": "F",
+      "posInfo": "Left/Centre/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 126175,
+      "playerId": null,
+      "name": "Jaouen Hadjam",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 20505,
+      "playerId": null,
+      "name": "Olivier Boscagli",
+      "shirt": 21,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 3457,
+      "playerId": null,
+      "name": "Jason Steele",
+      "shirt": 23,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 145043,
+      "playerId": null,
+      "name": "Charalampos Kostoulas",
+      "shirt": 19,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 72239,
+      "playerId": null,
+      "name": "Mats Wieffer",
+      "shirt": 27,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     }
+    ]
+   },
+   "goals": [],
+   "timeline": {
+    "cards": [],
+    "subs": [],
+    "periods": []
+   },
+   "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T16:18:58.045Z"
+ "fetchedAt": "2026-12-05T16:21:20.068Z"
 }
