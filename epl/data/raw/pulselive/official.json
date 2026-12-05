@@ -93826,8 +93826,8 @@
       20081
      ],
      [
-      75264,
       8885,
+      75264,
       21385,
       21455
      ],
@@ -94039,12 +94039,12 @@
      }
     ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
    "kickoff": "2026-12-05T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -94053,9 +94053,31 @@
    "homeId": 9,
    "awayId": 8,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      32280
+     ],
+     [
+      13515,
+      12337,
+      114504
+     ],
+     [
+      14608,
+      19731,
+      126426,
+      75543
+     ],
+     [
+      14897,
+      33162
+     ],
+     [
+      9576
+     ]
+    ],
     "xi": [
      {
       "id": 12337,
@@ -94116,7 +94138,7 @@
       "playerId": null,
       "name": "Jayden Bogle",
       "shirt": 2,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -94125,7 +94147,7 @@
       "playerId": null,
       "name": "Sean Longstaff",
       "shirt": 8,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Central Midfielder",
       "captain": false
      },
@@ -94143,7 +94165,7 @@
       "playerId": null,
       "name": "Gabriel Gudmundsson",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -94242,9 +94264,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      8159
+     ],
+     [
+      15154,
+      49884,
+      49254
+     ],
+     [
+      126111,
+      16044,
+      63851,
+      51454
+     ],
+     [
+      127644,
+      125827
+     ],
+     [
+      313194
+     ]
+    ],
     "xi": [
      {
       "id": 16044,
@@ -94260,7 +94304,7 @@
       "playerId": null,
       "name": "Abdoul Ouattara",
       "shirt": 42,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -94278,7 +94322,7 @@
       "playerId": null,
       "name": "Leif Davis",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -94287,7 +94331,7 @@
       "playerId": null,
       "name": "Julio Enciso",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Centre Attacking Midfielder",
       "captain": false
      },
@@ -94434,9 +94478,22 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "02'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -94836,5 +94893,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T15:00:56.496Z"
+ "fetchedAt": "2026-12-05T15:03:19.480Z"
 }
