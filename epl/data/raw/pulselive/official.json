@@ -92871,9 +92871,37 @@
       "phase": "2",
       "kindRaw": "Y",
       "kind": "黃牌"
+     },
+     {
+      "person": 68840,
+      "team": 10,
+      "min": 60,
+      "label": "60'00",
+      "phase": "2",
+      "kindRaw": "YR",
+      "kind": "兩黃罰下"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 108291,
+      "team": 4,
+      "min": 61,
+      "label": "61'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 3452,
+      "team": 4,
+      "min": 61,
+      "label": "61'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
      {
       "type": "PE",
@@ -92901,7 +92929,7 @@
      }
     ]
    },
-   "clock": "59'00"
+   "clock": "61'00"
   },
   "AVL|CRY": {
    "fixtureId": 129053,
@@ -94492,5 +94520,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T13:51:14.450Z"
+ "fetchedAt": "2026-12-05T13:53:34.231Z"
 }
