@@ -92380,8 +92380,8 @@
   "CHE|LIV": {
    "fixtureId": 129056,
    "kickoff": "2026-12-05T12:30:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 3,
     "away": 0
@@ -92813,6 +92813,32 @@
    "goals": [
     {
      "side": "H",
+     "person": 112203,
+     "assist": 21998,
+     "team": 4,
+     "min": 17,
+     "label": "17'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "H",
+     "person": 108291,
+     "assist": null,
+     "team": 4,
+     "min": 82,
+     "label": "82'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "side": "H",
      "person": 304474,
      "assist": 112203,
      "team": 4,
@@ -93075,12 +93101,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -93097,10 +93117,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+6'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+3'00"
+   "clock": "90+6'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-05T14:30:53.028Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "AVL|CRY": {
    "fixtureId": 129053,
@@ -94691,5 +94724,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T14:28:32.990Z"
+ "fetchedAt": "2026-12-05T14:30:53.147Z"
 }
