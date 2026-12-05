@@ -93572,6 +93572,32 @@
     {
      "side": "A",
      "person": 20874,
+     "assist": 54893,
+     "team": 6,
+     "min": 13,
+     "label": "13'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "side": "A",
+     "person": 109117,
+     "assist": 135512,
+     "team": 6,
+     "min": 35,
+     "label": "35'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "side": "A",
+     "person": 20874,
      "assist": 109117,
      "team": 6,
      "min": 42,
@@ -93598,20 +93624,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+4'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+3'00"
+   "clock": "45+4'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -94074,20 +94100,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+4'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+2'00"
+   "clock": "45+4'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94983,5 +95009,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T15:48:12.772Z"
+ "fetchedAt": "2026-12-05T15:50:34.245Z"
 }
