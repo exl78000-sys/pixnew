@@ -93572,32 +93572,6 @@
     {
      "side": "A",
      "person": 20874,
-     "assist": 54893,
-     "team": 6,
-     "min": 13,
-     "label": "13'00",
-     "phase": "1",
-     "type": "G",
-     "kind": "G",
-     "hs": 0,
-     "as": 1
-    },
-    {
-     "side": "A",
-     "person": 109117,
-     "assist": 135512,
-     "team": 6,
-     "min": 35,
-     "label": "35'00",
-     "phase": "1",
-     "type": "G",
-     "kind": "G",
-     "hs": 0,
-     "as": 2
-    },
-    {
-     "side": "A",
-     "person": 20874,
      "assist": 109117,
      "team": 6,
      "min": 42,
@@ -93621,8 +93595,51 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 326089,
+      "team": 2,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 304175,
+      "team": 2,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 142138,
+      "team": 2,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 13344,
+      "team": 2,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
      {
       "type": "PS",
       "min": 0,
@@ -93634,10 +93651,16 @@
       "min": 45,
       "label": "45+4'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+4'00"
+   "clock": "45'00"
   },
   "BOU|HUL": {
    "fixtureId": 129054,
@@ -94100,6 +94123,12 @@
     "subs": [],
     "periods": [
      {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -94110,10 +94139,16 @@
       "min": 45,
       "label": "45+4'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+4'00"
+   "clock": "45'00"
   },
   "LEE|IPS": {
    "fixtureId": 129058,
@@ -94593,8 +94628,33 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 63289,
+      "team": 9,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 33162,
+      "team": 9,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
      {
       "type": "PS",
       "min": 0,
@@ -94606,10 +94666,16 @@
       "min": 45,
       "label": "45+3'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+3'00"
+   "clock": "45'00"
   },
   "MUN|COV": {
    "fixtureId": 129059,
@@ -95009,5 +95075,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-05T16:02:21.073Z"
+ "fetchedAt": "2026-12-05T16:04:45.077Z"
 }
