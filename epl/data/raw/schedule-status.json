@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2026-12-07T06:46:56.098Z",
+ "fetchedAt": "2026-12-08T01:30:47.710Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 380,
    "matches": [
     {
@@ -3609,7 +3609,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 552,
    "matches": [
     {
@@ -8943,7 +8943,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 380,
    "matches": [
     {
@@ -10751,8 +10751,12 @@
      "home": "SEV",
      "away": "MAL",
      "utcDate": "2026-12-07T20:00:00Z",
-     "status": "TIMED",
-     "matchday": 15
+     "status": "FINISHED",
+     "matchday": 15,
+     "score": [
+      6,
+      1
+     ]
     },
     {
      "fdId": 564698,
@@ -12589,7 +12593,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 306,
    "matches": [
     {
@@ -15475,7 +15479,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 380,
    "matches": [
     {
@@ -17139,16 +17143,24 @@
      "home": "VEN",
      "away": "SAS",
      "utcDate": "2026-12-07T17:30:00Z",
-     "status": "TIMED",
-     "matchday": 14
+     "status": "FINISHED",
+     "matchday": 14,
+     "score": [
+      2,
+      1
+     ]
     },
     {
      "fdId": 558503,
      "home": "FIO",
      "away": "CAG",
      "utcDate": "2026-12-07T19:45:00Z",
-     "status": "TIMED",
-     "matchday": 14
+     "status": "FINISHED",
+     "matchday": 14,
+     "score": [
+      3,
+      1
+     ]
     },
     {
      "fdId": 558491,
@@ -19073,7 +19085,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2026-12-07T06:46:56.098Z",
+   "fetchedAt": "2026-12-08T01:30:47.710Z",
    "count": 306,
    "matches": [
     {
