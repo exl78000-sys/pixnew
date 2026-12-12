@@ -8,6 +8,7 @@ import { crossCheck, crossCheckDraw, isDrawFile, checkDraw, drawIsSane, buildLea
    檔案其他地方用函式內動態 import 是既有風格,不要為了統一而改動它們。 */
 import { readFileSync as readFileSyncFn, existsSync as existsSyncFn } from 'node:fs';
 import { join as joinPath } from 'node:path';
+import { fotmobAlerts } from './fotmob-gate.mjs';   // FotMob 12-02 起 401:歐冠的單場詳情與球員榜停了
 
 /* 頁尾署名用的來源清單(跟英超 meta.sources 同一個形狀:name / url / use / license)。
    放在這裡而不是 build.mjs,因為 ucl.json 由兩支 build 各寫一份、要逐位元組相同。
@@ -610,10 +611,22 @@ export async function loadUclSeasons(root, sources) {
      前端才不用靠「清單是倒序的」這種隱含約定;英格蘭盃賽的 season 本來就有 current,
      兩邊同一個形狀。盃賽頁預設停在本季就是看這個。 */
   if (seasons.length) seasons[0].current = true;
+  /* FotMob 401(2026-12-12 補):賽程、賽果與積分榜走 football-data.org、不受影響,
+     而單場詳情與球員榜只有 FotMob —— 12-08 那一輪起一場都進不來。畫面講停在哪一場(本季逐場快取裡最後一場的日期)。
+     兩支 build 都走這裡,兩份 ucl.json 仍然逐位元組相同。 */
+  let detailsTo = null;
+  try {
+    const cur = seasons[0]?.label;
+    const gd = cur ? JSON.parse(readFileSyncFn(joinPath(root, 'data', 'raw', 'fotmob-ucl', `${cur}-game-details.json`), 'utf8')) : null;
+    detailsTo = Object.values(gd?.matches ?? {}).map(m => m.date).filter(Boolean).sort().at(-1) ?? null;
+  } catch { /* 沒有快取就不講日期 */ }
+  const sourceAlerts = fotmobAlerts(null, '歐冠的單場詳情(射門、陣容、事件)與球員榜', detailsTo,
+    '賽程、賽果與積分榜走 football-data.org,不受影響;這兩樣沒有合法免費的替代來源,暫停更新。');
   return {
     source: 'football-data.org',
     sources: UCL_ATTRIBUTION,
     competition: 'UEFA Champions League',
+    sourceAlerts,
     retrievedAt,
     teamCodeConflicts: conflicts,
     seasons,

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // 走查回測(walk-forward):只用「比賽日之前」的資料建模,再預測該輪比賽。
 // 用來驗證預測引擎沒有偷看未來,而且真的比亂猜好。
+import { fotmobOutage } from './lib/fotmob-gate.mjs';   // FotMob 被拒中時,只靠它的那幾條改成只回報
 import { FEED_PATHS } from './lib/live-branch.mjs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -8717,8 +8718,14 @@ function checkUcl() {
       const stale = pend.filter(p => !(Date.parse(p.kickoff ?? '') > nowMs - 48 * 3600e3));
       ok(L.matches + pend.length === s2.played, `${s2.label}:已完賽的每一場不是累計了、就是列在 pending(帳目對得起來)`,
         `累計 ${L.matches} + 還沒到 ${pend.length} vs 已完賽 ${s2.played}`);
-      ok(stale.length === 0, `${s2.label}:已完賽超過 48 小時的場次都有逐場資料`, stale.slice(0, 5).map(p => p.key).join('、'));
-      if (pend.length) console.log(`  · ${s2.label}:${pend.length} 場已完賽、逐場資料還沒到(48 小時內,只回報):${pend.map(p => p.key).join('、')}`);
+      /* FotMob 被拒中(2026-12-11 起擋了兩輪部署):歐冠的賽果走 football-data.org 照樣進來,逐場詳情只有 FotMob,
+         於是 12-08 那一輪五場永遠補不到 —— 那不是管線壞了,是來源停了(「來源整個停掉的那一天,這條會變成什麼?」)。
+         閘門記著被拒時只回報;閘門打開(或沒有狀態檔)就照舊是紅線。畫面由 ucl.json 的 sourceAlerts 講。 */
+      const fmOut = fotmobOutage();
+      if (fmOut && stale.length) console.log(`  ⚠ ${s2.label}:${stale.length} 場已完賽超過 48 小時、沒有逐場資料 —— FotMob 被拒中(HTTP ${fmOut.status},最後確認 ${String(fmOut.checkedAt).slice(0, 10)}),只回報:${stale.slice(0, 5).map(p => p.key).join('、')}`);
+      else ok(stale.length === 0, `${s2.label}:已完賽超過 48 小時的場次都有逐場資料`, stale.slice(0, 5).map(p => p.key).join('、'));
+      const fresh = pend.filter(p => !stale.includes(p));
+      if (fresh.length) console.log(`  · ${s2.label}:${fresh.length} 場已完賽、逐場資料還沒到(48 小時內,只回報):${fresh.map(p => p.key).join('、')}`);
       ok(Object.keys(s2.squads?.teams ?? {}).length === s2.teamsTotal, `${s2.label}:36 隊都有逐隊陣容`, String(Object.keys(s2.squads?.teams ?? {}).length));
       ok(/average/.test(s2.squads?.statMeta?.rating ?? '') && /total/.test(s2.squads?.statMeta?.shots_total ?? ''), `${s2.label}:累計版的欄位標題把單位講清楚(評分是逐場平均、射門是總數)`);
     }

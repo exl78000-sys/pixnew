@@ -129,7 +129,8 @@ const idx = strip(readFileSync(join(ROOT, 'web', 'assets', 'js', 'page-index.js'
 check(/meta\.sourceAlerts[\s\S]{0,80}note warn/.test(idx), '聯賽首頁把 sourceAlerts 畫成警示(不收進摺疊)');
 check(/sourceAlerts: fotmobAlerts\(null, '足總盃/.test(src('build.mjs')) && /out\.sourceAlerts = fotmobAlerts\(/.test(src('build-intl.mjs')), '盃賽與國家隊的產物也寫 sourceAlerts');
 const jsOf = f => strip(readFileSync(join(ROOT, 'web', 'assets', 'js', f), 'utf8'));
-check(/cups\?\.sourceAlerts[\s\S]{0,80}note warn/.test(jsOf('page-cups.js')) && /D\.sourceAlerts[\s\S]{0,80}note warn/.test(jsOf('intl-view.js')), '盃賽頁(英格蘭盃賽分頁)與國家隊分頁畫警示');
+check(/const sourceAlerts = fotmobAlerts\(null, '歐冠/.test(src('lib/ucl.mjs')) && /^    sourceAlerts,$/m.test(src('lib/ucl.mjs')) && /shared\.ucl\?\.sourceAlerts/.test(jsOf('page-cups.js')), '歐冠的單場詳情與球員榜也講(賽果走 football-data.org,警示在共用的 lib 裡,兩份 ucl.json 照樣相同)');
+check(/cups\?\.sourceAlerts[\s\S]{0,200}note warn/.test(jsOf('page-cups.js')) && /D\.sourceAlerts[\s\S]{0,80}note warn/.test(jsOf('intl-view.js')), '盃賽頁(英格蘭盃賽分頁)與國家隊分頁畫警示');
 const fl = ['fixture-list.js', 'page-overview.js'].map(f => strip(readFileSync(join(ROOT, 'web', 'assets', 'js', f), 'utf8'))).join('\n');
 check(!/FotMob 的比分/.test(fl) && /provisionalTitle\(f\)/.test(fl), '「暫定」的說明照 scoreSource 講,不寫死 FotMob');
 const wf = readFileSync(join(ROOT, '..', '.github', 'workflows', 'epl-live.yml'), 'utf8');

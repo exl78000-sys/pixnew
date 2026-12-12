@@ -434,9 +434,10 @@ try {
   const compFoot = document.getElementById('compFoot');
   const renderComp = () => {
     const isIntl = comp === 'intl';
-    /* 英格蘭盃賽(list 裡的那些)才畫 cups.json 的警示;歐冠不走 FotMob,國家隊由 intl-view 自己畫 */
-    document.getElementById('srcAlert').innerHTML = list.some(c => c.key === comp)
-      ? (cups?.sourceAlerts ?? []).map(x => `<div class="note warn" style="margin-top:10px">${C.esc(x)}</div>`).join('') : '';
+    /* 英格蘭盃賽畫 cups.json 的警示、歐冠畫 ucl.json 的(賽果走 football-data.org 不受影響,單場詳情與球員榜是 FotMob 的),
+       國家隊由 intl-view 自己畫 */
+    const alerts = comp === 'ucl' ? shared.ucl?.sourceAlerts : list.some(c => c.key === comp) ? cups?.sourceAlerts : null;
+    document.getElementById('srcAlert').innerHTML = (alerts ?? []).map(x => `<div class="note warn" style="margin-top:10px">${C.esc(x)}</div>`).join('');
     compIntro.innerHTML = isIntl ? '' : cupIntro;
     compFoot.innerHTML = isIntl ? '' : C.foot(meta, { sources: cupSources });
     if (isIntl) {
