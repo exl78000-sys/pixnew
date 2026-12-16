@@ -1675,21 +1675,40 @@
   },
   "CRY|MUN": {
    "fixtureId": 129066,
-   "fetchedAt": "2026-12-13T20:12:03.152Z",
-   "final": false,
+   "fetchedAt": "2026-12-16T18:51:36.504Z",
+   "final": true,
    "home": {
-    "total": 7,
-    "on": 3,
-    "off": 3,
+    "total": 9,
+    "on": 4,
+    "off": 4,
     "blocked": 1,
-    "reported": 7
+    "reported": 9
    },
    "away": {
-    "total": 8,
-    "on": 2,
+    "total": 25,
+    "on": 8,
+    "off": 10,
+    "blocked": 7,
+    "reported": 25
+   }
+  },
+  "HUL|TOT": {
+   "fixtureId": 129068,
+   "fetchedAt": "2026-12-16T18:51:37.048Z",
+   "final": true,
+   "home": {
+    "total": 11,
+    "on": 5,
     "off": 5,
     "blocked": 1,
-    "reported": 8
+    "reported": 11
+   },
+   "away": {
+    "total": 21,
+    "on": 6,
+    "off": 8,
+    "blocked": 7,
+    "reported": 21
    }
   }
  }
