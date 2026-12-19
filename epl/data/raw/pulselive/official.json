@@ -107359,7 +107359,7 @@
   "BOU|COV": {
    "fixtureId": 129074,
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -107793,14 +107793,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
   "LEE|FUL": {
    "fixtureId": 129078,
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -108107,7 +108120,7 @@
       "shirt": 33,
       "pos": "D",
       "posInfo": "Left Full Back",
-      "captain": true
+      "captain": false
      },
      {
       "id": 21614,
@@ -108125,7 +108138,7 @@
       "shirt": 10,
       "pos": "M",
       "posInfo": "Left/Centre/Right Attacking Midfielder",
-      "captain": false
+      "captain": true
      },
      {
       "id": 6712,
@@ -108234,7 +108247,20 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
@@ -108678,5 +108704,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-19T14:58:51.754Z"
+ "fetchedAt": "2026-12-19T15:01:18.373Z"
 }
