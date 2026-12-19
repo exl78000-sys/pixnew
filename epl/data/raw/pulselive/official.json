@@ -107362,7 +107362,7 @@
    "status": "L",
    "final": false,
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "homeId": 127,
@@ -107789,7 +107789,21 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "H",
+     "person": 120109,
+     "assist": 51942,
+     "team": 127,
+     "min": 45,
+     "label": "45+1'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    }
+   ],
    "timeline": {
     "cards": [
      {
@@ -107805,20 +107819,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+3'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "43'00"
+   "clock": "45+3'00"
   },
   "LEE|FUL": {
    "fixtureId": 129078,
@@ -108291,7 +108305,7 @@
      }
     ]
    },
-   "clock": "42'00"
+   "clock": "45+3'00"
   },
   "MCI|HUL": {
    "fixtureId": 129080,
@@ -108776,8 +108790,8 @@
      }
     ]
    },
-   "clock": "43'00"
+   "clock": "45+1'00"
   }
  },
- "fetchedAt": "2026-12-19T15:45:46.266Z"
+ "fetchedAt": "2026-12-19T15:48:14.612Z"
 }
