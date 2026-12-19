@@ -107579,8 +107579,8 @@
     ]
    },
    "away": {
-    "formation": "3-5-1-1",
-    "formationRaw": "3-5-1-1",
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
     "rows": [
      [
       55556
@@ -107592,12 +107592,12 @@
      ],
      [
       75413,
-      337310,
       118036,
       20361,
       128136
      ],
      [
+      337310,
       66304
      ],
      [
@@ -107628,7 +107628,7 @@
       "playerId": null,
       "name": "Caleb Yirenkyi",
       "shirt": 8,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Centre Central Midfielder",
       "captain": false
      },
@@ -107816,7 +107816,26 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 108612,
+      "team": 5,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 337310,
+      "team": 5,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
      {
       "type": "PS",
@@ -107832,7 +107851,7 @@
      }
     ]
    },
-   "clock": "45+3'00"
+   "clock": "45'00"
   },
   "LEE|FUL": {
    "fixtureId": 129078,
@@ -108802,5 +108821,5 @@
    "clock": "45+6'00"
   }
  },
- "fetchedAt": "2026-12-19T16:00:34.489Z"
+ "fetchedAt": "2026-12-19T16:03:02.917Z"
 }
