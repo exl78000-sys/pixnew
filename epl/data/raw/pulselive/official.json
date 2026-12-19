@@ -108299,7 +108299,7 @@
    "status": "L",
    "final": false,
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "homeId": 11,
@@ -108724,7 +108724,21 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "H",
+     "person": 63741,
+     "assist": null,
+     "team": 11,
+     "min": 42,
+     "label": "42'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    }
+   ],
    "timeline": {
     "cards": [
      {
@@ -108732,6 +108746,15 @@
       "team": 41,
       "min": 35,
       "label": "35'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 108919,
+      "team": 41,
+      "min": 41,
+      "label": "41'00",
       "phase": "1",
       "kindRaw": "Y",
       "kind": "黃牌"
@@ -108753,8 +108776,8 @@
      }
     ]
    },
-   "clock": "41'00"
+   "clock": "43'00"
   }
  },
- "fetchedAt": "2026-12-19T15:43:17.733Z"
+ "fetchedAt": "2026-12-19T15:45:46.266Z"
 }
