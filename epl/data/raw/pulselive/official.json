@@ -107359,11 +107359,11 @@
   "BOU|COV": {
    "fixtureId": 129074,
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "homeId": 127,
    "awayId": 5,
@@ -107802,6 +107802,19 @@
      "kind": "G",
      "hs": 1,
      "as": 0
+    },
+    {
+     "side": "A",
+     "person": 122134,
+     "assist": 20361,
+     "team": 5,
+     "min": 89,
+     "label": "89'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 1
     }
    ],
    "timeline": {
@@ -107812,6 +107825,15 @@
       "min": 27,
       "label": "27'00",
       "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 10766,
+      "team": 127,
+      "min": 90,
+      "label": "90+1'00",
+      "phase": "2",
       "kindRaw": "Y",
       "kind": "黃牌"
      }
@@ -107982,12 +108004,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -108004,18 +108020,31 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+6'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "86'00"
+   "clock": "90+6'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-19T16:54:52.495Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "LEE|FUL": {
    "fixtureId": 129078,
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
-    "home": 1,
+    "home": 3,
     "away": 0
    },
    "homeId": 9,
@@ -108455,6 +108484,32 @@
      "kind": "G",
      "hs": 1,
      "as": 0
+    },
+    {
+     "side": "H",
+     "person": 13797,
+     "assist": 13961,
+     "team": 9,
+     "min": 86,
+     "label": "86'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 0
+    },
+    {
+     "side": "H",
+     "person": 9576,
+     "assist": 13797,
+     "team": 9,
+     "min": 90,
+     "label": "90+2'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 3,
+     "as": 0
     }
    ],
    "timeline": {
@@ -108509,6 +108564,15 @@
       "team": 9,
       "min": 70,
       "label": "70'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 14897,
+      "team": 9,
+      "min": 90,
+      "label": "90'00",
       "phase": "2",
       "kindRaw": "Y",
       "kind": "黃牌"
@@ -108622,15 +108686,81 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 145495,
+      "team": 34,
+      "min": 82,
+      "label": "82'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 6712,
+      "team": 34,
+      "min": 82,
+      "label": "82'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 121610,
+      "team": 34,
+      "min": 82,
+      "label": "82'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 68651,
+      "team": 34,
+      "min": 82,
+      "label": "82'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 14807,
+      "team": 9,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 13961,
+      "team": 9,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 144863,
+      "team": 9,
+      "min": 90,
+      "label": "90+4'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 9576,
+      "team": 9,
+      "min": 90,
+      "label": "90+4'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
-     {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
      {
       "type": "PS",
       "min": 0,
@@ -108648,19 +108778,32 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+9'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "80'00"
+   "clock": "90+9'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-19T17:04:43.062Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "MCI|HUL": {
    "fixtureId": 129080,
    "kickoff": "2026-12-19T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 2,
-    "away": 0
+    "away": 1
    },
    "homeId": 11,
    "awayId": 41,
@@ -109088,6 +109231,19 @@
     {
      "side": "H",
      "person": 65970,
+     "assist": 67178,
+     "team": 11,
+     "min": 42,
+     "label": "42'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "H",
+     "person": 65970,
      "assist": 63741,
      "team": 11,
      "min": 76,
@@ -109097,6 +109253,19 @@
      "kind": "G",
      "hs": 2,
      "as": 0
+    },
+    {
+     "side": "A",
+     "person": 338605,
+     "assist": null,
+     "team": 41,
+     "min": 86,
+     "label": "86'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 1
     }
    ],
    "timeline": {
@@ -109237,15 +109406,99 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 51754,
+      "team": 41,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 4394,
+      "team": 41,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 10473,
+      "team": 41,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 108919,
+      "team": 41,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 76204,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 16431,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 14805,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 68150,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 141425,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 51593,
+      "team": 11,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
-     {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
      {
       "type": "PS",
       "min": 0,
@@ -109263,33 +109516,68 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+7'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "80'00"
+   "clock": "90+7'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-19T17:02:15.876Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "LIV|TOT": {
    "fixtureId": 129079,
    "kickoff": "2026-12-19T17:30:00.000Z",
-   "status": "U",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 1
    },
    "homeId": 10,
    "awayId": 21,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      20559
+     ],
+     [
+      33231,
+      66133,
+      133104,
+      116665
+     ],
+     [
+      63633,
+      130665
+     ],
+     [
+      68840,
+      75382,
+      32894
+     ],
+     [
+      21737
+     ]
+    ],
     "xi": [
      {
       "id": 68840,
       "playerId": null,
       "name": "Bradley Barcola",
       "shirt": 29,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -109370,7 +109658,7 @@
       "playerId": null,
       "name": "Dominik Szoboszlai",
       "shirt": 8,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Left/Centre/Right Attacking Midfielder",
       "captain": true
      },
@@ -109379,7 +109667,7 @@
       "playerId": null,
       "name": "Cody Gakpo",
       "shirt": 18,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Centre Striker",
       "captain": false
      }
@@ -109469,9 +109757,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      123998
+     ],
+     [
+      32229,
+      76090,
+      75582,
+      10458
+     ],
+     [
+      71623,
+      119072
+     ],
+     [
+      51364,
+      8456,
+      76614
+     ],
+     [
+      10443
+     ]
+    ],
     "xi": [
      {
       "id": 10458,
@@ -109568,7 +109878,7 @@
       "playerId": null,
       "name": "Mathys Tel",
       "shirt": 11,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      }
@@ -109657,14 +109967,313 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "H",
+     "person": 32894,
+     "assist": 75382,
+     "team": 10,
+     "min": 37,
+     "label": "37'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "A",
+     "person": 8456,
+     "assist": 51364,
+     "team": 21,
+     "min": 55,
+     "label": "55'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "side": "H",
+     "person": 32894,
+     "assist": 68840,
+     "team": 10,
+     "min": 83,
+     "label": "83'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 1
+    }
+   ],
    "timeline": {
-    "cards": [],
-    "subs": [],
-    "periods": []
+    "cards": [
+     {
+      "person": 116665,
+      "team": 10,
+      "min": 35,
+      "label": "35'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 133104,
+      "team": 10,
+      "min": 48,
+      "label": "48'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 51364,
+      "team": 21,
+      "min": 59,
+      "label": "59'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 119072,
+      "team": 21,
+      "min": 61,
+      "label": "61'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 76614,
+      "team": 21,
+      "min": 70,
+      "label": "70'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 20559,
+      "team": 10,
+      "min": 76,
+      "label": "76'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 66133,
+      "team": 10,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     }
+    ],
+    "subs": [
+     {
+      "person": 126824,
+      "team": 21,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 10458,
+      "team": 21,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 76216,
+      "team": 21,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 76614,
+      "team": 21,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 119386,
+      "team": 10,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 21737,
+      "team": 10,
+      "min": 77,
+      "label": "77'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 19919,
+      "team": 10,
+      "min": 78,
+      "label": "78'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 33231,
+      "team": 10,
+      "min": 78,
+      "label": "78'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 134796,
+      "team": 10,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 32894,
+      "team": 10,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 10651,
+      "team": 10,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 68840,
+      "team": 10,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 133603,
+      "team": 21,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 32229,
+      "team": 21,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 49316,
+      "team": 21,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 10443,
+      "team": 21,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 109138,
+      "team": 10,
+      "min": 90,
+      "label": "90+6'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 75382,
+      "team": 10,
+      "min": 90,
+      "label": "90+6'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
+    "periods": [
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+2'00",
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+7'00",
+      "phase": "2"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "90+7'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-19T19:24:12.117Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   }
  },
- "fetchedAt": "2026-12-19T16:43:30.238Z"
+ "fetchedAt": "2026-12-20T04:01:48.417Z"
 }

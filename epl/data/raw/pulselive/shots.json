@@ -1732,59 +1732,78 @@
   },
   "BOU|COV": {
    "fixtureId": 129074,
-   "fetchedAt": "2026-12-19T16:37:37.950Z",
-   "final": false,
+   "fetchedAt": "2026-12-19T16:54:53.416Z",
+   "final": true,
    "home": {
-    "total": 19,
+    "total": 22,
     "on": 8,
-    "off": 5,
-    "blocked": 6,
-    "reported": 19
+    "off": 7,
+    "blocked": 7,
+    "reported": 22
    },
    "away": {
-    "total": 2,
-    "on": 1,
-    "off": 1,
-    "blocked": 0,
-    "reported": 2
+    "total": 6,
+    "on": 3,
+    "off": 2,
+    "blocked": 1,
+    "reported": 6
    }
   },
   "LEE|FUL": {
    "fixtureId": 129078,
-   "fetchedAt": "2026-12-19T16:37:38.362Z",
-   "final": false,
+   "fetchedAt": "2026-12-19T17:07:11.236Z",
+   "final": true,
    "home": {
-    "total": 9,
-    "on": 2,
+    "total": 15,
+    "on": 7,
     "off": 4,
-    "blocked": 3,
-    "reported": 9
+    "blocked": 4,
+    "reported": 15
    },
    "away": {
-    "total": 3,
-    "on": 0,
+    "total": 5,
+    "on": 2,
     "off": 1,
     "blocked": 2,
-    "reported": 3
+    "reported": 5
    }
   },
   "MCI|HUL": {
    "fixtureId": 129080,
-   "fetchedAt": "2026-12-19T16:37:38.909Z",
-   "final": false,
+   "fetchedAt": "2026-12-19T17:04:44.421Z",
+   "final": true,
    "home": {
-    "total": 20,
-    "on": 4,
+    "total": 25,
+    "on": 5,
     "off": 9,
-    "blocked": 7,
-    "reported": 20
+    "blocked": 11,
+    "reported": 25
    },
    "away": {
-    "total": 3,
-    "on": 2,
+    "total": 6,
+    "on": 4,
     "off": 1,
-    "blocked": 0,
-    "reported": 3
+    "blocked": 1,
+    "reported": 6
+   }
+  },
+  "LIV|TOT": {
+   "fixtureId": 129079,
+   "fetchedAt": "2026-12-19T19:26:39.688Z",
+   "final": true,
+   "home": {
+    "total": 21,
+    "on": 7,
+    "off": 8,
+    "blocked": 6,
+    "reported": 21
+   },
+   "away": {
+    "total": 18,
+    "on": 6,
+    "off": 6,
+    "blocked": 6,
+    "reported": 18
    }
   }
  }
