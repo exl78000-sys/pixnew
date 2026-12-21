@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2026-12-20T17:00:15.451Z",
+ "fetchedAt": "2026-12-21T04:29:30.659Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 380,
    "matches": [
     {
@@ -1907,8 +1907,12 @@
      "home": "ARS",
      "away": "MUN",
      "utcDate": "2026-12-20T16:30:00Z",
-     "status": "IN_PLAY",
-     "matchday": 16
+     "status": "FINISHED",
+     "matchday": 16,
+     "score": [
+      3,
+      2
+     ]
     },
     {
      "fdId": 560701,
@@ -3681,7 +3685,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 552,
    "matches": [
     {
@@ -9159,7 +9163,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 380,
    "matches": [
     {
@@ -11171,32 +11175,48 @@
      "home": "CEL",
      "away": "ATM",
      "utcDate": "2026-12-20T15:15:00Z",
-     "status": "IN_PLAY",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      0,
+      2
+     ]
     },
     {
      "fdId": 564789,
      "home": "GET",
      "away": "LEV",
      "utcDate": "2026-12-20T17:30:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "fdId": 564790,
      "home": "ALA",
      "away": "ELC",
      "utcDate": "2026-12-20T17:30:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "fdId": 564796,
      "home": "DEP",
      "away": "RMA",
      "utcDate": "2026-12-20T20:00:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      0,
+      3
+     ]
     },
     {
      "fdId": 564788,
@@ -12873,7 +12893,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 306,
    "matches": [
     {
@@ -14369,16 +14389,24 @@
      "home": "FCU",
      "away": "TSG",
      "utcDate": "2026-12-20T16:30:00Z",
-     "status": "IN_PLAY",
-     "matchday": 14
+     "status": "FINISHED",
+     "matchday": 14,
+     "score": [
+      1,
+      5
+     ]
     },
     {
      "fdId": 565893,
      "home": "S04",
      "away": "BMG",
      "utcDate": "2026-12-20T18:30:00Z",
-     "status": "TIMED",
-     "matchday": 14
+     "status": "FINISHED",
+     "matchday": 14,
+     "score": [
+      2,
+      1
+     ]
     },
     {
      "fdId": 565908,
@@ -15823,7 +15851,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 380,
    "matches": [
     {
@@ -17727,16 +17755,24 @@
      "home": "GEN",
      "away": "UDI",
      "utcDate": "2026-12-20T17:00:00Z",
-     "status": "TIMED",
-     "matchday": 16
+     "status": "FINISHED",
+     "matchday": 16,
+     "score": [
+      0,
+      2
+     ]
     },
     {
      "fdId": 558483,
      "home": "ATA",
      "away": "NAP",
      "utcDate": "2026-12-20T19:45:00Z",
-     "status": "TIMED",
-     "matchday": 16
+     "status": "FINISHED",
+     "matchday": 16,
+     "score": [
+      2,
+      2
+     ]
     },
     {
      "fdId": 558473,
@@ -19501,7 +19537,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2026-12-20T17:00:15.451Z",
+   "fetchedAt": "2026-12-21T04:29:30.659Z",
    "count": 306,
    "matches": [
     {
