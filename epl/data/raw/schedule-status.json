@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2026-12-22T05:53:00.296Z",
+ "fetchedAt": "2026-12-22T18:54:12.413Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 380,
    "matches": [
     {
@@ -3689,7 +3689,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 552,
    "matches": [
     {
@@ -9167,7 +9167,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 380,
    "matches": [
     {
@@ -11339,14 +11339,6 @@
      "matchday": 19
     },
     {
-     "fdId": 564817,
-     "home": "VAL",
-     "away": "MAL",
-     "utcDate": "2027-01-09T17:30:00Z",
-     "status": "TIMED",
-     "matchday": 19
-    },
-    {
      "fdId": 564810,
      "home": "RMA",
      "away": "LEV",
@@ -11366,6 +11358,14 @@
      "fdId": 564816,
      "home": "ESP",
      "away": "BET",
+     "utcDate": "2027-01-10T15:15:00Z",
+     "status": "TIMED",
+     "matchday": 19
+    },
+    {
+     "fdId": 564817,
+     "home": "VAL",
+     "away": "MAL",
      "utcDate": "2027-01-10T15:15:00Z",
      "status": "TIMED",
      "matchday": 19
@@ -12901,7 +12901,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 306,
    "matches": [
     {
@@ -15859,7 +15859,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 380,
    "matches": [
     {
@@ -19545,7 +19545,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2026-12-22T05:53:00.296Z",
+   "fetchedAt": "2026-12-22T18:54:12.413Z",
    "count": 306,
    "matches": [
     {
@@ -33159,6 +33159,16 @@
    "from": "2027-02-20T00:00:00Z",
    "to": "2027-02-21T18:30:00Z",
    "detectedAt": "2026-12-18T17:31:13.126Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564817,
+   "home": "VAL",
+   "away": "MAL",
+   "from": "2027-01-09T17:30:00Z",
+   "to": "2027-01-10T15:15:00Z",
+   "detectedAt": "2026-12-22T18:54:12.413Z"
   }
  ]
 }
