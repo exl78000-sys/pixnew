@@ -13,7 +13,7 @@
  * predict 捲到預測那一段,teams 或沒帶就停在頁首。 */
 import * as C from './core.js?v=e16c2d1a';
 import { renderFollowTeams } from './follow-view.js?v=c9e93499';
-import { renderPredict } from './predict-view.js?v=eaaed09a';
+import { renderPredict } from './predict-view.js?v=d04f87ed';
 
 const app = document.getElementById('app');
 

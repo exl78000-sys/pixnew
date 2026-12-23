@@ -60,7 +60,7 @@ export async function renderGame(app) {
     const teamBy = new Map(teams.map(t => [t.code, t]));
     const eloBy = new Map(teams.map(t => [t.code, t.elo]));
     const crest = code => (teamBy.get(code)?.crest ? `<img class="crest" src="${teamBy.get(code).crest}" alt="" width="26" height="26">` : '');
-    const nameOf = code => teamBy.get(code)?.zh ?? teamBy.get(code)?.en ?? code;
+    const nameOf = code => teamBy.get(code)?.en ?? teamBy.get(code)?.zh ?? code;
     const HIDE = `onerror="this.style.display='none'"`;
     /* 受傷的說明(2026-11-19):頻率是真實資料、受傷之後的影響是遊戲變數,兩件事分開講,數字一律從側寫讀。
        樣本很小(收集從 2026-11-07 才開始),場數照實印 —— 不印場數的話「每隊每場 0.19 次」看起來像一個穩的數字。 */
@@ -105,7 +105,7 @@ export async function renderGame(app) {
     /* ── 賽前:選隊、預覽 ─────────────────────────── */
     function renderControls() {
       const host = document.getElementById('gameBody');
-      const sel = (id, cur) => `<select id="${id}">${teams.map(t => `<option value="${t.code}"${t.code === cur ? ' selected' : ''}>${C.esc(t.zh ?? t.en)}</option>`).join('')}</select>`;
+      const sel = (id, cur) => `<select id="${id}">${teams.map(t => `<option value="${t.code}"${t.code === cur ? ' selected' : ''}>${C.esc(t.en ?? t.zh)}</option>`).join('')}</select>`;
       /* 開賽後收起來(2026-11-12):選隊、勝率條與兩行說明原本整場都留在球場上面,
          球場在桌機要捲到 564px、手機 742px 才出現。收成 gSum 那一行,按「重新設定」再打開。 */
       host.innerHTML = `

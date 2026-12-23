@@ -1332,13 +1332,11 @@ try {
         const opp = home ? f.away : f.home;
         const win = home ? f.prediction?.home : f.prediction?.away;
         return `<a href="${C.link('analysis', { id: f.id })}" style="color:inherit;text-decoration:none">
-          <div class="stat-line">
-            <span class="row small" style="gap:6px;min-width:0">
-              <span class="mono dim">${f.kickoff ? C.kickoffLocal(f.kickoff) : C.dateFull(f.date)}</span>
-              <span class="pill tiny">${home ? '主' : '客'}</span>${C.badge(opp)}<b>${C.name(opp)}</b>
-              ${f.round != null ? `<span class="tiny dim">第 ${f.round} 輪</span>` : ''}
-            </span>
-            <span class="mono small">${i === 0 && f.kickoff ? C.countdown(f.kickoff)
+          <div class="stat-line nx-row">
+            <span class="nx-opp small"><span class="pill tiny">${home ? '主' : '客'}</span>${C.badge(opp)}<b>${C.name(opp)}</b></span>
+            <span class="nx-when small dim">${f.kickoff ? C.kickoffLocal(f.kickoff) : C.dateFull(f.date)}${
+              f.round != null ? `・第 ${f.round} 輪` : ''}</span>
+            <span class="nx-end mono small">${i === 0 && f.kickoff ? C.countdown(f.kickoff)
               : win == null ? '—' : `勝率 ${C.pct(win, 0)}`}</span>
           </div></a>`;
       }).join('')}

@@ -719,12 +719,14 @@ export function renderUclView(app, { meta, clubs, teams, ucl, uclTeams, uclStand
         ${s.unknownDurations.length ? `<div class="note" style="margin-top:12px;color:var(--loss)">
           ⚠ 上游出現沒核對過的比分類別:${s.unknownDurations.map(C.esc).join('、')} ——
           這些場次的比分<b>不顯示</b>,不猜。</div>` : ''}
-        ${s.runs.length ? `<div class="section"><h2>各隊走到哪一輪</h2>
+        ${/* 淘汰賽還沒開始的那半季,這兩段沒有東西可講:「走到哪一輪」36 列全是「聯賽階段」、
+              「淘汰賽」只剩一個標題,而讀者要的賽程被壓到第三屏。有淘汰賽場次之後自己會出現。 */''}
+        ${s.rounds.length && s.runs.length ? `<div class="section"><h2>各隊走到哪一輪</h2>
           <span class="hint">${s.runs.length} 支全列出・本站有球隊頁的 ${s.runs.filter(r => r.code).length} 支可以點進去,
           其餘只有這一列的戰績(本站沒有那些聯賽的資料)</span></div>
           <div id="runs"></div>` : ''}
-        <div class="section"><h2>淘汰賽</h2>
-          <span class="hint">最新的排在最上面(決賽 → 附加賽)・兩回合制顯示總比分與各回合比分・決賽為單場</span></div>
+        ${s.rounds.length ? `<div class="section"><h2>淘汰賽</h2>
+          <span class="hint">最新的排在最上面(決賽 → 附加賽)・兩回合制顯示總比分與各回合比分・決賽為單場</span></div>` : ''}
         ${/* rounds 的資料順序維持由早到晚(「晉級者有沒有出現在下一輪」那條核對照它走),
               **只在顯示時倒過來** —— 把資料順序改掉會連帶要改核對邏輯,沒必要。 */''}
         ${[...s.rounds].reverse().map(r => `<div style="margin-top:14px">
@@ -733,7 +735,7 @@ export function renderUclView(app, { meta, clubs, teams, ucl, uclTeams, uclStand
           ${[...r.ties].reverse().map(tieCard).join('')}</div>`).join('')}
         ${leagueFixtures(s)}
         <div class="section"><h2>聯賽階段</h2>
-          <span class="hint">36 隊各打 8 場・名次${s.table.order === 'official' ? '取自資料源官方積分榜' : '由本站依賽果排出'}・這是最早的階段,所以排在淘汰賽下面</span></div>
+          <span class="hint">36 隊各打 8 場・名次${s.table.order === 'official' ? '取自資料源官方積分榜' : '由本站依賽果排出'}${s.rounds.length ? '・這是最早的階段,所以排在淘汰賽下面' : ''}</span></div>
         <div id="tbl"></div>
         ${!s.outcomesKnown ? `<div class="tiny dim" style="margin-top:8px">
           尚未從實際淘汰賽參賽名單確認晉級區間；目前不預先判定各隊結局。</div>`

@@ -6818,6 +6818,14 @@ function checkCuratedNews() {
   const cupSrc = readFileSync(join(W, 'page-cups.js'), 'utf8');
   ok(/\[\.\.\.s\.rounds\]\.reverse\(\)/.test(uclSrc), '歐冠:輪次顯示時倒過來(決賽在最上面)');
   ok(uclSrc.indexOf('<h2>淘汰賽</h2>') < uclSrc.indexOf('<h2>聯賽階段</h2>'), '歐冠:淘汰賽排在聯賽階段前面');
+  /* 淘汰賽還沒開始的半季(rounds 是空的),「走到哪一輪」全是同一格、「淘汰賽」只剩標題 —— 兩段都要看 rounds 才畫 */
+  ok(/\$\{s\.rounds\.length && s\.runs\.length \? `<div class="section"><h2>各隊走到哪一輪/.test(uclSrc)
+    && /\$\{s\.rounds\.length \? `<div class="section"><h2>淘汰賽/.test(uclSrc), '歐冠:沒有淘汰賽場次時不畫空標題與全同一格的表');
+  /* 使用者 2026-11-28:「隊名不要中文」。球隊名冊(有 en 的那種)一律英文優先;國家隊、賽事、位置的 zh 不在此限 */
+  for (const f of ['predict-view.js', 'game-view.js']) {
+    const v = readFileSync(join(ROOT, 'web', 'assets', 'js', f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    ok(!/zh \?\? [\w.()?]*\ben\b/.test(v), `${f}:隊名英文優先(全站維持英文隊名)`);
+  }
   ok(uclSrc.indexOf('<h2>聯賽階段</h2>') < uclSrc.indexOf('leaderBoards(s)'), '歐冠:球員榜排在最後,不會夾在標題與內容之間');
   /* **先切再倒。** 切輪次的邏輯已經收進 visibleRounds();
      這裡守的是「reverse 套在 visibleRounds() 的結果上」——

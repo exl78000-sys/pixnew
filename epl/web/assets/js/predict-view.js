@@ -115,7 +115,7 @@ async function uclPool() {
     const predOf = m => { const p = predBy.get(m.id); return Array.isArray(p) ? { home: p[0], draw: p[1], away: p[2] } : null; };
     const T = data['ucl-teams'] ?? {};
     const nameBy = new Map(), crestBy = new Map();
-    for (const t of T.teams ?? []) { nameBy.set(`c:${t.code}`, t.zh ?? t.en); crestBy.set(`c:${t.code}`, t.crest ?? null); }
+    for (const t of T.teams ?? []) { nameBy.set(`c:${t.code}`, t.en ?? t.zh); crestBy.set(`c:${t.code}`, t.crest ?? null); }
     for (const t of T.external ?? []) { nameBy.set(`u:${t.id}`, t.en); crestBy.set(`u:${t.id}`, t.crest ?? null); }
     /* 隊伍的識別碼:本站認得的用隊碼,認不得的用來源方的 team id。
        **不能用隊名當鍵** —— 名字的拼法會隨上游改,改了就對不回舊紀錄。 */
@@ -159,7 +159,7 @@ export async function renderPredict(host) {
              用 stage 不用日期:改期會讓日期變、讓已填的預測變孤兒;附加賽內部不會撞(準決賽兩回合主客相反、決賽兩隊來自不同組)。 */
           lg, zh: C.LEAGUES[lg].zh, meta: data.meta,
           fixtures: data.fixtures.map(f => (f.stage ? { ...f, keySuffix: f.stage } : f)),
-          nameBy: new Map((data.teams ?? []).map(t => [t.code, t.zh ?? t.en ?? t.code])),
+          nameBy: new Map((data.teams ?? []).map(t => [t.code, t.en ?? t.zh ?? t.code])),
           crestBy: new Map((data.teams ?? []).map(t => [t.code, t.crest ?? null])),
         };
       } catch { return null; }
