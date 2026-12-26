@@ -114783,8 +114783,8 @@
     ]
    },
    "away": {
-    "formation": "5-4-1",
-    "formationRaw": "5-4-1",
+    "formation": "5-3-2",
+    "formationRaw": "5-3-2",
     "rows": [
      [
       75692
@@ -114797,13 +114797,13 @@
       63733
      ],
      [
-      115105,
-      124944,
+      126110,
       308649,
-      126110
+      124944
      ],
      [
-      135764
+      135764,
+      115105
      ]
     ],
     "xi": [
@@ -114875,7 +114875,7 @@
       "playerId": null,
       "name": "Nilson Angulo",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -115010,7 +115010,7 @@
      }
     ]
    },
-   "clock": "05'00"
+   "clock": "07'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115019,7 +115019,7 @@
    "final": false,
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "homeId": 34,
    "awayId": 131,
@@ -115443,7 +115443,21 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "A",
+     "person": 112739,
+     "assist": null,
+     "team": 131,
+     "min": 6,
+     "label": "06'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 1
+    }
+   ],
    "timeline": {
     "cards": [],
     "subs": [],
@@ -115462,7 +115476,7 @@
      }
     ]
    },
-   "clock": "05'00"
+   "clock": "07'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -115926,7 +115940,7 @@
      }
     ]
    },
-   "clock": "05'00"
+   "clock": "08'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -116380,8 +116394,8 @@
      }
     ]
    },
-   "clock": "04'00"
+   "clock": "06'00"
   }
  },
- "fetchedAt": "2026-12-26T15:05:48.439Z"
+ "fetchedAt": "2026-12-26T15:08:09.685Z"
 }
