@@ -114567,7 +114567,7 @@
    "final": false,
    "score": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "homeId": 7,
    "awayId": 29,
@@ -114994,16 +114994,16 @@
    "goals": [
     {
      "side": "A",
-     "person": 115105,
-     "assist": 10361,
+     "person": 124944,
+     "assist": 135764,
      "team": 29,
-     "min": 41,
-     "label": "41'00",
-     "phase": "1",
+     "min": 70,
+     "label": "70'00",
+     "phase": "2",
      "type": "G",
      "kind": "G",
      "hs": 0,
-     "as": 1
+     "as": 2
     }
    ],
    "timeline": {
@@ -115110,7 +115110,7 @@
      }
     ]
    },
-   "clock": "68'00"
+   "clock": "70'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115577,6 +115577,15 @@
       "phase": "1",
       "kindRaw": "Y",
       "kind": "黃牌"
+     },
+     {
+      "person": 129259,
+      "team": 131,
+      "min": 70,
+      "label": "70'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
      }
     ],
     "subs": [
@@ -115651,6 +115660,24 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 134333,
+      "team": 131,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 145043,
+      "team": 131,
+      "min": 71,
+      "label": "71'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
@@ -115680,7 +115707,7 @@
      }
     ]
    },
-   "clock": "69'00"
+   "clock": "71'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -116247,7 +116274,7 @@
      }
     ]
    },
-   "clock": "69'00"
+   "clock": "71'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -116783,7 +116810,7 @@
      }
     ]
    },
-   "clock": "70'00"
+   "clock": "71'00"
   },
   "HUL|LIV": {
    "fixtureId": 129088,
@@ -117183,5 +117210,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T16:28:15.696Z"
+ "fetchedAt": "2026-12-26T16:30:36.764Z"
 }
