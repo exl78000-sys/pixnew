@@ -115027,7 +115027,26 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 112589,
+      "team": 7,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 128411,
+      "team": 7,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
      {
       "type": "PS",
@@ -115043,7 +115062,7 @@
      }
     ]
    },
-   "clock": "45+4'00"
+   "clock": "45'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115512,8 +115531,51 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 3894,
+      "team": 34,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 119362,
+      "team": 34,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 123594,
+      "team": 34,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 4818,
+      "team": 34,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
      {
       "type": "PS",
       "min": 0,
@@ -115525,10 +115587,16 @@
       "min": 45,
       "label": "45+3'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+3'00"
+   "clock": "45'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -115542,8 +115610,8 @@
    "homeId": 8,
    "awayId": 130,
    "home": {
-    "formation": "4-3-3",
-    "formationRaw": "4-3-3",
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
     "rows": [
      [
       8159
@@ -115555,14 +115623,16 @@
       51454
      ],
      [
-      63851,
       49308,
       16044
      ],
      [
       127644,
-      75735,
+      63851,
       32715
+     ],
+     [
+      75735
      ]
     ],
     "xi": [
@@ -115571,7 +115641,7 @@
       "playerId": null,
       "name": "Abdul Fatawu Issahaku",
       "shirt": 7,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -115634,7 +115704,7 @@
       "playerId": null,
       "name": "Jack Clarke",
       "shirt": 47,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -115977,6 +116047,12 @@
     "subs": [],
     "periods": [
      {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -115987,10 +116063,16 @@
       "min": 45,
       "label": "45+4'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+4'00"
+   "clock": "45'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -116455,6 +116537,12 @@
     "subs": [],
     "periods": [
      {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -116465,11 +116553,17 @@
       "min": 45,
       "label": "45+2'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+2'00"
+   "clock": "45'00"
   }
  },
- "fetchedAt": "2026-12-26T16:02:21.069Z"
+ "fetchedAt": "2026-12-26T16:04:41.565Z"
 }
