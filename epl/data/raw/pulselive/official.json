@@ -115940,8 +115940,8 @@
   "IPS|BRE": {
    "fixtureId": 129089,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 0,
     "away": 0
@@ -116567,12 +116567,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -116589,10 +116583,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+8'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+5'00"
+   "clock": "90+8'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-26T16:58:45.920Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -117697,5 +117704,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T16:56:25.762Z"
+ "fetchedAt": "2026-12-26T16:58:45.920Z"
 }
