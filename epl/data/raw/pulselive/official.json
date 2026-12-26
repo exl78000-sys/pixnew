@@ -113868,7 +113868,515 @@
     "retryCount": 0,
     "nextRetryAt": null
    }
+  },
+  "AVL|LEE": {
+   "fixtureId": 129083,
+   "kickoff": "2026-12-26T12:30:00.000Z",
+   "status": "L",
+   "final": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "homeId": 2,
+   "awayId": 9,
+   "home": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      125556
+     ],
+     [
+      13344,
+      25447,
+      8900,
+      51223
+     ],
+     [
+      25067,
+      4115
+     ],
+     [
+      51423,
+      26408,
+      304175
+     ],
+     [
+      110526
+     ]
+    ],
+    "xi": [
+     {
+      "id": 51223,
+      "playerId": null,
+      "name": "Ian Maatsen",
+      "shirt": 22,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 13344,
+      "playerId": null,
+      "name": "Matty Cash",
+      "shirt": 2,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 304175,
+      "playerId": null,
+      "name": "Johan Manzambi",
+      "shirt": 44,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 110526,
+      "playerId": null,
+      "name": "Nicolas Jackson",
+      "shirt": 11,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 125556,
+      "playerId": null,
+      "name": "Zion Suzuki",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 26408,
+      "playerId": null,
+      "name": "Emiliano Buendía",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Left/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 4115,
+      "playerId": null,
+      "name": "Ross Barkley",
+      "shirt": 6,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 51423,
+      "playerId": null,
+      "name": "John McGinn",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": true
+     },
+     {
+      "id": 25067,
+      "playerId": null,
+      "name": "Boubacar Kamara",
+      "shirt": 8,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 8900,
+      "playerId": null,
+      "name": "Tyrone Mings",
+      "shirt": 5,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 25447,
+      "playerId": null,
+      "name": "Taylor Harwood-Bellis",
+      "shirt": 4,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 107846,
+      "playerId": null,
+      "name": "Lamare Bogarde",
+      "shirt": 26,
+      "pos": "M",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 326851,
+      "playerId": null,
+      "name": "Brian Madjo",
+      "shirt": 39,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 124907,
+      "playerId": null,
+      "name": "George Hemmings",
+      "shirt": 53,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 69196,
+      "playerId": null,
+      "name": "Matteo Ruggeri",
+      "shirt": 13,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 142138,
+      "playerId": null,
+      "name": "Ibrahim Mbaye",
+      "shirt": 19,
+      "pos": "F",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 150800,
+      "playerId": null,
+      "name": "Modou Kéba Cissé",
+      "shirt": 48,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 21529,
+      "playerId": null,
+      "name": "Pau Torres",
+      "shirt": 14,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 20473,
+      "playerId": null,
+      "name": "Marco Bizot",
+      "shirt": 40,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 14164,
+      "playerId": null,
+      "name": "Aaron Wan-Bissaka",
+      "shirt": 29,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     }
+    ]
+   },
+   "away": {
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      32280
+     ],
+     [
+      13515,
+      12337,
+      114504
+     ],
+     [
+      14608,
+      115255,
+      126426,
+      68128
+     ],
+     [
+      14897,
+      13961
+     ],
+     [
+      9576
+     ]
+    ],
+    "xi": [
+     {
+      "id": 68128,
+      "playerId": null,
+      "name": "Melvin Bard",
+      "shirt": 26,
+      "pos": "M",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 14608,
+      "playerId": null,
+      "name": "Jayden Bogle",
+      "shirt": 2,
+      "pos": "M",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 115255,
+      "playerId": null,
+      "name": "Ilia Gruev",
+      "shirt": 44,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 13515,
+      "playerId": null,
+      "name": "James Justin",
+      "shirt": 24,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 12337,
+      "playerId": null,
+      "name": "Nico Elvedi",
+      "shirt": 30,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 13961,
+      "playerId": null,
+      "name": "Harry Wilson",
+      "shirt": 10,
+      "pos": "F",
+      "posInfo": "Right Winger",
+      "captain": false
+     },
+     {
+      "id": 32280,
+      "playerId": null,
+      "name": "James Trafford",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 14897,
+      "playerId": null,
+      "name": "Sean Longstaff",
+      "shirt": 8,
+      "pos": "F",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 114504,
+      "playerId": null,
+      "name": "Tarik Muharemovic",
+      "shirt": 5,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 9576,
+      "playerId": null,
+      "name": "Dominic Calvert-Lewin",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": true
+     },
+     {
+      "id": 126426,
+      "playerId": null,
+      "name": "Ao Tanaka",
+      "shirt": 22,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 145451,
+      "playerId": null,
+      "name": "Callum Mills",
+      "shirt": 72,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 144863,
+      "playerId": null,
+      "name": "Jean-Mattéo Bahoya",
+      "shirt": 23,
+      "pos": "F",
+      "posInfo": "Winger",
+      "captain": false
+     },
+     {
+      "id": 13796,
+      "playerId": null,
+      "name": "Joe Rodon",
+      "shirt": 6,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 13797,
+      "playerId": null,
+      "name": "Daniel James",
+      "shirt": 7,
+      "pos": "F",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 50151,
+      "playerId": null,
+      "name": "Jaka Bijol",
+      "shirt": 15,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 33162,
+      "playerId": null,
+      "name": "Noah Okafor",
+      "shirt": 19,
+      "pos": "F",
+      "posInfo": "Winger",
+      "captain": false
+     },
+     {
+      "id": 128977,
+      "playerId": null,
+      "name": "Alfie Cresswell",
+      "shirt": 50,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 14807,
+      "playerId": null,
+      "name": "Lukas Nmecha",
+      "shirt": 14,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 45237,
+      "playerId": null,
+      "name": "Michael Zetterer",
+      "shirt": 16,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     }
+    ]
+   },
+   "goals": [
+    {
+     "side": "H",
+     "person": 115255,
+     "assist": null,
+     "team": 2,
+     "min": 28,
+     "label": "28'00",
+     "phase": "1",
+     "type": "O",
+     "kind": "O",
+     "hs": 2,
+     "as": 0
+    }
+   ],
+   "timeline": {
+    "cards": [
+     {
+      "person": 68128,
+      "team": 9,
+      "min": 23,
+      "label": "23'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 13344,
+      "team": 2,
+      "min": 31,
+      "label": "31'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 25067,
+      "team": 2,
+      "min": 59,
+      "label": "59'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     }
+    ],
+    "subs": [],
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+1'00",
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
+     }
+    ]
+   },
+   "clock": "61'00"
   }
  },
- "fetchedAt": "2026-12-26T04:59:04.597Z"
+ "fetchedAt": "2026-12-26T13:49:16.484Z"
 }
