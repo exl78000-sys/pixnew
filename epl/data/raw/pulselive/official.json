@@ -115030,20 +115030,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+4'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+2'00"
+   "clock": "45+4'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115515,20 +115515,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+3'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+1'00"
+   "clock": "45+3'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -115977,20 +115977,20 @@
     "subs": [],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "1"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+4'00",
+      "phase": "1"
      }
     ]
    },
-   "clock": "45+2'00"
+   "clock": "45+4'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -116471,5 +116471,5 @@
    "clock": "45+2'00"
   }
  },
- "fetchedAt": "2026-12-26T15:48:11.815Z"
+ "fetchedAt": "2026-12-26T15:50:33.852Z"
 }
