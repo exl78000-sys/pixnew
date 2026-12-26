@@ -114563,7 +114563,7 @@
   "EVE|SUN": {
    "fixtureId": 129086,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -114572,9 +114572,31 @@
    "homeId": 7,
    "awayId": 29,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      4640
+     ],
+     [
+      128411,
+      8143,
+      66318,
+      24983
+     ],
+     [
+      134286,
+      25375
+     ],
+     [
+      112917,
+      14706,
+      4260
+     ],
+     [
+      143922
+     ]
+    ],
     "xi": [
      {
       "id": 8143,
@@ -114617,7 +114639,7 @@
       "playerId": null,
       "name": "Tyler Dibling",
       "shirt": 20,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -114644,7 +114666,7 @@
       "playerId": null,
       "name": "Merlin Röhl",
       "shirt": 34,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Attacking Midfielder",
       "captain": false
      },
@@ -114761,9 +114783,29 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "5-4-1",
+    "formationRaw": "5-4-1",
+    "rows": [
+     [
+      75692
+     ],
+     [
+      122126,
+      51199,
+      25892,
+      10361,
+      63733
+     ],
+     [
+      115105,
+      124944,
+      308649,
+      126110
+     ],
+     [
+      135764
+     ]
+    ],
     "xi": [
      {
       "id": 25892,
@@ -114802,15 +114844,6 @@
       "captain": false
      },
      {
-      "id": 135764,
-      "playerId": null,
-      "name": "Tymur Tutierov",
-      "shirt": 57,
-      "pos": "F",
-      "posInfo": "Centre Striker",
-      "captain": false
-     },
-     {
       "id": 51199,
       "playerId": null,
       "name": "Nordi Mukiele",
@@ -114824,7 +114857,7 @@
       "playerId": null,
       "name": "Luke O'Nien",
       "shirt": 13,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Centre Central Midfielder",
       "captain": true
      },
@@ -114842,7 +114875,7 @@
       "playerId": null,
       "name": "Nilson Angulo",
       "shirt": 10,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -114862,6 +114895,15 @@
       "shirt": 22,
       "pos": "G",
       "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 135764,
+      "playerId": null,
+      "name": "Tymur Tutierov",
+      "shirt": 57,
+      "pos": "F",
+      "posInfo": "Left Winger",
       "captain": false
      }
     ],
@@ -114953,14 +114995,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -114969,9 +115024,29 @@
    "homeId": 34,
    "awayId": 131,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-3-3",
+    "formationRaw": "4-3-3",
+    "rows": [
+     [
+      4985
+     ],
+     [
+      4880,
+      68651,
+      23793,
+      6712
+     ],
+     [
+      119362,
+      4818,
+      21614
+     ],
+     [
+      145495,
+      117763,
+      4717
+     ]
+    ],
     "xi": [
      {
       "id": 117763,
@@ -115158,9 +115233,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      75709
+     ],
+     [
+      50727,
+      134632,
+      33124,
+      20505
+     ],
+     [
+      22542,
+      129259
+     ],
+     [
+      143240,
+      112739,
+      67928
+     ],
+     [
+      145043
+     ]
+    ],
     "xi": [
      {
       "id": 143240,
@@ -115230,7 +115327,7 @@
       "playerId": null,
       "name": "Maxim De Cuyper",
       "shirt": 29,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -115350,14 +115447,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -115366,9 +115476,31 @@
    "homeId": 8,
    "awayId": 130,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      8159
+     ],
+     [
+      15154,
+      49884,
+      49308
+     ],
+     [
+      126111,
+      63851,
+      16044,
+      51454
+     ],
+     [
+      127644,
+      32715
+     ],
+     [
+      75735
+     ]
+    ],
     "xi": [
      {
       "id": 127644,
@@ -115411,7 +115543,7 @@
       "playerId": null,
       "name": "Leif Davis",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -115456,7 +115588,7 @@
       "playerId": null,
       "name": "Abdoul Ouattara",
       "shirt": 42,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -115465,7 +115597,7 @@
       "playerId": null,
       "name": "Azor Matusiwa",
       "shirt": 5,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Centre Defensive Midfielder",
       "captain": false
      }
@@ -115555,9 +115687,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      21317
+     ],
+     [
+      133460,
+      65987,
+      20113,
+      24369
+     ],
+     [
+      128891,
+      23194
+     ],
+     [
+      133890,
+      49731,
+      50460
+     ],
+     [
+      124052
+     ]
+    ],
     "xi": [
      {
       "id": 23194,
@@ -115582,7 +115736,7 @@
       "playerId": null,
       "name": "Jaidon Anthony",
       "shirt": 19,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -115600,7 +115754,7 @@
       "playerId": null,
       "name": "Dango Ouattara",
       "shirt": 11,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -115654,7 +115808,7 @@
       "playerId": null,
       "name": "Keane Lewis-Potter",
       "shirt": 23,
-      "pos": "F",
+      "pos": "D",
       "posInfo": "Striker",
       "captain": false
      }
@@ -115747,7 +115901,20 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
@@ -115763,9 +115930,31 @@
    "homeId": 21,
    "awayId": 127,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      123998
+     ],
+     [
+      32229,
+      76090,
+      75582,
+      126824
+     ],
+     [
+      71623,
+      119072
+     ],
+     [
+      51364,
+      8456,
+      134791
+     ],
+     [
+      10443
+     ]
+    ],
     "xi": [
      {
       "id": 119072,
@@ -115952,9 +116141,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      134403
+     ],
+     [
+      3512,
+      51942,
+      120109,
+      74965
+     ],
+     [
+      42894,
+      74976
+     ],
+     [
+      134234,
+      21519,
+      14846
+     ],
+     [
+      137832
+     ]
+    ],
     "xi": [
      {
       "id": 134403,
@@ -116149,5 +116360,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T14:58:47.102Z"
+ "fetchedAt": "2026-12-26T15:01:05.829Z"
 }
