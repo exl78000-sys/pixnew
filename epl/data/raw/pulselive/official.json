@@ -117309,7 +117309,7 @@
   "HUL|LIV": {
    "fixtureId": 129088,
    "kickoff": "2026-12-26T17:30:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -117318,9 +117318,29 @@
    "homeId": 41,
    "awayId": 10,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-3-3",
+    "formationRaw": "4-3-3",
+    "rows": [
+     [
+      55642
+     ],
+     [
+      108919,
+      10424,
+      4394,
+      133314
+     ],
+     [
+      8885,
+      75264,
+      21385
+     ],
+     [
+      137549,
+      338605,
+      21455
+     ]
+    ],
     "xi": [
      {
       "id": 338605,
@@ -117507,9 +117527,29 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-3-3",
+    "formationRaw": "4-3-3",
+    "rows": [
+     [
+      20559
+     ],
+     [
+      19919,
+      10651,
+      133104,
+      116665
+     ],
+     [
+      33231,
+      130665,
+      63633
+     ],
+     [
+      134796,
+      21737,
+      119386
+     ]
+    ],
     "xi": [
      {
       "id": 21737,
@@ -117554,7 +117594,7 @@
       "shirt": 2,
       "pos": "D",
       "posInfo": "Left/Centre/Right Central Defender",
-      "captain": false
+      "captain": true
      },
      {
       "id": 133104,
@@ -117699,10 +117739,23 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   }
  },
- "fetchedAt": "2026-12-26T17:31:06.340Z"
+ "fetchedAt": "2026-12-26T17:33:26.696Z"
 }
