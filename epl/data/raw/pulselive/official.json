@@ -115476,7 +115476,7 @@
      }
     ]
    },
-   "clock": "11'00"
+   "clock": "14'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -115940,7 +115940,7 @@
      }
     ]
    },
-   "clock": "12'00"
+   "clock": "15'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
@@ -115948,7 +115948,7 @@
    "status": "L",
    "final": false,
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "homeId": 21,
@@ -116375,7 +116375,21 @@
      }
     ]
    },
-   "goals": [],
+   "goals": [
+    {
+     "side": "H",
+     "person": 8456,
+     "assist": null,
+     "team": 21,
+     "min": 12,
+     "label": "12'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    }
+   ],
    "timeline": {
     "cards": [],
     "subs": [],
@@ -116394,8 +116408,8 @@
      }
     ]
    },
-   "clock": "11'00"
+   "clock": "14'00"
   }
  },
- "fetchedAt": "2026-12-26T15:12:53.484Z"
+ "fetchedAt": "2026-12-26T15:15:15.323Z"
 }
