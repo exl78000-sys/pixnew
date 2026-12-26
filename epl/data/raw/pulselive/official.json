@@ -115010,7 +115010,7 @@
      }
     ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115038,8 +115038,8 @@
      ],
      [
       119362,
-      4818,
-      21614
+      21614,
+      4818
      ],
      [
       145495,
@@ -115246,8 +115246,8 @@
       20505
      ],
      [
-      22542,
-      129259
+      129259,
+      22542
      ],
      [
       143240,
@@ -115462,7 +115462,7 @@
      }
     ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -115695,8 +115695,8 @@
      ],
      [
       133460,
-      65987,
       20113,
+      65987,
       24369
      ],
      [
@@ -115916,12 +115916,12 @@
      }
     ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "TOT|BOU": {
    "fixtureId": 129092,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -116158,9 +116158,9 @@
       74976
      ],
      [
+      14846,
       134234,
-      21519,
-      14846
+      21519
      ],
      [
       137832
@@ -116181,7 +116181,7 @@
       "playerId": null,
       "name": "Justin Kluivert",
       "shirt": 19,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -116235,7 +116235,7 @@
       "playerId": null,
       "name": "Rayan",
       "shirt": 37,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Centre/Right Striker",
       "captain": false
      },
@@ -116355,10 +116355,23 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "02'00"
   }
  },
- "fetchedAt": "2026-12-26T15:01:05.829Z"
+ "fetchedAt": "2026-12-26T15:03:27.742Z"
 }
