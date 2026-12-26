@@ -115034,6 +115034,15 @@
       "phase": "2",
       "kindRaw": "Y",
       "kind": "黃牌"
+     },
+     {
+      "person": 112589,
+      "team": 7,
+      "min": 62,
+      "label": "62'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
      }
     ],
     "subs": [
@@ -115101,7 +115110,7 @@
      }
     ]
    },
-   "clock": "61'00"
+   "clock": "64'00"
   },
   "FUL|BHA": {
    "fixtureId": 129087,
@@ -115606,6 +115615,42 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 119364,
+      "team": 34,
+      "min": 62,
+      "label": "62'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 145495,
+      "team": 34,
+      "min": 62,
+      "label": "62'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 126175,
+      "team": 131,
+      "min": 63,
+      "label": "63'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 20505,
+      "team": 131,
+      "min": 63,
+      "label": "63'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
@@ -115635,7 +115680,7 @@
      }
     ]
    },
-   "clock": "62'00"
+   "clock": "65'00"
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -116621,7 +116666,7 @@
     ],
     "subs": [
      {
-      "person": 33032,
+      "person": 118080,
       "team": 127,
       "min": 62,
       "label": "62'00",
@@ -116630,10 +116675,28 @@
       "dir": "on"
      },
      {
-      "person": 137832,
+      "person": 21519,
       "team": 127,
       "min": 62,
       "label": "62'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 33032,
+      "team": 127,
+      "min": 63,
+      "label": "63'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 137832,
+      "team": 127,
+      "min": 63,
+      "label": "63'00",
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
@@ -116666,7 +116729,7 @@
      }
     ]
    },
-   "clock": "62'00"
+   "clock": "65'00"
   },
   "HUL|LIV": {
    "fixtureId": 129088,
@@ -117066,5 +117129,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T16:21:10.984Z"
+ "fetchedAt": "2026-12-26T16:23:32.247Z"
 }
