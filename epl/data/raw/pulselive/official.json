@@ -114563,8 +114563,8 @@
   "EVE|SUN": {
    "fixtureId": 129086,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 0,
     "away": 2
@@ -114994,6 +114994,19 @@
    "goals": [
     {
      "side": "A",
+     "person": 115105,
+     "assist": 10361,
+     "team": 29,
+     "min": 41,
+     "label": "41'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "side": "A",
      "person": 124944,
      "assist": 135764,
      "team": 29,
@@ -115040,6 +115053,15 @@
       "team": 7,
       "min": 62,
       "label": "62'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 8143,
+      "team": 7,
+      "min": 90,
+      "label": "90+1'00",
       "phase": "2",
       "kindRaw": "Y",
       "kind": "黃牌"
@@ -115139,12 +115161,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -115161,16 +115177,29 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+4'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+1'00"
+   "clock": "90+4'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-26T16:56:25.444Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "FUL|BHA": {
    "fixtureId": 129087,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 0,
     "away": 4
@@ -115600,6 +115629,45 @@
    "goals": [
     {
      "side": "A",
+     "person": 112739,
+     "assist": null,
+     "team": 131,
+     "min": 6,
+     "label": "06'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 1
+    },
+    {
+     "side": "A",
+     "person": 112739,
+     "assist": 67928,
+     "team": 131,
+     "min": 50,
+     "label": "50'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 2
+    },
+    {
+     "side": "A",
+     "person": 145043,
+     "assist": 20505,
+     "team": 131,
+     "min": 57,
+     "label": "57'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 0,
+     "as": 3
+    },
+    {
+     "side": "A",
      "person": 134333,
      "assist": null,
      "team": 131,
@@ -115835,12 +115903,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -115857,10 +115919,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+5'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+3'00"
+   "clock": "90+5'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-26T16:56:25.604Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "IPS|BRE": {
    "fixtureId": 129089,
@@ -116522,8 +116597,8 @@
   "TOT|BOU": {
    "fixtureId": 129092,
    "kickoff": "2026-12-26T15:00:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 1,
     "away": 0
@@ -117190,12 +117265,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -117212,10 +117281,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+6'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+4'00"
+   "clock": "90+6'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-26T16:56:25.762Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "HUL|LIV": {
    "fixtureId": 129088,
@@ -117615,5 +117697,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T16:54:04.178Z"
+ "fetchedAt": "2026-12-26T16:56:25.762Z"
 }
