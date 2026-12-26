@@ -113872,8 +113872,8 @@
   "AVL|LEE": {
    "fixtureId": 129083,
    "kickoff": "2026-12-26T12:30:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 2,
     "away": 0
@@ -114305,6 +114305,19 @@
    "goals": [
     {
      "side": "H",
+     "person": 110526,
+     "assist": 304175,
+     "team": 2,
+     "min": 16,
+     "label": "16'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "H",
      "person": 115255,
      "assist": null,
      "team": 2,
@@ -114473,15 +114486,45 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 124907,
+      "team": 2,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 51423,
+      "team": 2,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 69196,
+      "team": 2,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 51223,
+      "team": 2,
+      "min": 90,
+      "label": "90+2'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
-     {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
      {
       "type": "PS",
       "min": 0,
@@ -114499,10 +114542,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+4'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "89'00"
+   "clock": "90+4'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2026-12-26T14:24:03.997Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "EVE|SUN": {
    "fixtureId": 129086,
@@ -116093,5 +116149,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2026-12-26T14:21:44.531Z"
+ "fetchedAt": "2026-12-26T14:24:03.997Z"
 }
