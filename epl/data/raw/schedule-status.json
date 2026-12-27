@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2026-12-26T17:28:38.258Z",
+ "fetchedAt": "2026-12-27T04:44:55.134Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 380,
    "matches": [
     {
@@ -1991,16 +1991,24 @@
      "home": "HUL",
      "away": "LIV",
      "utcDate": "2026-12-26T17:30:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      1,
+      1
+     ]
     },
     {
      "fdId": 560707,
      "home": "NEW",
      "away": "MCI",
      "utcDate": "2026-12-26T20:00:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "fdId": 560706,
@@ -3709,7 +3717,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 552,
    "matches": [
     {
@@ -9235,7 +9243,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 380,
    "matches": [
     {
@@ -12969,7 +12977,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 306,
    "matches": [
     {
@@ -15927,7 +15935,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 380,
    "matches": [
     {
@@ -19613,7 +19621,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2026-12-26T17:28:38.258Z",
+   "fetchedAt": "2026-12-27T04:44:55.134Z",
    "count": 306,
    "matches": [
     {
