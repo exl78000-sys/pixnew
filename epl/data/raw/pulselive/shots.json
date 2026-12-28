@@ -2055,21 +2055,40 @@
   },
   "MUN|NFO": {
    "fixtureId": 129090,
-   "fetchedAt": "2026-12-27T17:49:00.376Z",
-   "final": false,
+   "fetchedAt": "2026-12-27T18:25:59.352Z",
+   "final": true,
    "home": {
-    "total": 12,
+    "total": 16,
     "on": 3,
-    "off": 3,
-    "blocked": 6,
-    "reported": 12
+    "off": 6,
+    "blocked": 7,
+    "reported": 16
    },
    "away": {
-    "total": 3,
+    "total": 13,
+    "on": 4,
+    "off": 8,
+    "blocked": 1,
+    "reported": 13
+   }
+  },
+  "CRY|ARS": {
+   "fixtureId": 129085,
+   "fetchedAt": "2026-12-27T20:56:00.586Z",
+   "final": true,
+   "home": {
+    "total": 6,
     "on": 1,
+    "off": 1,
+    "blocked": 4,
+    "reported": 6
+   },
+   "away": {
+    "total": 9,
+    "on": 7,
     "off": 2,
     "blocked": 0,
-    "reported": 3
+    "reported": 9
    }
   }
  }
