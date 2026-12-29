@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2026-12-29T06:16:45.198Z",
+ "fetchedAt": "2026-12-29T19:43:56.146Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2026-12-28T22:05:56.027Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 380,
    "matches": [
     {
@@ -2051,7 +2051,7 @@
      "home": "HUL",
      "away": "LEE",
      "utcDate": "2026-12-29T19:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 18
     },
     {
@@ -2059,7 +2059,7 @@
      "home": "TOT",
      "away": "BHA",
      "utcDate": "2026-12-29T19:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 18
     },
     {
@@ -3729,7 +3729,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2026-12-29T06:16:45.198Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 552,
    "matches": [
     {
@@ -7049,7 +7049,7 @@
      "home": "WRE",
      "away": "BLB",
      "utcDate": "2026-12-29T18:00:00Z",
-     "status": "SCHEDULED",
+     "status": "IN_PLAY",
      "matchday": 24
     },
     {
@@ -9255,7 +9255,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2026-12-29T06:16:45.198Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 380,
    "matches": [
     {
@@ -11483,83 +11483,83 @@
      "matchday": 19
     },
     {
-     "fdId": 564818,
-     "home": "MAL",
-     "away": "RMA",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564819,
-     "home": "BAR",
-     "away": "ELC",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
+     "fdId": 564822,
+     "home": "LEV",
+     "away": "ESP",
+     "utcDate": "2027-01-15T20:00:00Z",
+     "status": "TIMED",
      "matchday": 20
     },
     {
      "fdId": 564820,
      "home": "VIL",
      "away": "ALA",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564821,
-     "home": "RAC",
-     "away": "OSA",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564822,
-     "home": "LEV",
-     "away": "ESP",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564823,
-     "home": "CEL",
-     "away": "VAL",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564824,
-     "home": "GET",
-     "away": "ATH",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564825,
-     "home": "RAY",
-     "away": "SEV",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
-     "matchday": 20
-    },
-    {
-     "fdId": 564826,
-     "home": "BET",
-     "away": "DEP",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
+     "utcDate": "2027-01-16T13:00:00Z",
+     "status": "TIMED",
      "matchday": 20
     },
     {
      "fdId": 564827,
      "home": "ATM",
      "away": "RSO",
-     "utcDate": "2027-01-17T00:00:00Z",
-     "status": "SCHEDULED",
+     "utcDate": "2027-01-16T15:15:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564826,
+     "home": "BET",
+     "away": "DEP",
+     "utcDate": "2027-01-16T17:30:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564818,
+     "home": "MAL",
+     "away": "RMA",
+     "utcDate": "2027-01-16T20:00:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564824,
+     "home": "GET",
+     "away": "ATH",
+     "utcDate": "2027-01-17T13:00:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564819,
+     "home": "BAR",
+     "away": "ELC",
+     "utcDate": "2027-01-17T15:15:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564825,
+     "home": "RAY",
+     "away": "SEV",
+     "utcDate": "2027-01-17T17:30:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564823,
+     "home": "CEL",
+     "away": "VAL",
+     "utcDate": "2027-01-17T20:00:00Z",
+     "status": "TIMED",
+     "matchday": 20
+    },
+    {
+     "fdId": 564821,
+     "home": "RAC",
+     "away": "OSA",
+     "utcDate": "2027-01-18T20:00:00Z",
+     "status": "TIMED",
      "matchday": 20
     },
     {
@@ -12989,7 +12989,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2026-12-29T06:16:45.198Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 306,
    "matches": [
     {
@@ -15947,7 +15947,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2026-12-29T06:16:45.198Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 380,
    "matches": [
     {
@@ -19633,7 +19633,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2026-12-29T06:16:45.198Z",
+   "fetchedAt": "2026-12-29T19:43:56.146Z",
    "count": 306,
    "matches": [
     {
@@ -33537,6 +33537,106 @@
    "from": "2027-01-23T14:00:00Z",
    "to": "2027-01-24T11:30:00Z",
    "detectedAt": "2026-12-23T16:49:19.437Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564822,
+   "home": "LEV",
+   "away": "ESP",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-15T20:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564820,
+   "home": "VIL",
+   "away": "ALA",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-16T13:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564827,
+   "home": "ATM",
+   "away": "RSO",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-16T15:15:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564826,
+   "home": "BET",
+   "away": "DEP",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-16T17:30:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564818,
+   "home": "MAL",
+   "away": "RMA",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-16T20:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564824,
+   "home": "GET",
+   "away": "ATH",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-17T13:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564819,
+   "home": "BAR",
+   "away": "ELC",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-17T15:15:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564825,
+   "home": "RAY",
+   "away": "SEV",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-17T17:30:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564823,
+   "home": "CEL",
+   "away": "VAL",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-17T20:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
+  },
+  {
+   "league": "es1",
+   "kind": "rescheduled",
+   "fdId": 564821,
+   "home": "RAC",
+   "away": "OSA",
+   "from": "2027-01-17T00:00:00Z",
+   "to": "2027-01-18T20:00:00Z",
+   "detectedAt": "2026-12-29T19:43:56.146Z"
   }
  ]
 }
