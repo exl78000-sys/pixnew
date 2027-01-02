@@ -2321,7 +2321,7 @@
   },
   "ARS|IPS": {
    "fixtureId": 129103,
-   "fetchedAt": "2027-01-02T15:10:50.075Z",
+   "fetchedAt": "2027-01-02T15:13:18.858Z",
    "final": false,
    "home": {
     "total": 1,
@@ -2340,7 +2340,7 @@
   },
   "BRE|CRY": {
    "fixtureId": 129105,
-   "fetchedAt": "2027-01-02T15:10:50.486Z",
+   "fetchedAt": "2027-01-02T15:13:19.343Z",
    "final": false,
    "home": {
     "total": 0,
@@ -2349,22 +2349,23 @@
     "blocked": 0
    },
    "away": {
-    "total": 0,
-    "on": 0,
-    "off": 0,
-    "blocked": 0
+    "total": 3,
+    "on": 1,
+    "off": 1,
+    "blocked": 1,
+    "reported": 3
    }
   },
   "LIV|COV": {
    "fixtureId": 129109,
-   "fetchedAt": "2027-01-02T15:10:50.897Z",
+   "fetchedAt": "2027-01-02T15:13:19.826Z",
    "final": false,
    "home": {
-    "total": 1,
+    "total": 2,
     "on": 1,
     "off": 0,
-    "blocked": 0,
-    "reported": 1
+    "blocked": 1,
+    "reported": 2
    },
    "away": {
     "total": 0,
@@ -2375,7 +2376,7 @@
   },
   "NFO|FUL": {
    "fixtureId": 129111,
-   "fetchedAt": "2027-01-02T15:10:51.308Z",
+   "fetchedAt": "2027-01-02T15:13:20.307Z",
    "final": false,
    "home": {
     "total": 3,
@@ -2393,19 +2394,21 @@
   },
   "SUN|HUL": {
    "fixtureId": 129112,
-   "fetchedAt": "2027-01-02T15:10:51.719Z",
+   "fetchedAt": "2027-01-02T15:13:20.793Z",
    "final": false,
    "home": {
-    "total": 0,
-    "on": 0,
+    "total": 2,
+    "on": 1,
     "off": 0,
-    "blocked": 0
+    "blocked": 1,
+    "reported": 2
    },
    "away": {
-    "total": 0,
-    "on": 0,
+    "total": 1,
+    "on": 1,
     "off": 0,
-    "blocked": 0
+    "blocked": 0,
+    "reported": 1
    }
   }
  }
