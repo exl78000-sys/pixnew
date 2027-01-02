@@ -1,5 +1,5 @@
-import * as C from './core.js?v=1359de97';
-import { mountMyStrip } from './my-strip.js?v=39310ffd';
+import * as C from './core.js?v=e78888a3';
+import { mountMyStrip } from './my-strip.js?v=b062796a';
 import { matchTag, pickToday, TAG_RULES } from './today.js?v=51d10034';
 
 const app = document.getElementById('app');

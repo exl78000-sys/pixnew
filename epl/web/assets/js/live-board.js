@@ -1,7 +1,7 @@
-import * as C from './core.js?v=1359de97';
+import * as C from './core.js?v=e78888a3';
 import { followedIn } from './follow.js?v=02130043';
-import { mountSimTable } from './sim-table.js?v=37edf81f';
-import { mountWhatIf } from './whatif-view.js?v=49f1550d';
+import { mountSimTable } from './sim-table.js?v=c8be74df';
+import { mountWhatIf } from './whatif-view.js?v=885d124f';
 
 /* 聯賽頁的「比賽現況」與積分榜(2026-11-07,使用者:「聯賽跟實時戰況如何簡化合併?」→「併成一頁」)。
 

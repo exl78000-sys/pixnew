@@ -1,6 +1,6 @@
-import * as C from './core.js?v=1359de97';
+import * as C from './core.js?v=e78888a3';
 
-import { renderCrossLeague, otherHits, playerLeagues } from './allplayers-view.js?v=835e1ec5';
+import { renderCrossLeague, otherHits, playerLeagues } from './allplayers-view.js?v=2b42ef9e';
 
 const app = document.getElementById('app');
 
@@ -358,19 +358,16 @@ try {
     };
 
     /* 完整頁,不是抽屜(2026-09-04,使用者要求):整頁換成這個球員,上方留回列表與回球隊的路 */
-    playerPage(`${C.playerPhoto(p, 56)} ${C.esc(p.fullName ?? p.name)}`, `${t.en}・${p.posZh}`, `
-      <div class="card">
-        <div class="spread">
-          <div><div style="font-size:19px;font-weight:800">${C.esc(p.fullName)}</div>
-            <div class="small muted">${p.posZh}・${p.age ?? '?'} 歲・${t.en}
-              ${p.squadNumber ? `・背號 ${p.squadNumber}${C.numberSourceMark(p)}` : ''}・£${p.price.toFixed(1)}m</div></div>
-          ${p.status !== 'a' ? `<span class="pill bad">${p.statusZh}</span>` : '<span class="pill accent">可出賽</span>'}
-        </div>
+    /* 名字、位置、球隊只講一次(2027-01-02):原本頁首一次、底下第一張卡又一次,手機第一屏一半是重複的 */
+    const personNotes = `
         ${p.news ? `<div class="note" style="margin-top:10px">${C.esc(p.news)}</div>` : ''}
         ${p.transferred ? `<div class="note info" style="margin-top:10px">上季效力 ${C.name(p.lastTeam)},本季已加盟 ${t.en};下方數據為在原隊的表現。</div>` : ''}
         ${p.teamSource === 'official' ? `<div class="note info" style="margin-top:10px">本季所屬球隊依<b>英超官方正式名單</b>:FPL 名冊仍把他列在 ${C.esc(C.name(p.fplTeam))},官方正式名單本季把他列在 ${t.en}。</div>` : ''}
-        ${p.isNewFace ? '<div class="note info" style="margin-top:10px">上季沒有英超出場紀錄(新援、新秀或長期缺陣),沒有可比較的數據。</div>' : ''}
-      </div>
+        ${p.isNewFace ? '<div class="note info" style="margin-top:10px">上季沒有英超出場紀錄(新援、新秀或長期缺陣),沒有可比較的數據。</div>' : ''}`;
+    playerPage(`${C.playerPhoto(p, 56)} ${C.esc(p.fullName ?? p.name)}
+        ${p.status !== 'a' ? `<span class="pill bad">${p.statusZh}</span>` : '<span class="pill accent">可出賽</span>'}`,
+      `${t.en}・${p.posZh}・${p.age ?? '?'} 歲${p.squadNumber ? `・背號 ${p.squadNumber}${C.numberSourceMark(p)}` : ''}・£${p.price.toFixed(1)}m`, `
+      ${personNotes.trim()}
 
       ${(() => {
         const useCurrent = mode === 'current' && p.radarCurrent && p.qualifiedCurrent;
@@ -455,7 +452,7 @@ function playerPage(title, sub, body, { code = null, league = 'pl' } = {}) {
     <div class="page-head">
       <div class="row small" style="gap:12px;margin-bottom:6px"><a href="${C.link('players')}">← 球員列表</a></div>
       <h1 class="row" style="gap:10px;align-items:center">${title}</h1>
-      <p>${sub}</p>
+      <p data-no-tidy>${sub}</p>
     </div>
     <div class="player-page">${body}<div id="playerLog"></div></div>`;
   window.scrollTo(0, 0);
@@ -778,11 +775,7 @@ function renderUnderstat({ meta, clubs = [], teams = [], players, leaders }) {
     const radar = p.radar ? `<div class="card"><h3>能力雷達 <span class="dim tiny">${C.esc(season)}</span></h3>
       ${C.radar([{ name: p.name, color: C.team(primaryCode).colors?.[0] ?? '#00ff85', values: p.radar }], { size: 300 })}
       <div class="tiny dim center">與同季、同位置且達 ${leaders.minMinutes} 分鐘門檻的${C.esc(LZ)}球員相比</div></div>` : '';
-    playerPage(`${C.playerPhoto(photoPlayer, 56)} ${C.esc(p.name)}`, `${teamLabel}・資料來源 ${SRC}`, `
-      <div class="card"><div class="spread"><div>
-        <div style="font-size:19px;font-weight:800">${C.esc(p.name)}</div>
-        <div class="small muted">${teamLabel}・資料來源 ${SRC}</div>
-      </div><span class="pill info">${C.esc(p.season)}</span></div></div>
+    playerPage(`${C.playerPhoto(photoPlayer, 56)} ${C.esc(p.name)} <span class="pill info">${C.esc(p.season)}</span>`, `${teamLabel} 資料來源 ${SRC}`, `
       <div class="card"><h3>基本資料</h3>${info}</div>
       <div class="card"><h3>表現數據</h3>${performance}</div>
       <div class="card"><h3>進階數據</h3>${advanced}</div>

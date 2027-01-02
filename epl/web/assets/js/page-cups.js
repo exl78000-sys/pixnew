@@ -1,7 +1,7 @@
-import * as C from './core.js?v=1359de97';
+import * as C from './core.js?v=e78888a3';
 import { followedAnywhere } from './follow.js?v=02130043';
-import { renderUclView } from './ucl-view.js?v=8c2611b4';
-import { renderIntlView } from './intl-view.js?v=015b7425';
+import { renderUclView } from './ucl-view.js?v=1898778e';
+import { renderIntlView } from './intl-view.js?v=9b1aafca';
 
 const app = document.getElementById('app');
 
@@ -318,11 +318,12 @@ function runsTable(runs) {
     { key: 'stage', label: '打到哪一輪', value: r => r.lastPlayedOrder, num: true,
       title: '最後一場已完賽比賽所在的輪次',
       render: r => `<span class="small nowrap">${C.esc(C.cupStageZh(r.lastPlayedStage) ?? '尚未出賽')}</span>` },
+    /* 狀態排在場次前面:手機放不下整列,讀者要的是「還在不在」,不是勝場數 */
+    { key: 'status', label: '目前狀態', value: r => (r.out ? 0 : r.nextStage ? 2 : 1), sortable: false, left: true,
+      render: status },
     { key: 'played', label: '已賽', value: r => r.played, num: true },
     { key: 'wins', label: '勝場', value: r => r.wins, num: true,
       title: 'PK 大戰勝出也算勝場 —— 盃賽的晉級就是這樣算的' },
-    { key: 'status', label: '目前狀態', value: r => (r.out ? 0 : r.nextStage ? 2 : 1), sortable: false, left: true,
-      render: status },
   ], { sortKey: 'stage', desc: true, onRow: r => C.go('teams', { code: r.code }) });
 }
 

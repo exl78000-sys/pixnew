@@ -1,8 +1,8 @@
-import * as C from './core.js?v=1359de97';
-import { mountFixtureList } from './fixture-list.js?v=c8c695ea';
+import * as C from './core.js?v=e78888a3';
+import { mountFixtureList } from './fixture-list.js?v=09b8a3c9';
 import { followedIn, bindFollowStars, followStar } from './follow.js?v=02130043';
-import { mountLiveBoard } from './live-board.js?v=9c92c8fb';
-import { renderNewsView } from './news-view.js?v=aa29204c';
+import { mountLiveBoard } from './live-board.js?v=610e5fb8';
+import { renderNewsView } from './news-view.js?v=40f252d3';
 
 const app = document.getElementById('app');
 

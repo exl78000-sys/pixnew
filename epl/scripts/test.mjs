@@ -2019,6 +2019,32 @@ async function checkMatchdayDefault() {
     stageCases.push(['盃賽頁、總覽、盃賽單場頁印輪次都經過 cupStageZh(不直接印上游英文)',
       !/C\.esc\((?:round|champ|r|first)\.(?:stage|nextStage|lastPlayedStage|out)\)/.test(cupJs)]);
   }
+  /* 圖表在手機上要換小畫布(2027-01-02):照 1000 寬畫再整張縮小,刻度的字只剩 3.8px。
+     真的拿手機寬度各畫一次,量畫布寬與最小的字;桌機的畫布不准跟著變小。 */
+  {
+    const was = globalThis.innerWidth;
+    const rows = [...Array(38)].map((_, i) => ({ round: i + 1, rps: 0.2 + (i % 5) / 50, games: 10, hitRate: 0.5 }));
+    const draw = () => ({
+      散點: V.scatter([{ x: 1, y: 1, code: 'A' }, { x: 2, y: 3, code: 'B' }], { w: 560, h: 460 }),
+      校準: V.calibrationChart([{ n: 5, predicted: 0.4, actual: 0.5 }], { w: 520, h: 520 }),
+      逐輪: V.roundChart(rows, { baseline: 0.22 }),
+      Elo: V.eloTrend([{ r: 1500, date: '2026-08-01' }, { r: 1520, date: '2026-09-01' }]),
+    });
+    // 手機卡片內寬約 328px;字在畫面上的大小 = font-size × 328 ÷ 畫布寬
+    const tiny = o => Object.entries(o).filter(([, svg]) => {
+      const w = +svg.match(/viewBox="0 0 (\d+)/)[1];
+      return Math.min(...[...svg.matchAll(/font-size="([\d.]+)"/g)].map(m => +m[1])) * 328 / w < 9;
+    }).map(([k]) => k);
+    globalThis.innerWidth = 390;
+    const phone = tiny(draw());
+    globalThis.innerWidth = 1280;
+    const desk = Object.values(draw()).map(v => +v.match(/viewBox="0 0 (\d+)/)[1]);
+    if (was === undefined) delete globalThis.innerWidth; else globalThis.innerWidth = was;
+    stageCases.push([`圖表在手機上的字不小於 9px${phone.length ? `(太小:${phone.join('、')})` : ''}`, phone.length === 0]);
+    stageCases.push(['圖表在桌機維持原本的畫布', desk.join() === '560,520,1000,760']);
+    const mv = readFileSync(join(ROOT, 'web/assets/js/model-view.js'), 'utf8');
+    stageCases.push(['模型頁的「模型 vs 市場」圖也走 chartBox', /function vsChart[\s\S]{0,120}C\.chartBox\(/.test(mv)]);
+  }
   const at = iso => Date.parse(iso);
   const md1 = [
     { matchday: 1, kickoff: '2026-09-08T16:45:00Z', played: true, status: 'FINISHED' },

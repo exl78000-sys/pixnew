@@ -1139,6 +1139,10 @@ input:focus-visible, tbody tr.clickable:focus-visible {
 table.tfold:not(.open) tbody tr:nth-child(n+7) { display: none; }
 @media (max-width: 640px) {
   .team-card { padding: 12px 14px; }
+  /* 四個數字一排(次要的灰字掉到下一行),一張從 176 變 130px 左右,二十張少捲一屏 */
+  .team-card-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 8px; margin-top: 10px; }
+  .team-card-stats .mono { font-size: 14px; }
+  .team-card-stats .mono .dim { display: block; }
   .team-card > :nth-child(n+3) { display: none; }
 }
 /* 盃賽逐輪賽果:收起來的輪次只剩標題那一行 */

@@ -1,4 +1,4 @@
-import * as C from './core.js?v=1359de97';
+import * as C from './core.js?v=e78888a3';
 
 /* 模型驗證(2026-11-07 抽出來;page-model.js 依 view 畫它或足球知識,兩個都是聯賽分頁的一格)。
    內容原樣搬過來,只是改成 render 函式、畫進呼叫端給的容器 —— 跟 knowledge-view / ucl-view 同一個做法。
@@ -90,8 +90,10 @@ try {
   const mktRoundsWon = mkt.available ? mkt.byRound.filter(r => r.modelRps <= r.marketRps).length : 0;
 
   // 逐輪雙線圖:模型與市場的 RPS(都是越低越好)。只在這頁用,放這裡不進 core。
-  function vsChart(rows, { w = 1000, h = 320 } = {}) {
-    const pad = { l: 58, r: 22, t: 30, b: 46 };
+  function vsChart(rows) {
+    const { w, h } = C.chartBox(1000, 320, 240);
+    const narrow = C.chartNarrow();
+    const pad = { l: narrow ? 46 : 58, r: narrow ? 10 : 22, t: 30, b: narrow ? 28 : 46 };
     const vals = rows.flatMap(r => [r.modelRps, r.marketRps]);
     const lo = Math.min(...vals) * 0.9, hi = Math.max(...vals) * 1.08;
     const X = i => pad.l + (i / Math.max(1, rows.length - 1)) * (w - pad.l - pad.r);
@@ -109,7 +111,7 @@ try {
         fill="${color}" stroke="var(--panel-solid)" stroke-width="1.2"><title>第 ${r.round} 輪・${key === 'modelRps' ? '模型' : '市場'} RPS ${r[key]}</title></circle>`).join('');
       return `<path d="${d}" fill="none" stroke="${color}" stroke-width="2"/>${dots}`;
     };
-    const xLabels = rows.filter((_, i) => i % 5 === 0 || i === rows.length - 1)
+    const xLabels = rows.filter((_, i) => (i % 5 === 0 && rows.length - 1 - i >= 3) || i === rows.length - 1)
       .map(r => `<text x="${X(rows.indexOf(r)).toFixed(1)}" y="${h - pad.b + 20}" text-anchor="middle"
         font-size="11.5" fill="var(--ink-3)">${r.round}</text>`).join('');
     // 圖例(兩個系列一定要有,不能只靠顏色)
@@ -118,7 +120,7 @@ try {
       <text x="${pad.l + 28}" y="18" font-size="11.5" fill="var(--ink-2)">模型</text>
       <line x1="${pad.l + 76}" y1="14" x2="${pad.l + 98}" y2="14" stroke="var(--draw)" stroke-width="2"/>
       <text x="${pad.l + 104}" y="18" font-size="11.5" fill="var(--ink-2)">市場(收盤盤口)</text>
-      <text x="${w - pad.r}" y="18" text-anchor="end" font-size="11.5" fill="var(--ink-3)">RPS 越低越好</text>`;
+      <text x="${w - pad.r}" y="18" text-anchor="end" font-size="11.5" fill="var(--ink-3)">${narrow ? '' : 'RPS '}越低越好</text>`;
     return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto" role="img" aria-label="模型與市場逐輪 RPS 對照">
       ${grid}${legend}${path('marketRps', 'var(--draw)')}${path('modelRps', 'var(--accent)')}${xLabels}</svg>`;
   }

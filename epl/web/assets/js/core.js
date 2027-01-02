@@ -2287,9 +2287,16 @@ export function scoreHeat(grid, homeCode, awayCode) {
     <table class="heat">${head}${rowsHtml}</table>`;
 }
 
+/* 圖表的畫布大小。圖是照畫布畫好再整張縮放的:1000 寬的畫布塞進 330px 的手機卡片,11.5 的字只剩 3.8px,
+   讀不到刻度也讀不到圖例(2027-01-02 量到)。手機改用跟卡片差不多寬的畫布,縮放比接近 1,字就是原本的大小。
+   nh 是手機上的高度。Node(測試、打包)沒有 innerWidth,走桌機那一份。 */
+export const chartNarrow = () => typeof innerWidth === 'number' && innerWidth <= 640;
+export const chartBox = (w, h, nh) => (chartNarrow() ? { w: 340, h: nh } : { w, h });
+
 /* ── 散點圖 ─────────────────────────── */
-export function scatter(points, { w = 1000, h = 470, xLabel = '', yLabel = '', invertY = false, quadrants = true } = {}) {
-  const pad = { l: 58, r: 22, t: 20, b: 46 };
+export function scatter(points, { w: w0 = 1000, h: h0 = 470, xLabel = '', yLabel = '', invertY = false, quadrants = true } = {}) {
+  const { w, h } = chartBox(w0, h0, 340);
+  const pad = chartNarrow() ? { l: 28, r: 8, t: 12, b: 34 } : { l: 58, r: 22, t: 20, b: 46 };
   const xs = points.map(p => p.x), ys = points.map(p => p.y);
   const pad10 = (lo, hi) => { const d = (hi - lo) * 0.12 || 1; return [lo - d, hi + d]; };
   const [x0, x1] = pad10(Math.min(...xs), Math.max(...xs));
@@ -2327,7 +2334,8 @@ export function scatter(points, { w = 1000, h = 470, xLabel = '', yLabel = '', i
    問題:「模型說 70% 會贏的比賽,實際是不是真的贏了 70%?」
    形式:預測值對實際值的散點 + y=x 參考線;點的大小代表樣本數。
    單一序列,所以不需要類別配色,也不需要圖例(標題已說明是什麼)。 */
-export function calibrationChart(bins, { w = 620, h = 620 } = {}) {
+export function calibrationChart(bins, { w: w0 = 620, h: h0 = 620 } = {}) {
+  const { w, h } = chartBox(w0, h0, 340);
   const pad = { l: 62, r: 20, t: 20, b: 56 };
   const X = v => pad.l + v * (w - pad.l - pad.r);
   const Y = v => h - pad.b - v * (h - pad.t - pad.b);
@@ -2366,9 +2374,10 @@ export function calibrationChart(bins, { w = 620, h = 620 } = {}) {
 
 /* ── 逐輪折線圖 ─────────────────────────
    單一序列 + 一條基準線參考,同樣不需要圖例。 */
-export function roundChart(rows, { w = 1000, h = 340, baseline = null, valueKey = 'rps', lower = true } = {}) {
+export function roundChart(rows, { w: w0 = 1000, h: h0 = 340, baseline = null, valueKey = 'rps', lower = true } = {}) {
+  const { w, h } = chartBox(w0, h0, 250);
   // 頂端留一條給基準線圖例用的空白帶,標註就不會壓到折線
-  const pad = { l: 58, r: 22, t: baseline === null ? 20 : 42, b: 46 };
+  const pad = { l: chartNarrow() ? 46 : 58, r: chartNarrow() ? 10 : 22, t: baseline === null ? 20 : 42, b: 46 };
   const vals = rows.map(r => r[valueKey]);
   const lo = Math.min(...vals, baseline ?? Infinity) * 0.92;
   const hi = Math.max(...vals, baseline ?? -Infinity) * 1.06;
@@ -2403,7 +2412,8 @@ export function roundChart(rows, { w = 1000, h = 340, baseline = null, valueKey 
       stroke="var(--panel-solid)" stroke-width="1.5">
       <title>第 ${r.round} 輪・${r.games} 場・RPS ${r.rps}・命中率 ${(r.hitRate * 100).toFixed(0)}%</title></circle>`).join('');
 
-  const xLabels = rows.filter((_, i) => i % 5 === 0 || i === rows.length - 1)
+  // 最後一輪一定標;離它不到三格的那個刻度不標,手機上會疊在一起
+  const xLabels = rows.filter((_, i) => (i % 5 === 0 && rows.length - 1 - i >= 3) || i === rows.length - 1)
     .map(r => `<text x="${X(rows.indexOf(r)).toFixed(1)}" y="${h - pad.b + 20}" text-anchor="middle"
       font-size="11.5" fill="var(--ink-3)">${r.round}</text>`).join('');
 
@@ -2456,10 +2466,11 @@ export function statMatrix(head, rows) {
    也看不出那是三個月還是兩季之間的事 —— 沒有刻度的折線圖可以把 5 分的波動
    畫得跟 200 分一樣劇烈。所以補上兩條軸,並在 x 軸放幾個日期節點。
    線改細(1.25)是因為加了格線與刻度之後,粗線會壓過刻度、反而更難讀。 */
-export function eloTrend(points, { w = 760, h = 232, color = 'var(--accent)' } = {}) {
+export function eloTrend(points, { w: w0 = 760, h: h0 = 232, color = 'var(--accent)' } = {}) {
+  const { w, h } = chartBox(w0, h0, 210);
   const rows = points.filter(p => Number.isFinite(p.r));
   if (rows.length < 2) return '';
-  const pad = { l: 62, r: 16, t: 20, b: 46 };
+  const pad = { l: chartNarrow() ? 42 : 62, r: chartNarrow() ? 8 : 16, t: 20, b: 46 };
   const vals = rows.map(p => p.r);
   const lo = Math.min(...vals), hi = Math.max(...vals);
   // 上下各留一成的空間,否則最高點與最低點會貼在圖框上看不出來
