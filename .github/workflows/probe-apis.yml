@@ -48,13 +48,6 @@ jobs:
         run: npm run probe:live
         continue-on-error: true
 
-      # 德義法球隊頁抓取器真跑一次(2026-10-09;59 個請求、寫 runner 暫存目錄),
-      # 把原始欄位 DUMP 回來,`undump-probe-log.mjs` 還原進 data/raw/fotmob-teams/。用完搬去 all。
-      - name: 德義法球隊頁抓取器(FotMob;球場、城市、容量、隊色、教練歷任)
-        working-directory: epl
-        run: npm run probe:league-teams-fetch
-        continue-on-error: true
-
       # pulselive `/stats/match` 有沒有射門 / 射正 / xG,以及進行中的場次有沒有資料
       # (2026-10-11;最多 7 個請求、唯讀)。進行中那一段要在**有英超比賽在踢的時候**跑才量得到,否則腳本會講「這一輪沒量到」。
       - name: pulselive 場中統計(射門、射正有沒有;進行中的場次有沒有資料)
@@ -62,19 +55,19 @@ jobs:
         run: npm run probe:pulselive-stats
         continue-on-error: true
 
-      # 英冠的傷停與停賽:FotMob `matchDetails` 有沒有缺陣名單(2026-10-31;
-      # 2 個請求、唯讀:下一場未賽 + 最近一場已完賽,都從倉庫的賽程挑)。只看鍵名像缺陣的欄位與它的形狀,不印姓名。
-      - name: 英冠缺陣名單(FotMob matchDetails 有沒有傷停 / 停賽)
-        working-directory: epl
-        run: npm run probe:unavailable
-        continue-on-error: true
-
-      # **這是 latest job 的最後一步。** Understat 兩個端點從 2026-11-02 起每次部署都失敗
+      # Understat 兩個端點從 2026-11-02 起每次部署都失敗
       # (getPlayersStats 11-04 起 HTTP 405、getTeamData 回 HTML)。四個請求、唯讀:兩個端點回什麼,
       # 以及聯賽頁與球隊頁的 HTML 裡提到哪些像 API 的路徑(端點換名字的話找得到新名字)。只印結構。
       - name: Understat 端點(11-02 起 405 / 回 HTML)
         working-directory: epl
         run: npm run probe:understat-endpoints
+        continue-on-error: true
+
+      # **這是 latest job 的最後一步。** OpenLigaDB 的德甲進球者(2027-01-02;本季與上季各一個請求,寫 runner 暫存目錄、
+      # DUMP 回來),外加照實問 FotMob 2 個請求:還要不要授權、回應怎麼說。
+      - name: OpenLigaDB 德甲進球者 + FotMob 少量確認
+        working-directory: epl
+        run: npm run probe:openligadb
         continue-on-error: true
 
   all:
@@ -299,4 +292,19 @@ jobs:
       - name: 國家隊抓取器在 runner 上真跑一次(寫暫存目錄、印摘要與可還原的內容)
         working-directory: epl
         run: npm run probe:intl-fetch
+        continue-on-error: true
+
+      # 下面兩步 2027-01-02 從 latest 搬過來:資料早就驗完,而 FotMob 現在要授權,不必每次確認都打它
+      # 德義法球隊頁抓取器真跑一次(2026-10-09;59 個請求、寫 runner 暫存目錄),
+      # 把原始欄位 DUMP 回來,`undump-probe-log.mjs` 還原進 data/raw/fotmob-teams/。
+      - name: 德義法球隊頁抓取器(FotMob;球場、城市、容量、隊色、教練歷任)
+        working-directory: epl
+        run: npm run probe:league-teams-fetch
+        continue-on-error: true
+
+      # 英冠的傷停與停賽:FotMob `matchDetails` 有沒有缺陣名單(2026-10-31;
+      # 2 個請求、唯讀:下一場未賽 + 最近一場已完賽,都從倉庫的賽程挑)。只看鍵名像缺陣的欄位與它的形狀,不印姓名。
+      - name: 英冠缺陣名單(FotMob matchDetails 有沒有傷停 / 停賽)
+        working-directory: epl
+        run: npm run probe:unavailable
         continue-on-error: true
