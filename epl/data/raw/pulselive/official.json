@@ -130253,7 +130253,7 @@
   "LIV|COV": {
    "fixtureId": 129109,
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -130262,16 +130262,38 @@
    "homeId": 10,
    "awayId": 5,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      20559
+     ],
+     [
+      19919,
+      66133,
+      133104,
+      116665
+     ],
+     [
+      33231,
+      63633
+     ],
+     [
+      134796,
+      75382,
+      68840
+     ],
+     [
+      21737
+     ]
+    ],
     "xi": [
      {
       "id": 134796,
       "playerId": null,
       "name": "Rio Ngumoha",
       "shirt": 73,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -130316,7 +130338,7 @@
       "playerId": null,
       "name": "Bradley Barcola",
       "shirt": 29,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -130451,9 +130473,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      55556
+     ],
+     [
+      114738,
+      63836,
+      128136
+     ],
+     [
+      75413,
+      118036,
+      337310,
+      10438
+     ],
+     [
+      20361,
+      66304
+     ],
+     [
+      19694
+     ]
+    ],
     "xi": [
      {
       "id": 19694,
@@ -130469,7 +130513,7 @@
       "playerId": null,
       "name": "Gustavo Hamer",
       "shirt": 38,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Central Midfielder",
       "captain": false
      },
@@ -130505,7 +130549,7 @@
       "playerId": null,
       "name": "Jack Rudoni",
       "shirt": 5,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Centre Central Midfielder",
       "captain": false
      },
@@ -130523,7 +130567,7 @@
       "playerId": null,
       "name": "Jay Dasilva",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -130532,7 +130576,7 @@
       "playerId": null,
       "name": "Milan van Ewijk",
       "shirt": 27,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -130643,7 +130687,20 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   },
@@ -131442,5 +131499,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T14:58:24.576Z"
+ "fetchedAt": "2027-01-02T15:00:51.437Z"
 }
