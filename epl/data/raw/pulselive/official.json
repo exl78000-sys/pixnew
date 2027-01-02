@@ -128727,8 +128727,8 @@
   "BHA|MUN": {
    "fixtureId": 129106,
    "kickoff": "2027-01-02T12:30:00.000Z",
-   "status": "L",
-   "final": false,
+   "status": "C",
+   "final": true,
    "score": {
     "home": 4,
     "away": 2
@@ -129158,6 +129158,71 @@
    "goals": [
     {
      "side": "H",
+     "person": 67928,
+     "assist": 129259,
+     "team": 131,
+     "min": 9,
+     "label": "09'00",
+     "phase": "1",
+     "type": "G",
+     "kind": "G",
+     "hs": 1,
+     "as": 0
+    },
+    {
+     "side": "A",
+     "person": 33124,
+     "assist": null,
+     "team": 12,
+     "min": 47,
+     "label": "47'00",
+     "phase": "2",
+     "type": "O",
+     "kind": "O",
+     "hs": 1,
+     "as": 1
+    },
+    {
+     "side": "H",
+     "person": 112739,
+     "assist": 50727,
+     "team": 131,
+     "min": 49,
+     "label": "49'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 1
+    },
+    {
+     "side": "A",
+     "person": 66360,
+     "assist": 146567,
+     "team": 12,
+     "min": 51,
+     "label": "51'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 2,
+     "as": 2
+    },
+    {
+     "side": "H",
+     "person": 143240,
+     "assist": 51830,
+     "team": 131,
+     "min": 69,
+     "label": "69'00",
+     "phase": "2",
+     "type": "G",
+     "kind": "G",
+     "hs": 3,
+     "as": 2
+    },
+    {
+     "side": "H",
      "person": 22542,
      "assist": 67928,
      "team": 131,
@@ -129357,12 +129422,6 @@
     ],
     "periods": [
      {
-      "type": "PE",
-      "min": null,
-      "label": null,
-      "phase": "2"
-     },
-     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -129379,10 +129438,23 @@
       "min": 45,
       "label": "45'00",
       "phase": "2"
+     },
+     {
+      "type": "PE",
+      "min": 90,
+      "label": "90+7'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "90+5'00"
+   "clock": "90+7'00",
+   "quality": {
+    "complete": true,
+    "checkedAt": "2027-01-02T14:26:33.503Z",
+    "issues": [],
+    "retryCount": 0,
+    "nextRetryAt": null
+   }
   },
   "ARS|IPS": {
    "fixtureId": 129103,
@@ -131370,5 +131442,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T14:24:06.430Z"
+ "fetchedAt": "2027-01-02T14:26:33.503Z"
 }
