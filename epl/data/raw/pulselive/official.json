@@ -129180,6 +129180,15 @@
       "phase": "1",
       "kindRaw": "Y",
       "kind": "黃牌"
+     },
+     {
+      "person": 143240,
+      "team": 131,
+      "min": 88,
+      "label": "88'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
      }
     ],
     "subs": [
@@ -129290,6 +129299,24 @@
       "phase": "2",
       "dirRaw": "OFF",
       "dir": "off"
+     },
+     {
+      "person": 146970,
+      "team": 131,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 143240,
+      "team": 131,
+      "min": 89,
+      "label": "89'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
      }
     ],
     "periods": [
@@ -129319,7 +129346,7 @@
      }
     ]
    },
-   "clock": "88'00"
+   "clock": "90'00"
   },
   "ARS|IPS": {
    "fixtureId": 129103,
@@ -131307,5 +131334,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T14:16:44.486Z"
+ "fetchedAt": "2027-01-02T14:19:11.886Z"
 }
