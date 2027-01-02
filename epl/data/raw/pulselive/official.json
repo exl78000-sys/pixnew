@@ -128727,7 +128727,7 @@
   "BHA|MUN": {
    "fixtureId": 129106,
    "kickoff": "2027-01-02T12:30:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -128736,16 +128736,38 @@
    "homeId": 131,
    "awayId": 12,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      75709
+     ],
+     [
+      50727,
+      134632,
+      33124,
+      20505
+     ],
+     [
+      22542,
+      129259
+     ],
+     [
+      143240,
+      112739,
+      67928
+     ],
+     [
+      145043
+     ]
+    ],
     "xi": [
      {
       "id": 67928,
       "playerId": null,
       "name": "Maxim De Cuyper",
       "shirt": 29,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -128925,9 +128947,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      67910
+     ],
+     [
+      33245,
+      9566,
+      67191,
+      24252
+     ],
+     [
+      5865,
+      108936
+     ],
+     [
+      66360,
+      23396,
+      146567
+     ],
+     [
+      13565
+     ]
+    ],
     "xi": [
      {
       "id": 5865,
@@ -128952,7 +128996,7 @@
       "playerId": null,
       "name": "Patrick Dorgu",
       "shirt": 13,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -128970,7 +129014,7 @@
       "playerId": null,
       "name": "Bryan Mbeumo",
       "shirt": 19,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -129117,10 +129161,23 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T12:28:29.891Z"
+ "fetchedAt": "2027-01-02T12:30:56.704Z"
 }
