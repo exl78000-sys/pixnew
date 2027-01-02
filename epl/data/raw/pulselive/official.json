@@ -129185,6 +129185,12 @@
     "subs": [],
     "periods": [
      {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "2"
+     },
+     {
       "type": "PS",
       "min": 0,
       "label": "00'00",
@@ -129195,11 +129201,17 @@
       "min": 45,
       "label": "45+1'00",
       "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "45+1'00"
+   "clock": "46'00"
   }
  },
- "fetchedAt": "2027-01-02T13:32:28.095Z"
+ "fetchedAt": "2027-01-02T13:34:55.637Z"
 }
