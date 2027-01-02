@@ -129916,8 +129916,8 @@
    "status": "L",
    "final": false,
    "score": {
-    "home": 0,
-    "away": 1
+    "home": 4,
+    "away": 4
    },
    "homeId": 130,
    "awayId": 6,
@@ -130345,38 +130345,268 @@
    },
    "goals": [
     {
-     "side": "A",
-     "person": 135512,
-     "assist": 69595,
+     "side": "H",
+     "person": 24797,
+     "assist": null,
      "team": 6,
-     "min": 7,
-     "label": "07'00",
-     "phase": "1",
+     "min": 87,
+     "label": "87'00",
+     "phase": "2",
      "type": "G",
      "kind": "G",
-     "hs": 0,
-     "as": 1
+     "hs": 4,
+     "as": 3
     }
    ],
    "timeline": {
-    "cards": [],
-    "subs": [],
+    "cards": [
+     {
+      "person": 54893,
+      "team": 6,
+      "min": 33,
+      "label": "33'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 50909,
+      "team": 6,
+      "min": 35,
+      "label": "35'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 128891,
+      "team": 130,
+      "min": 41,
+      "label": "41'00",
+      "phase": "1",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 135512,
+      "team": 6,
+      "min": 62,
+      "label": "62'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 108421,
+      "team": 130,
+      "min": 83,
+      "label": "83'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     },
+     {
+      "person": 23194,
+      "team": 130,
+      "min": 90,
+      "label": "90+9'00",
+      "phase": "2",
+      "kindRaw": "Y",
+      "kind": "黃牌"
+     }
+    ],
+    "subs": [
+     {
+      "person": 123848,
+      "team": 6,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 50909,
+      "team": 6,
+      "min": 45,
+      "label": "45'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 127594,
+      "team": 130,
+      "min": 56,
+      "label": "56'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 133890,
+      "team": 130,
+      "min": 56,
+      "label": "56'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 108421,
+      "team": 130,
+      "min": 56,
+      "label": "56'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 133460,
+      "team": 130,
+      "min": 56,
+      "label": "56'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 24797,
+      "team": 6,
+      "min": 76,
+      "label": "76'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 24334,
+      "team": 6,
+      "min": 76,
+      "label": "76'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 147312,
+      "team": 6,
+      "min": 76,
+      "label": "76'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 37776,
+      "team": 6,
+      "min": 76,
+      "label": "76'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 32289,
+      "team": 130,
+      "min": 79,
+      "label": "79'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 49731,
+      "team": 130,
+      "min": 79,
+      "label": "79'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 72265,
+      "team": 6,
+      "min": 81,
+      "label": "81'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 135512,
+      "team": 6,
+      "min": 81,
+      "label": "81'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 14451,
+      "team": 6,
+      "min": 81,
+      "label": "81'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 35670,
+      "team": 6,
+      "min": 81,
+      "label": "81'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     },
+     {
+      "person": 145347,
+      "team": 130,
+      "min": 84,
+      "label": "84'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 50460,
+      "team": 130,
+      "min": 84,
+      "label": "84'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
      {
       "type": "PE",
       "min": null,
       "label": null,
-      "phase": "1"
+      "phase": "2"
      },
      {
       "type": "PS",
       "min": 0,
       "label": "00'00",
       "phase": "1"
+     },
+     {
+      "type": "PE",
+      "min": 45,
+      "label": "45+3'00",
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 45,
+      "label": "45'00",
+      "phase": "2"
      }
     ]
    },
-   "clock": "22'00"
+   "clock": "90+9'00"
   },
   "LIV|COV": {
    "fixtureId": 129109,
@@ -131747,7 +131977,448 @@
     ]
    },
    "clock": "20'00"
+  },
+  "BOU|AVL": {
+   "fixtureId": 129104,
+   "kickoff": "2027-01-02T17:30:00.000Z",
+   "status": "U",
+   "final": false,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "homeId": 127,
+   "awayId": 2,
+   "home": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      134403
+     ],
+     [
+      3512,
+      132285,
+      120109,
+      74965
+     ],
+     [
+      10766,
+      74976
+     ],
+     [
+      134234,
+      21519,
+      14846
+     ],
+     [
+      33032
+     ]
+    ],
+    "xi": [
+     {
+      "id": 21519,
+      "playerId": null,
+      "name": "Justin Kluivert",
+      "shirt": 19,
+      "pos": "M",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 14846,
+      "playerId": null,
+      "name": "Marcus Tavernier",
+      "shirt": 16,
+      "pos": "M",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 134234,
+      "playerId": null,
+      "name": "Rayan",
+      "shirt": 37,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Striker",
+      "captain": false
+     },
+     {
+      "id": 134403,
+      "playerId": null,
+      "name": "Djordje Petrovic",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 74965,
+      "playerId": null,
+      "name": "Adrien Truffert",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 10766,
+      "playerId": null,
+      "name": "Lewis Cook",
+      "shirt": 4,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 3512,
+      "playerId": null,
+      "name": "Adam Smith",
+      "shirt": 15,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": true
+     },
+     {
+      "id": 120109,
+      "playerId": null,
+      "name": "António Silva",
+      "shirt": 14,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 132285,
+      "playerId": null,
+      "name": "Bafodé Diakité",
+      "shirt": 18,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 74976,
+      "playerId": null,
+      "name": "Alex Scott",
+      "shirt": 8,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 33032,
+      "playerId": null,
+      "name": "Evanilson",
+      "shirt": 9,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 42894,
+      "playerId": null,
+      "name": "Tyler Adams",
+      "shirt": 12,
+      "pos": "M",
+      "posInfo": "Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 20429,
+      "playerId": null,
+      "name": "Michele Di Gregorio",
+      "shirt": 20,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 51942,
+      "playerId": null,
+      "name": "James Hill",
+      "shirt": 5,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 13706,
+      "playerId": null,
+      "name": "David Brooks",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Left/Centre/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 302305,
+      "playerId": null,
+      "name": "Julio Soler",
+      "shirt": 6,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 118080,
+      "playerId": null,
+      "name": "Amine Adli",
+      "shirt": 21,
+      "pos": "F",
+      "posInfo": "Left Winger",
+      "captain": false
+     },
+     {
+      "id": 120938,
+      "playerId": null,
+      "name": "Álvaro Rodríguez",
+      "shirt": 30,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 19970,
+      "playerId": null,
+      "name": "Max Aarons",
+      "shirt": 28,
+      "pos": "D",
+      "posInfo": "Right Full Back",
+      "captain": false
+     },
+     {
+      "id": 140546,
+      "playerId": null,
+      "name": "Veljko Milosavljevic",
+      "shirt": 44,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     }
+    ]
+   },
+   "away": {
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      125556
+     ],
+     [
+      25447,
+      5066,
+      21529,
+      51223
+     ],
+     [
+      25067,
+      133679
+     ],
+     [
+      326089,
+      51423,
+      26408
+     ],
+     [
+      110526
+     ]
+    ],
+    "xi": [
+     {
+      "id": 51223,
+      "playerId": null,
+      "name": "Ian Maatsen",
+      "shirt": 22,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 326089,
+      "playerId": null,
+      "name": "Alysson",
+      "shirt": 47,
+      "pos": "M",
+      "posInfo": "Right Winger",
+      "captain": false
+     },
+     {
+      "id": 25067,
+      "playerId": null,
+      "name": "Boubacar Kamara",
+      "shirt": 8,
+      "pos": "M",
+      "posInfo": "Centre Defensive Midfielder",
+      "captain": false
+     },
+     {
+      "id": 26408,
+      "playerId": null,
+      "name": "Emiliano Buendía",
+      "shirt": 10,
+      "pos": "M",
+      "posInfo": "Left/Right Attacking Midfielder",
+      "captain": false
+     },
+     {
+      "id": 133679,
+      "playerId": null,
+      "name": "João Gomes",
+      "shirt": 35,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 110526,
+      "playerId": null,
+      "name": "Nicolas Jackson",
+      "shirt": 11,
+      "pos": "F",
+      "posInfo": "Striker",
+      "captain": false
+     },
+     {
+      "id": 125556,
+      "playerId": null,
+      "name": "Zion Suzuki",
+      "shirt": 1,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 51423,
+      "playerId": null,
+      "name": "John McGinn",
+      "shirt": 7,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": true
+     },
+     {
+      "id": 21529,
+      "playerId": null,
+      "name": "Pau Torres",
+      "shirt": 14,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 5066,
+      "playerId": null,
+      "name": "Victor Lindelöf",
+      "shirt": 3,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     },
+     {
+      "id": 25447,
+      "playerId": null,
+      "name": "Taylor Harwood-Bellis",
+      "shirt": 4,
+      "pos": "D",
+      "posInfo": "Centre Central Defender",
+      "captain": false
+     }
+    ],
+    "subs": [
+     {
+      "id": 326851,
+      "playerId": null,
+      "name": "Brian Madjo",
+      "shirt": 39,
+      "pos": "F",
+      "posInfo": "Centre Striker",
+      "captain": false
+     },
+     {
+      "id": 304175,
+      "playerId": null,
+      "name": "Johan Manzambi",
+      "shirt": 44,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 69196,
+      "playerId": null,
+      "name": "Matteo Ruggeri",
+      "shirt": 13,
+      "pos": "D",
+      "posInfo": "Left Full Back",
+      "captain": false
+     },
+     {
+      "id": 150800,
+      "playerId": null,
+      "name": "Modou Kéba Cissé",
+      "shirt": 48,
+      "pos": "D",
+      "posInfo": "Central Defender",
+      "captain": false
+     },
+     {
+      "id": 69397,
+      "playerId": null,
+      "name": "James Wright",
+      "shirt": 42,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     },
+     {
+      "id": 4115,
+      "playerId": null,
+      "name": "Ross Barkley",
+      "shirt": 6,
+      "pos": "M",
+      "posInfo": "Centre Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 124907,
+      "playerId": null,
+      "name": "George Hemmings",
+      "shirt": 53,
+      "pos": "M",
+      "posInfo": "Central Midfielder",
+      "captain": false
+     },
+     {
+      "id": 142138,
+      "playerId": null,
+      "name": "Ibrahim Mbaye",
+      "shirt": 19,
+      "pos": "F",
+      "posInfo": "Left/Right Winger",
+      "captain": false
+     },
+     {
+      "id": 20473,
+      "playerId": null,
+      "name": "Marco Bizot",
+      "shirt": 40,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
+     }
+    ]
+   },
+   "goals": [],
+   "timeline": {
+    "cards": [],
+    "subs": [],
+    "periods": []
+   },
+   "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T15:23:18.088Z"
+ "fetchedAt": "2027-01-02T16:57:34.411Z"
 }
