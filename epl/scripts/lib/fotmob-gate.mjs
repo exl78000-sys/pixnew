@@ -26,6 +26,11 @@ export const BLOCK_TTL_MS = 60 * 60 * 1000;
 const isApi = url => /^https:\/\/(www\.)?fotmob\.com\/api\//.test(String(url));
 const DENIED = new Set([401, 403]);
 
+/* 總開關(2027-01-02;使用者:「停掉 FotMob 自動重試」)。有值 = 所有自動流程對 FotMob 的 API **一個請求都不發**,連過了 TTL 的那一次也不試。
+   為什麼:再問一次的答案是 403 `TURNSTILE_SILENT`(Cloudflare 真人驗證),robots.txt 對程式寫 `Disallow: /api/*` —— 對方明確不開放,重試沒有意義。
+   要恢復:把這一行改成 null(閘門就回到「被拒一小時後再試一次」);只想手動問一次:`FOTMOB_RETRY=1 npm run probe:openligadb`。 */
+export const FOTMOB_PAUSED = { since: '2027-01-02' };
+
 export function readFotmobStatus(file = FOTMOB_STATUS_FILE) {
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return null; }
 }
@@ -53,9 +58,13 @@ export function gateClosed(status, nowMs = Date.now(), ttl = BLOCK_TTL_MS) {
    也不寫(假的 200 會蓋掉真的狀態,而部署會把它回寫進倉庫)。第一版沒有這一條,本機跑完 npm test 就多了一份「200 成功」的狀態檔。 */
 const NATIVE_FETCH = globalThis.fetch;
 let announced = false;
-export async function fotmobFetch(url, init = {}, { file = FOTMOB_STATUS_FILE, log = console.log, force = false } = {}) {
+export async function fotmobFetch(url, init = {}, { file = FOTMOB_STATUS_FILE, log = console.log, force = false, paused = FOTMOB_PAUSED } = {}) {
   if (!isApi(url) || (globalThis.fetch !== NATIVE_FETCH && !force)) return fetch(url, init);
   const prev = readFotmobStatus(file);
+  if (paused) {
+    if (!announced) { announced = true; log(`  ⏸ FotMob 已停止自動請求(${paused.since} 起,對方不開放程式讀取);保留上一份快取`); }
+    return new Response('', { status: prev?.lastStatus ?? 403, statusText: 'fotmob paused' });
+  }
   if (gateClosed(prev)) {
     if (!announced) {
       announced = true;
@@ -86,11 +95,11 @@ export function fotmobOutage(file = FOTMOB_STATUS_FILE) {
    what:這個聯賽受影響的是哪些東西;dataAt:這個聯賽的 FotMob 快取最後一次成功是什麼時候(呼叫端從快取的 fetchedAt 算,
    不從狀態檔推 —— 狀態檔是閘門上線那天才開始記的,它的 firstBlockedAt 不是 FotMob 開始拒絕的那一天)。 */
 export const NO_SUBSTITUTE = '這一區沒有合法免費的替代來源,暫停更新。';
-export function fotmobOutageLine(o, what, dataAt = null, remedy = '賽果與開球時間改由 openfootball、football-data.co.uk 與 football-data.org 補。') {
+export function fotmobOutageLine(o, what, dataAt = null, remedy = '賽果與開球時間改由 openfootball、football-data.co.uk 與 football-data.org 補。', paused = FOTMOB_PAUSED) {
   if (!o) return null;
   const d = iso => String(iso ?? '').slice(0, 10);
   const at = dataAt ?? o.lastOkAt;
-  return `FotMob 拒絕本站的請求(HTTP ${o.status}:對方改成要授權才能用,本站不繞過;最後確認 ${d(o.checkedAt)})。`
+  return `FotMob 拒絕本站的請求(HTTP ${o.status}:對方改成要授權才能用,本站不繞過;最後確認 ${d(o.checkedAt)}${paused ? ',之後不再自動重試' : ''})。`
     + `${what}停在${at ? ` ${d(at)}` : '最後一次成功抓取'},不是還沒更新,是來源停了。`
     + remedy;
 }

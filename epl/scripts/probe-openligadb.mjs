@@ -13,8 +13,9 @@ import { createHash } from 'node:crypto';
 import { fetchOpenLiga } from './fetch-openligadb.mjs';
 
 const UA = { accept: 'application/json', 'user-agent': 'war-room/1.0 (football analysis side project)' };
-console.log('▶ FotMob 現在回什麼(2 個請求)');
-for (const u of ['https://www.fotmob.com/api/data/leagues?id=54', 'https://www.fotmob.com/robots.txt']) {
+/* 2027-01-02 停掉自動重試之後,預設不問 FotMob;要手動確認一次就帶 FOTMOB_RETRY=1 */
+if (process.env.FOTMOB_RETRY === '1') console.log('▶ FotMob 現在回什麼(2 個請求)');
+for (const u of process.env.FOTMOB_RETRY !== '1' ? [] : ['https://www.fotmob.com/api/data/leagues?id=54', 'https://www.fotmob.com/robots.txt']) {
   try {
     const r = await fetch(u, { headers: UA, signal: AbortSignal.timeout(15000) });
     const t = await r.text();

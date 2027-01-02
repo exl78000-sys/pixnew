@@ -34,7 +34,7 @@ const dir = mkdtempSync(join(tmpdir(), 'fmgate-'));
 const file = join(dir, 'status.json');
 writeFileSync(file, JSON.stringify({ blocked: true, lastStatus: 401, lastBlockedAt: new Date().toISOString(), firstBlockedAt: new Date().toISOString() }));
 const logs = [];
-const r = await fotmobFetch('https://www.fotmob.com/api/data/leagues?id=47', { signal: AbortSignal.timeout(2000) }, { file, log: x => logs.push(x) });
+const r = await fotmobFetch('https://www.fotmob.com/api/data/leagues?id=47', { signal: AbortSignal.timeout(2000) }, { file, log: x => logs.push(x), paused: null });
 /* 測試換掉 fetch 的時候,閘門不讀也不寫真的狀態檔 */
 {
   const real = globalThis.fetch, f2 = join(dir, 'untouched.json');
@@ -46,8 +46,16 @@ const r = await fotmobFetch('https://www.fotmob.com/api/data/leagues?id=47', { s
   check(rr.status === 200 && after.blocked === true && after.lastStatus === 401, '測試換掉 fetch 時閘門不介入:假回應照樣拿到、真的狀態檔不被蓋掉');
 }
 check(r.status === 401 && r.statusText === 'fotmob gate closed', '閘門關著:直接回 401,不發請求', `${r.status} ${r.statusText}`);
-await fotmobFetch('https://www.fotmob.com/api/data/matchDetails?matchId=1', {}, { file, log: x => logs.push(x) });
+await fotmobFetch('https://www.fotmob.com/api/data/matchDetails?matchId=1', {}, { file, log: x => logs.push(x), paused: null });
 check(logs.length === 1 && /不再發請求/.test(logs[0]), '同一次執行只講一次(不是每個請求印一行)', String(logs.length));
+/* 總開關:就算狀態檔說「現在是通的」也不發請求 —— 網址指向真的端點,有發的話沙箱會丟連線錯誤、runner 會拿到別的狀態 */
+{
+  const f3 = join(dir, 'open.json');
+  writeFileSync(f3, JSON.stringify({ blocked: false, lastStatus: 200, lastOkAt: t0 }));
+  const p = await fotmobFetch('https://www.fotmob.com/api/data/leagues?id=47', { signal: AbortSignal.timeout(2000) }, { file: f3, log: () => {}, paused: { since: 'x' } });
+  check(p.statusText === 'fotmob paused' && readFileSync(f3, 'utf8').includes('"lastStatus":200'), '停掉自動重試:一個請求都不發,狀態檔也不動', p.statusText);
+  check(/不再自動重試/.test(fotmobOutageLine({ status: 403, checkedAt: t1 }, 'x', null, '', { since: 'x' })) && !/不再自動重試/.test(fotmobOutageLine({ status: 403, checkedAt: t1 }, 'x', null, '', null)), '畫面跟著開關講「之後不再自動重試」');
+}
 
 /* 畫面那一句:數字只來自狀態檔與快取,不編 */
 const line = fotmobOutageLine({ since: t0, lastOkAt: null, status: 401, checkedAt: t1 }, '賽後報告', '2026-12-01T05:54:14Z');
