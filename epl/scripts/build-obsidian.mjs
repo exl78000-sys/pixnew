@@ -716,6 +716,12 @@ function renderMatch(f, ctx) {
   if (f.played) {
     body.push(`\n## 比分\n\n**${H} ${f.fh} : ${f.fa} ${A}**\n`);
     if (f.hh !== null && f.hh !== undefined) body.push(`\n半場 ${f.hh} : ${f.ha}\n`);
+    const bg = rep ? null : ctx.backupGoalsFor(f);
+    if (bg) {
+      body.push(`\n## 進球(${bg.source})\n\n` + bg.goals.map(g => `- ${g.label} ${ctx.teamNameOf(g.team)}・${g.scorer}`
+        + `${g.kind === 'penalty' ? '(十二碼)' : g.kind === 'own' ? '(烏龍球)' : ''} ${g.hs}:${g.as}`).join('\n')
+        + `\n\n> 社群填寫的資料(ODbL);比分已對過本站賽果。這一場沒有賽後報告。\n`);
+    }
 
     /* 已完賽的場次只有兩種預測可以印:
        - 走查回測的(訓練資料只到該輪開賽前)—— 這是真的賽前預測,印。
@@ -1969,6 +1975,8 @@ for (const { lg, meta, teams, fixturesRaw, players } of allPlayers) {
     postArticleFor: f => (f.played && f.season === meta.currentSeason ? analysis?.post?.[f.season + '|' + pairOf(f)] ?? null : null),
     expertsFor: f => arr(expertsFile?.matches?.[f.season + '|' + pairOf(f)] ?? []),
     expertsInfo: expertsFile ? { updatedAt: expertsFile.updatedAt } : null,
+    /* 沒有賽後報告的場次的進球者(德甲,OpenLigaDB) */
+    backupGoalsFor: (() => { const G = load(lg.key, 'match-goals'); return f => (G?.matches?.[f.id] ? { source: G.source, goals: G.matches[f.id] } : null); })(),
     probFor: f => (probHistory?.season === f.season ? probHistory.matches?.[pairOf(f)] ?? null : null),
     h2hAvailable: Object.keys(h2hFile).length > 0,
     h2hFor: f => h2hFile[[f.home, f.away].sort().join('|')] ?? null,

@@ -28,6 +28,8 @@ await buildLeague({
   key: 'de1', zh: '德甲', competition: 'ger.1',
   rawDir: 'openfootball-bundesliga', fillDir: 'football-data-couk-bundesliga', div: 'D1', ofCode: 'de.1',
   understatDir: 'understat-bundesliga', fotmobDir: 'fotmob-bundesliga',
+  /* 進球者與進球時間的備援(2027-01-02):FotMob 要授權之後,沒有賽後報告的場次靠它。只有德甲有這個來源。 */
+  openLigaDir: 'openligadb-bundesliga',
   teamFile: 'teams-bundesliga.json', crestFile: 'crests-bundesliga.json',
   /* 人工交付(隊色/城市/球場/容量/綽號)的收件匣與核對後產物。交付還沒到,
      所以這兩個檔現在都不存在 —— build 對缺檔是什麼都不做,不是報錯。

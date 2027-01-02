@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 import { followedIn } from './follow.js?v=02130043';
 import { runSeason, seasonInputs } from './season-sim.js?v=0f616328';
 

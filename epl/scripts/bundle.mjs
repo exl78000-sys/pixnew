@@ -147,7 +147,7 @@ async function main() {
 
   /* matchstats.json(4 MB)不進單檔版:沒有任何頁面直接載它 —— 單場用 reports.json 的 advanced、
      球隊頁用 team-stats.json,它是給 Obsidian vault 與逐場查詢用的。打進去只會讓單檔版多 9 MB。 */
-  const SKIP_DATASETS = new Set(['matchstats', 'analysis', 'prob-history', 'fixture-grids']);   // 後三份單場頁讀 match-pack/ 的逐場包
+  const SKIP_DATASETS = new Set(['matchstats', 'analysis', 'prob-history', 'fixture-grids', 'match-goals']);   // 後四份單場頁讀 match-pack/ 的逐場包
   /* 本季賽後報告 2026-09-26 起是逐場檔(`reports.json` 只剩索引)。單檔版要把**本季**的打進去,
      鍵用 'match-reports/{季}/{id}' —— 跟分頁版 loadFrom 組出來的名字一致,漏了的話單檔版的
      單場頁會說「還沒抓到」而分頁版明明有。往季照舊不打(一季十幾 MB,六個聯賽上百 MB)。 */

@@ -35,6 +35,8 @@ export const STEPS = [
   ['scripts/test-serie-a.mjs', []],
   ['scripts/backtest-ligue-1.mjs', []],
   ['scripts/test-ligue-1.mjs', []],
+  /* 德甲進球者(2027-01-02):核對規則 + 產物對回賽果 */
+  ['scripts/test-openligadb.mjs', []],
   /* 國家隊(2026-09-24):只讀產物與 raw,不產生別的測試要驗的數字;抓取器那一段用假的 fetch,不連網。 */
   ['scripts/test-intl.mjs', []],
   /* 「如果…會怎樣」(2026-11-27):瀏覽器那一段在 Node 裡重跑,逐聯賽比 sim.json。只讀產物。 */

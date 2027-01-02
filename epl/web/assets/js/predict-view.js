@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 import { followedIn } from './follow.js?v=02130043';
 import { scorePredictions, outcomeOf, pickOf, matchKey, OUTCOMES } from './predict-score.js?v=ed79f760';
 import { predictCardSpec, shareCard } from './share-card.js?v=0157ec35';

@@ -86,6 +86,11 @@ jobs:
         run: npm run de1:fetch
         continue-on-error: true
 
+      # 德甲進球者與進球時間(2027-01-02;OpenLigaDB,不用金鑰、整季一個請求)。沒有賽後報告的場次靠它
+      - name: 抓德甲進球者(OpenLigaDB)
+        run: npm run de1:goals
+        continue-on-error: true
+
       # 義甲與法甲(2026-09-15)。跟英冠德甲**同一支實作**(lib/league-fetch.mjs),只有參數不同。
       # 同樣要在 runner 上才拿得到第二來源(I1 / F1);沒補到也不擋,build 照實寫 meta.sourceCoverage。
       - name: 抓義甲四季賽程、賽果與逐場統計
@@ -604,6 +609,7 @@ jobs:
             epl/data/raw/fotmob-championship/ \
             epl/data/raw/fotmob-ucl/ \
             epl/data/raw/fotmob-bundesliga/ \
+            epl/data/raw/openligadb-bundesliga/ \
             epl/data/raw/sportmonks-la-liga/ \
             epl/data/raw/sportmonks-epl/ \
             epl/data/raw/sportmonks-cups/ \

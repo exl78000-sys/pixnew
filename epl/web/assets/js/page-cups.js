@@ -1,7 +1,7 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 import { followedAnywhere } from './follow.js?v=02130043';
-import { renderUclView } from './ucl-view.js?v=1898778e';
-import { renderIntlView } from './intl-view.js?v=9b1aafca';
+import { renderUclView } from './ucl-view.js?v=82d20ab3';
+import { renderIntlView } from './intl-view.js?v=3af87264';
 
 const app = document.getElementById('app');
 

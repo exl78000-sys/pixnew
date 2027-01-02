@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 
 
 /* 足球知識頁。

@@ -13,13 +13,16 @@ import { pairOf } from './matchstats.mjs';
 
 const only = (obj, key) => (obj && key in obj ? { [key]: obj[key] } : {});
 
-export function matchPackOf(f, { analysis, h2h, probHistory, grids }) {
+export function matchPackOf(f, { analysis, h2h, probHistory, grids, matchGoals }) {
   const pair = pairOf(f);
   return {
     analysis: { pre: only(analysis?.pre, pair), post: only(analysis?.post, `${f.season}|${pair}`) },
     h2h: only(h2h, [f.home, f.away].sort().join('|')),
     'prob-history': { matches: only(probHistory?.matches, pair) },
     'fixture-grids': only(grids, f.id),
+    /* 沒有賽後報告的場次的進球者(目前只有德甲,OpenLigaDB);沒有就不帶這個鍵 */
+    ...(matchGoals?.matches?.[f.id] ? { 'match-goals': { source: matchGoals.source, sourceUrl: matchGoals.sourceUrl, fetchedAt: matchGoals.fetchedAt,
+      check: matchGoals.check, goals: matchGoals.matches[f.id] } } : {}),
   };
 }
 
@@ -28,7 +31,7 @@ export const analysisIndexOf = a => ({ pre: ones(a?.pre), post: ones(a?.post) })
 
 export function readPackSources(dir) {
   const r = n => (existsSync(join(dir, `${n}.json`)) ? JSON.parse(readFileSync(join(dir, `${n}.json`), 'utf8')) : null);
-  return { fixtures: r('fixtures') ?? [], analysis: r('analysis'), h2h: r('h2h'), probHistory: r('prob-history'), grids: r('fixture-grids') };
+  return { fixtures: r('fixtures') ?? [], analysis: r('analysis'), h2h: r('h2h'), probHistory: r('prob-history'), grids: r('fixture-grids'), matchGoals: r('match-goals') };
 }
 
 export function writeMatchPacks(dir) {

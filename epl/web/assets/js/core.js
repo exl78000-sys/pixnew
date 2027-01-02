@@ -2568,7 +2568,7 @@ const absMin = (label, min) => {
   return m ? Number(m[1]) + Number(m[2] ?? 0) : (min ?? 0);
 };
 
-export function goalTimeline(goals, { home, away, timeline = null } = {}) {
+export function goalTimeline(goals, { home, away, timeline = null, note = null } = {}) {
   const rows = (goals ?? []).filter(g => g && g.min != null)
     .map(g => ({ t: 'goal', min: absMin(g.label, g.min), ord: 0, g }));
 
@@ -2658,7 +2658,7 @@ export function goalTimeline(goals, { home, away, timeline = null } = {}) {
   ${/* 2026-09-03 精簡:抓取方式與進球判定的實作細節拿掉(那是我們怎麼做,
        不是讀者看這場需要知道的);**留下兩條會影響判讀的界線** ——
        子類型只到十二碼與烏龍球、換人不配對誰替誰。 */''}
-  <div class="tiny dim" style="margin-top:10px">官方比賽事件。子類型只分得出十二碼與烏龍球。
+  <div class="tiny dim" style="margin-top:10px">${note ?? '官方比賽事件。子類型只分得出十二碼與烏龍球。'}
     ${timeline ? '換人<b>只列誰上誰下、不配對誰替誰</b> —— 官方資料沒有把兩者連起來的欄位。' : ''}</div>`;
 }
 

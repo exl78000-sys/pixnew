@@ -11,9 +11,9 @@
  *
  * 舊網址 `?view=predict`(書籤、首頁「你的球隊」卡片連的是 `?view=teams`)照樣有效:
  * predict 捲到預測那一段,teams 或沒帶就停在頁首。 */
-import * as C from './core.js?v=e78888a3';
-import { renderFollowTeams } from './follow-view.js?v=3dd6af6d';
-import { renderPredict } from './predict-view.js?v=f4005cd6';
+import * as C from './core.js?v=f4350209';
+import { renderFollowTeams } from './follow-view.js?v=2790e22a';
+import { renderPredict } from './predict-view.js?v=8dffb610';
 
 const app = document.getElementById('app');
 

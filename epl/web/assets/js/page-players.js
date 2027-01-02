@@ -1,6 +1,6 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 
-import { renderCrossLeague, otherHits, playerLeagues } from './allplayers-view.js?v=2b42ef9e';
+import { renderCrossLeague, otherHits, playerLeagues } from './allplayers-view.js?v=c13e5e81';
 
 const app = document.getElementById('app');
 

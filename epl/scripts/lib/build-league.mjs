@@ -48,7 +48,8 @@ import { buildFormIndex, recentForm, formSummary, TUNED } from './form.mjs';
 import { upcomingOdds, seasonMarket, pickMarket } from './odds.mjs';
 import { pickPair, intoBand } from './colour.mjs';
 import { round } from './util.mjs';
-import { normName } from './names.mjs';
+import { normName, matchOne } from './names.mjs';
+import { buildMatchGoals, openLigaCodeOf } from './openligadb.mjs';
 import { buildTeamProfiles } from './team-profiles.mjs';
 import { buildTeamMatchers, tagNewsTeams } from './news-tag.mjs';
 /* 跨聯賽球員搜尋的統一層。**開了球員頁就一定要寫這一份** ——
@@ -620,6 +621,31 @@ export async function buildLeague(L) {
   }
   const hasPlayers = playersOut.length > 0;
 
+  /* 沒有賽後報告的場次,進球者與時間用 OpenLigaDB 補(目前只有德甲傳 openLigaDir)。核對規矩在 lib/openligadb.mjs。 */
+  let matchGoals = null;
+  if (L.openLigaDir) {
+    const file = join(ROOT, 'data', 'raw', L.openLigaDir, `${CURRENT_SEASON}.json`);
+    const raw = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
+    const names = JSON.parse(readFileSync(join(ROOT, 'data', 'manual', L.teamFile), 'utf8'));
+    const reportOf = f => reports[`${f.season}|${f.home}|${f.away}`];
+    matchGoals = buildMatchGoals({
+      raw, fixtures, codeOf: openLigaCodeOf(names.teams ?? names),
+      hasReport: f => !!reportOf(f), fotmobEvents: f => reportOf(f)?.advanced?.events,
+      resolve: (team, name) => {
+        const p = matchOne(playersOut.filter(x => x.teamCodes?.includes(team)), name);
+        return p ? { code: p.code ?? p.id, name: p.name } : null;
+      },
+    });
+    if (!matchGoals) console.log(`  ⚠ ${L.zh}進球者(OpenLigaDB):沒有快取,略過`);
+    else {
+      const c = matchGoals.check;
+      console.log(`  ${L.zh}進球者(OpenLigaDB):補 ${matchGoals.count} 場沒有賽後報告的・沒過核對 ${matchGoals.refused.length} 場`
+        + `・跟 FotMob 重疊 ${c.matches} 場 ${c.goals} 球:射手相同 ${c.sameScorer}/${c.named}、分鐘差 1 以內 ${c.minuteNear}/${c.goals}`);
+      for (const r of matchGoals.refused) console.log(`    ⚠ ${r.home} vs ${r.away}:${r.why}`);
+      if (matchGoals.unknownTeams.length) console.log(`    ⚠ 對不上名冊的隊名:${matchGoals.unknownTeams.join('、')}`);
+    }
+  }
+
   /* ── 逐場紀錄與防守數據(2026-10-31,跟西甲同一支 buildPlayerLogs / attachDefense)──
      Understat 不給搶斷、攔截、撲救;FotMob 逐場逐人統計有,而且這三個聯賽的逐場 raw 本來就在抓(賽後報告用的那一份)。
      buildPlayerLogs 用同一隊名單的姓名配對把每一場接到本站的球員代碼上(不比背號 —— 德義法沒有背號);
@@ -1013,6 +1039,8 @@ export async function buildLeague(L) {
          (對德乙 / 法乙第 3 名),義甲是後 3 名直接降級、根本沒有附加賽。
          抄過去就是在畫面上印一個這個聯賽沒有的制度。 */
       L.relegation,
+      ...(matchGoals?.count ? [`✓ 沒有賽後報告的場次,進球者與進球時間由 OpenLigaDB 補(社群填寫,目前 ${matchGoals.count} 場;比分逐場對過本站賽果、每一球都有人名與分鐘才收`
+        + `${matchGoals.refused.length ? `,${matchGoals.refused.length} 場沒過、不收` : ''})。控球、射門、陣容與評分它沒有`] : []),
     ],
     sources: [
       { name: `openfootball / football.json(${L.ofCode})`, url: 'https://github.com/openfootball/football.json' },
@@ -1021,6 +1049,7 @@ export async function buildLeague(L) {
          剩下的憑印象填就是編一個網址出來。這個組法是 league-fetch.mjs 的同一條。 */
       { name: `football-data.co.uk(${DIV})`,
         url: `https://www.football-data.co.uk/mmz4281/${CURRENT_SEASON.slice(2, 4)}${CURRENT_SEASON.slice(-2)}/${DIV}.csv` },
+      ...(matchGoals ? [{ name: 'OpenLigaDB(ODbL)', url: matchGoals.sourceUrl }] : []),
     ],
     sourceCoverage: coverage,
     model: {
@@ -1245,6 +1274,7 @@ export async function buildLeague(L) {
   await write('live-lite', liveOut);   // 單場頁讀的瘦版(2026-09-27);這幾個聯賽沒有即時快照,兩份一樣
   /* blocked 有明確語意(整季拿不到)。德甲**不是**沒有資料源 —— 來源在,只是 raw 還沒抓,
      所以是 'not-fetched',不是 'no-source'。這兩句對讀者的意義完全不同(CLAUDE.md 一整條在講)。 */
+  if (matchGoals) await write('match-goals', matchGoals);
   await write('reports', {
     seasons: reportCount ? [...new Set(Object.keys(current.index).map(k => k.split('|')[0]))].sort() : [],
     /* 本季的索引:「季|主|客」→ 場次 id,報告本身在 match-reports/{季}/{id}.json,點開那一場才載 */

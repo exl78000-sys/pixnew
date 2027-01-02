@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e78888a3';
+import * as C from './core.js?v=f4350209';
 import { matchCardSpec, shareCard } from './share-card.js?v=0157ec35';
 
 const app = document.getElementById('app');
@@ -547,7 +547,7 @@ try {
       rep ? C.matchReportCards(rep, { order: ['lineups'] }).trim() : ''].filter(Boolean).join('\n');
     const post = {
       // goalsCard 是英超官方事件那一份,西甲目前沒有 —— 它自己會回空字串
-      events: `${goalsCard(f)}${part(['events'], '進球與比賽事件', '供應商回傳的完整事件時間軸')}`,
+      events: `${goalsCard(f)}${rep ? '' : backupGoalsCard(f)}${part(['events'], '進球與比賽事件', '供應商回傳的完整事件時間軸')}`,
       ours: probCurveCard(f),
       tactics: part(['tactics'], '戰術', '由本場已核對數據自動生成,不是人寫的評論'),
       lineups: lineupBoards ? `<div class="section" style="margin-top:18px"><h2>陣容</h2>
@@ -745,6 +745,12 @@ try {
        備援(API-Football)方案不含本賽季、補不了缺口這件事仍要講,
        但它不能升格成「整季拿不到」:那句話會蓋掉隔壁十幾場已經發布的完整賽後資料。 */
     const backup = reports?.backupBlocked;
+    /* 來源停了(FotMob 要授權)就照實講,不可以說「還沒抓到、等下一次」—— 那會讓讀者等一個不會來的東西 */
+    if (meta.sourceAlerts?.length && reports?.count) {
+      return `<div class="card"><div class="note warn"><b>這一場沒有完整的賽後資料。</b>
+          提供球隊統計、陣容與評分的來源已停止開放,所以這幾項暫時不會出現;不會用估算值補上。</div>
+        <div class="tiny dim" style="margin-top:10px">${C.esc(meta.sourceAlerts[0])}</div></div>`;
+    }
     return `<div class="card"><div class="note info"><b>這場尚待永久快取。</b>
         必須同時取得球隊統計、兩隊正式陣容、事件、球員數據與至少一筆評分,且比分核對一致才會發布。缺任何一項都不會用估算值補上。${
           reports?.count ? `本季已有 ${reports.count} 場發布完整賽後資料,所以這是「還沒抓到」,不是拿不到。` : ''}</div>
@@ -928,6 +934,17 @@ try {
         ${live ? `<div class="note" style="margin-top:10px">這一場的賽果還沒進本站的賽程資料
           (上游 openfootball 比官方慢),所以上面的分頁還停在賽前。
           事件本身是官方的,兩分鐘更新一次。</div>` : ''}</div>`;
+  }
+
+  /* 沒有賽後報告、但有另一個來源的進球者(目前只有德甲的 OpenLigaDB)。一定要講它是社群填的、核對過什麼 */
+  function backupGoalsCard(f) {
+    const g = pack['match-goals'];
+    if (!g?.goals?.length) return '';
+    const c = g.check ?? {};
+    return `<div class="section"><h2>進球時間軸</h2><span class="hint">${C.esc(g.source)}・進球者與時間</span></div>
+      <div class="card">${C.goalTimeline(g.goals, { home: f.home, away: f.away,
+        note: `資料來自 <a href="${C.esc(g.sourceUrl)}" target="_blank" rel="noopener">${C.esc(g.source)}</a>(社群填寫,ODbL),比分已對過本站賽果。${
+          c.named ? `本季有兩個來源的 ${c.matches} 場裡,進球者 ${c.sameScorer}/${c.named} 相同。` : ''}上半場補時的進球照原始分鐘印(46 分可能是 45+1)。` })}</div>`;
   }
 
   function articleCard(art, fallbackTitle, phase = 'pre') {

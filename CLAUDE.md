@@ -46,6 +46,8 @@ build 逐季量三個數字,**涵蓋全部場次而且缺口等於烏龍球數**
 上面每一句「由 FotMob 供」現在都停在 12-01。打 FotMob API 的抓取器**一律走 `lib/fotmob-gate.mjs` 的 `fotmobFetch`**
 (被拒就一小時內不再發請求、記進 `data/raw/status-fotmob.json`;新抓取器不可以自己 `fetch` FotMob,`npm test` 守著),
 畫面由 `sourceAlerts` 講明停在哪一天;英冠西甲德義法的賽果與開球時間改由 football-data.org 逐場核對後補(第四來源)。
+**2027-01-02 再問一次**:403 `TURNSTILE_SILENT`(Cloudflare 真人驗證)、robots.txt 對程式 `Disallow: /api/*` —— 是明確不開放,不要等它恢復。
+德甲沒有賽後報告的場次,進球者與時間由 **OpenLigaDB** 補(`lib/openligadb.mjs`、`match-goals.json`;社群填寫,逐場三道核對才收,畫面標明)。
 付費或 ESPN 內部 API 要不要接是使用者的決定,見補齊規劃「FotMob 401 之後」。
 
 **本站有兩種合法的球員層,前端看 `leaders.source` 分岔**:`match-aggregate`(英冠與盃賽,
