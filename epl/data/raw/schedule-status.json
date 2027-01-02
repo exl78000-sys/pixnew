@@ -1,9 +1,9 @@
 {
  "_note": "官方賽程狀態快照 + 本站自建的改期歷史(供應商不提供歷史,changes 永久累積)。產生:npm run schedule:status。",
- "fetchedAt": "2027-01-02T11:50:54.145Z",
+ "fetchedAt": "2027-01-02T17:59:16.197Z",
  "leagues": {
   "pl": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 380,
    "matches": [
     {
@@ -2183,55 +2183,79 @@
      "home": "BHA",
      "away": "MUN",
      "utcDate": "2027-01-02T12:30:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      4,
+      2
+     ]
     },
     {
      "fdId": 560723,
      "home": "BRE",
      "away": "CRY",
      "utcDate": "2027-01-02T15:00:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      4,
+      4
+     ]
     },
     {
      "fdId": 560725,
      "home": "ARS",
      "away": "IPS",
      "utcDate": "2027-01-02T15:00:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "fdId": 560726,
      "home": "SUN",
      "away": "HUL",
      "utcDate": "2027-01-02T15:00:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      0,
+      1
+     ]
     },
     {
      "fdId": 560727,
      "home": "LIV",
      "away": "COV",
      "utcDate": "2027-01-02T15:00:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      2,
+      1
+     ]
     },
     {
      "fdId": 560729,
      "home": "NFO",
      "away": "FUL",
      "utcDate": "2027-01-02T15:00:00Z",
-     "status": "TIMED",
-     "matchday": 19
+     "status": "FINISHED",
+     "matchday": 19,
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "fdId": 560722,
      "home": "BOU",
      "away": "AVL",
      "utcDate": "2027-01-02T17:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 19
     },
     {
@@ -3773,7 +3797,7 @@
    ]
   },
   "en2": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 552,
    "matches": [
     {
@@ -9395,7 +9419,7 @@
    ]
   },
   "es1": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 380,
    "matches": [
     {
@@ -11467,23 +11491,31 @@
      "home": "RAY",
      "away": "ATM",
      "utcDate": "2027-01-02T13:00:00Z",
-     "status": "TIMED",
-     "matchday": 18
+     "status": "FINISHED",
+     "matchday": 18,
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "fdId": 564800,
      "home": "LEV",
      "away": "VAL",
      "utcDate": "2027-01-02T15:15:00Z",
-     "status": "TIMED",
-     "matchday": 18
+     "status": "FINISHED",
+     "matchday": 18,
+     "score": [
+      0,
+      0
+     ]
     },
     {
      "fdId": 564799,
      "home": "RSO",
      "away": "OSA",
      "utcDate": "2027-01-02T17:30:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 18
     },
     {
@@ -13129,7 +13161,7 @@
    ]
   },
   "de1": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 306,
    "matches": [
     {
@@ -16087,7 +16119,7 @@
    ]
   },
   "it1": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 380,
    "matches": [
     {
@@ -18015,31 +18047,43 @@
      "home": "CAG",
      "away": "GEN",
      "utcDate": "2027-01-02T11:30:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      2,
+      1
+     ]
     },
     {
      "fdId": 558474,
      "home": "TOR",
      "away": "VEN",
      "utcDate": "2027-01-02T14:00:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      2,
+      1
+     ]
     },
     {
      "fdId": 558478,
      "home": "FIO",
      "away": "LAZ",
      "utcDate": "2027-01-02T14:00:00Z",
-     "status": "TIMED",
-     "matchday": 17
+     "status": "FINISHED",
+     "matchday": 17,
+     "score": [
+      5,
+      2
+     ]
     },
     {
      "fdId": 558471,
      "home": "ROM",
      "away": "FRO",
      "utcDate": "2027-01-02T17:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 17
     },
     {
@@ -19773,7 +19817,7 @@
    ]
   },
   "fr1": {
-   "fetchedAt": "2027-01-02T11:50:54.145Z",
+   "fetchedAt": "2027-01-02T17:59:16.197Z",
    "count": 306,
    "matches": [
     {
@@ -21293,7 +21337,7 @@
      "home": "BST",
      "away": "MAR",
      "utcDate": "2027-01-02T16:00:00Z",
-     "status": "TIMED",
+     "status": "IN_PLAY",
      "matchday": 15
     },
     {
