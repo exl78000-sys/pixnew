@@ -12,6 +12,7 @@ import { bridgeUclTeamIds } from './lib/ucl-ids.mjs';
 import { createHash } from 'node:crypto';
 import { loadTeams } from './lib/teams.mjs';
 import { attachFixtureGrids } from './lib/fixture-grids.mjs';
+import { analysisIndexOf, matchPackOf, readPackSources } from './lib/match-pack.mjs';
 // 導覽五區的 navState(2026-09-30):core.js 要先有假的 document 才載得進來,所以在下面那一節載入後才指派
 let NAV_CORE = null;
 import { isCupTbd } from './lib/adapters/fotmob-cups.mjs';
@@ -4694,7 +4695,7 @@ async function checkDataGap() {
         && /不保證是在講這一場/.test(pa)                     // 警語
         && /兩隊都提到/.test(pa)                             // 標的是事實(兩隊都提到),不是推論
         && /C\.safeUrl\(n\.link\)/.test(pa)                 // 外部連結一樣要過 scheme 檢查
-        && /'prob-history', 'news'/.test(pa)                 // 有載入 news
+        && /'form', 'news'/.test(pa)                 // 有載入 news
         // 不可以混進已核對那一區 —— 那一區的價值就在嚴格
         && pa.indexOf('function relatedNewsSection') !== pa.indexOf('function expertOpinionSection');
     })()],
@@ -5697,14 +5698,54 @@ async function checkDataGap() {
       }
       const JS = join(ROOT, 'web', 'assets', 'js');
       const users = readdirSync(JS).filter(f => f.endsWith('.js') && /'fixture-grids'/.test(readFileSync(join(JS, f), 'utf8')));
-      if (users.join() !== 'page-analysis.js') bad.push(`讀 fixture-grids 的是 ${users.join('、') || '沒有人'}(只該是 page-analysis.js)`);
+      if (users.join() !== 'page-analysis.js') bad.push(`讀 fixture-grids 的是 ${users.join('、') || '沒有人'}(只該是 page-analysis.js,從逐場包拿)`);
       const pa = readFileSync(join(JS, 'page-analysis.js'), 'utf8');
       const mainLoad = (pa.match(/C\.load\(([^)]*)\)/) ?? [])[1] ?? '';
-      if (!/'fixture-grids'/.test(mainLoad)) bad.push('page-analysis.js 的主清單沒有 fixture-grids(熱圖會靜靜消失)');
+      // 2027-01-02 起四份整季的檔改成逐場包:主清單不准再載,而且一定要真的去載包(不然文章、交手、曲線、熱圖一起靜靜消失)
+      if (/'fixture-grids'|'analysis'|'h2h'|'prob-history'/.test(mainLoad)) bad.push('page-analysis.js 的主清單又載回整季的文章 / 交手 / 曲線 / 機率格');
+      if (!/loadFrom\(C\.league\(\), \[`match-pack\/\$\{target\.id\}`\]\)/.test(pa)) bad.push('page-analysis.js 沒有載逐場包');
       for (const f of ['build.mjs', 'build-laliga.mjs', 'build-championship.mjs', 'lib/build-league.mjs']) {
         if (!/splitFixtureGrids\(fixtures\)/.test(readFileSync(join(ROOT, 'scripts', f), 'utf8'))) bad.push(`${f} 寫 fixtures 沒有走 splitFixtureGrids`);
       }
       return [bad.length === 0, bad.slice(0, 6).join(';')];
+    })()],
+    /* ── 單場頁的逐場包(2027-01-02)──
+       每一場的包要等於整季四份裡屬於它的那一份;全部的包合起來,本季該有的文章 / 曲線 / 機率格一筆都不能少。
+       目錄不進版控:本機沒 build 過就講一聲略過,CI 一定要有。 */
+    ['單場逐場包:每一場都有、內容等於整季產物的那一場、合起來一筆不少;文章索引的鍵跟文章一致', (() => {
+      const dirs = [['pl', join(ROOT, 'web', 'data')], ...readdirSync(join(ROOT, 'web', 'data', 'leagues')).map(k => [k, join(ROOT, 'web', 'data', 'leagues', k)])];
+      const bad = [];
+      for (const [lg, dir] of dirs) {
+        if (!existsSync(join(dir, 'match-pack'))) {
+          if (process.env.CI) bad.push(`${lg}:沒有 match-pack/`); else console.log(`    ⚠ ${lg}:本機還沒有 match-pack/(跑一次 npm run build),略過`);
+          continue;
+        }
+        const src = readPackSources(dir);
+        const seen = { pre: 0, post: 0, curve: 0, grid: 0 };
+        for (const f of src.fixtures) {
+          const p = join(dir, 'match-pack', `${f.id}.json`);
+          if (!existsSync(p)) { bad.push(`${lg}:${f.id} 沒有包`); continue; }
+          const got = JSON.parse(readFileSync(p, 'utf8'));
+          if (JSON.stringify(got) !== JSON.stringify(matchPackOf(f, src))) bad.push(`${lg}:${f.id} 的包跟整季產物不同`);
+          seen.pre += Object.keys(got.analysis.pre).length; seen.post += Object.keys(got.analysis.post).length;
+          seen.curve += Object.keys(got['prob-history'].matches).length; seen.grid += Object.keys(got['fixture-grids']).length;
+        }
+        const n = o => Object.keys(o ?? {}).length;
+        const want = { pre: n(src.analysis?.pre), post: n(src.analysis?.post), curve: n(src.probHistory?.matches), grid: n(src.grids) };
+        for (const k of Object.keys(want)) if (seen[k] !== want[k]) bad.push(`${lg}:${k} 整季 ${want[k]} 筆、逐場包合起來 ${seen[k]} 筆`);
+        const ix = JSON.parse(readFileSync(join(dir, 'analysis-index.json'), 'utf8'));
+        if (JSON.stringify(ix) !== JSON.stringify(analysisIndexOf(src.analysis))) bad.push(`${lg}:文章索引跟文章對不上`);
+      }
+      return [bad.length === 0, bad.slice(0, 6).join(';')];
+    })()],
+    ['總覽名冊帶上季名次與場均勝點,跟 teams.json 一致(單場頁的對比讀它)', (() => {
+      const bad = [];
+      for (const dir of [join(ROOT, 'web', 'data'), ...readdirSync(join(ROOT, 'web', 'data', 'leagues')).map(k => join(ROOT, 'web', 'data', 'leagues', k))]) {
+        const r = f => JSON.parse(readFileSync(join(dir, f), 'utf8'));
+        const ov = new Map(r('overview.json').teams.map(t => [t.code, t.lastSeason]));
+        for (const t of r('teams.json')) if ((t.lastSeason?.pos ?? null) !== (ov.get(t.code)?.pos ?? null) || (t.lastSeason?.ppg ?? null) !== (ov.get(t.code)?.ppg ?? null)) bad.push(t.code);
+      }
+      return [bad.length === 0, bad.slice(0, 8).join('、')];
     })()],
     /* ── 逐場統計彙總拆出 teams.json(2026-09-28,A8)──
        teams.json 十幾頁在載,matchStats 只有球隊頁詳情讀 —— 每個聯賽一份 team-stats.json(隊碼 → 彙總,沒資料的隊不留鍵),
@@ -5785,7 +5826,7 @@ async function checkDataGap() {
         return [...names];
       };
       // 單場頁 2026-09-27 起也算(不載 live、名冊改摘要、官方本體逐場檔之後量到英超約 1.5 MB;fixtures 429 KB 仍是整份)
-      const budgets = [['page-index.js', 1.5], ['page-players.js', 1.5], ['page-analysis.js', 2.0]];
+      const budgets = [['page-index.js', 1.5], ['page-players.js', 1.5], ['page-analysis.js', 1.6]];   // 2.0 → 1.6:四份整季的檔改成逐場包之後
       const dirs = [['pl', join(ROOT, 'web', 'data')],
         ...readdirSync(join(ROOT, 'web', 'data', 'leagues'), { withFileTypes: true }).filter(e => e.isDirectory())
           .map(e => [e.name, join(ROOT, 'web', 'data', 'leagues', e.name)])];

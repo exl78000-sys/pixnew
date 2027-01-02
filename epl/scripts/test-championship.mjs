@@ -281,7 +281,7 @@ const table = out('table'), results = out('results'), sim = out('sim');
   const writers = ['scripts/build.mjs', 'scripts/build-laliga.mjs', 'scripts/build-championship.mjs', 'scripts/lib/build-league.mjs'];
   const badW = writers.filter(f => !/aiPre\[pairOf\(f\)\] = rep/.test(src(f)) || /aiPre\[`\$\{f\.home\}\|/.test(src(f)));
   check('四份 build 的賽前文章都用 pairOf 當鍵', badW.length === 0, badW.join('、'));
-  const readers = [['web/assets/js/page-analysis.js', /analysis\.pre\[C\.pairKey\(f\)\]/], ['web/assets/js/page-analysis.js', /\['prob-history'\]\?\.matches\?\.\[C\.pairKey\(f\)\]/],
+  const readers = [['web/assets/js/page-analysis.js', /analysis\.pre\[C\.pairKey\(f\)\]/], ['web/assets/js/page-analysis.js', /pack\['prob-history'\]\?\.matches\?\.\[C\.pairKey\(f\)\]/],
     ['web/assets/js/fixture-list.js', /analysis\.pre\[C\.pairKey\(f\)\]/], ['scripts/build-obsidian.mjs', /analysis\?\.pre\?\.\[pairOf\(f\)\]/],
     ['scripts/build-obsidian.mjs', /probHistory\.matches\?\.\[pairOf\(f\)\]/]];
   const badR = readers.filter(([f, re]) => !re.test(src(f))).map(([f]) => f);

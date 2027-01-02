@@ -1,5 +1,5 @@
-import * as C from './core.js?v=e16c2d1a';
-import { mountMyStrip } from './my-strip.js?v=1da19b17';
+import * as C from './core.js?v=1359de97';
+import { mountMyStrip } from './my-strip.js?v=39310ffd';
 import { matchTag, pickToday, TAG_RULES } from './today.js?v=51d10034';
 
 const app = document.getElementById('app');
@@ -110,7 +110,8 @@ try {
 
   /* 這一頁的分頁清單。只列這個聯賽真的開放的頁 —— open 是 null 代表全開(英超)。 */
   function openPages(lg) {
-    return ['index', 'live', 'teams', 'tactics', 'players', 'news', 'model'].filter(p => !C.closedPage(lg, p));
+    // 跟聯賽分頁同一組:實時戰況、戰術、動態 2026-11-07 都併掉了,再列就是六顆按鈕繞轉址回到同一頁
+    return ['index', 'teams', 'players', 'model'].filter(p => !C.closedPage(lg, p));
   }
   /* 一律明講聯賽。寫成「pl 就不給」會在站在西甲時被 link() 繼承成 es1(踩過) */
   function pageLink(page, lg) { return C.link(page, { league: lg }); }
@@ -138,7 +139,7 @@ try {
           <div class="tiny dim" style="margin-top:3px">${C.esc(m.currentSeason)}・基準日 ${C.esc(m.asOf)}</div></div>
         <span class="pill accent">${m.counts?.teams ?? '—'} 隊</span>
       </div>
-      <div class="grid g3" style="margin:14px 0 10px">
+      <div class="lg-facts">
         <div><div class="tiny dim">已賽</div><b class="mono">${played}</b>
           <span class="tiny dim">/ ${data.fixtures.length}</span></div>
         <div><div class="tiny dim">球員</div>${noPlayers
@@ -158,7 +159,7 @@ try {
         ${C.esc(m.players?.note ?? '這個聯賽沒有球員級的資料源。')}</div>` : ''}
       <div class="tags" style="margin-top:12px">
         ${openPages(lg).map((p, i) => `<a class="pill ${i === 0 ? 'info' : ''}"
-          href="${pageLink(p, lg)}">${C.esc(C.pageLabel(p, lg))}</a>`).join('')}
+          href="${pageLink(p, lg)}">${C.esc(p === 'index' ? '比賽' : p === 'model' ? '模型' : C.pageLabel(p, lg))}</a>`).join('')}
       </div></div>`;
   }
 

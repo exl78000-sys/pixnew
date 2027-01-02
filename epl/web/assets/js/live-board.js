@@ -1,7 +1,7 @@
-import * as C from './core.js?v=e16c2d1a';
+import * as C from './core.js?v=1359de97';
 import { followedIn } from './follow.js?v=02130043';
-import { mountSimTable } from './sim-table.js?v=557d578c';
-import { mountWhatIf } from './whatif-view.js?v=2f6394be';
+import { mountSimTable } from './sim-table.js?v=37edf81f';
+import { mountWhatIf } from './whatif-view.js?v=49f1550d';
 
 /* 聯賽頁的「比賽現況」與積分榜(2026-11-07,使用者:「聯賽跟實時戰況如何簡化合併?」→「併成一頁」)。
 
@@ -422,8 +422,16 @@ export function mountLiveBoard(el, { meta, fixtures, table, sim, teams, analysis
 
   /* ── 完整賽後 / 場中報告 ───────────── */
   // 賽後文章跟賽前分析走同一套流程:數字先算完,文字只能引用算好的數字
-  function articleCard(m) {
-    const art = analysis.post[`${m.season ?? meta.currentSeason}|${m.home}|${m.away}`];
+  /* 首頁只載文章索引(analysis-index,值是 1),本體在這一場的逐場包 —— 讀者點開報告時才載 */
+  async function articleOf(m) {
+    const key = `${m.season ?? meta.currentSeason}|${m.home}|${m.away}`;
+    // 抽屜多半是「快照沒帶 fixtureId」的場次在用,所以用賽程對回 id,不能只認 m.fixtureId
+    const id = m.fixtureId ?? fixtures.find(f => C.reportKey(f) === key)?.id;
+    if (!analysis.post[key] || !id) return null;
+    const name = `match-pack/${id}`;
+    return (await C.loadFrom(C.league(), [name]).catch(() => null))?.data[name]?.analysis?.post?.[key] ?? null;
+  }
+  function articleCard(art) {
     if (!art) return '';
     return `<div class="card"><h3>${C.esc(art.title)}
         <span class="pill tiny ${art.source === 'llm' ? 'accent' : ''}">${art.source === 'llm' ? 'AI 潤稿' : '自動生成'}</span></h3>
@@ -443,6 +451,7 @@ export function mountLiveBoard(el, { meta, fixtures, table, sim, teams, analysis
     }
     // 報告本體不重複儲存大型 base64 圖片，點開報告時才與本機球員庫合併頭貼。
     try { m = C.reportWithPlayerPhotos(m, await getPlayerByCode()); } catch { /* 圖片失敗仍顯示報告 */ }
+    const art = await articleOf(m);
     const p = m.finished ? m.preMatch : m.inplay;
     C.drawer(`${C.badge(m.home)} ${C.name(m.home)} ${m.hs ?? '-'}-${m.as ?? '-'} ${C.name(m.away)} ${C.badge(m.away)}`, `
       <div class="card">
@@ -468,7 +477,7 @@ export function mountLiveBoard(el, { meta, fixtures, table, sim, teams, analysis
         <div class="tiny dim" style="margin-top:8px">每一句都只引用模型與官方名單算出的數字,不摻臆測;完場後由賽後分析接手。</div>
       </div>` : ''}
 
-      ${articleCard(m)}
+      ${articleCard(art)}
 
       ${C.matchReportCards(m)}
 

@@ -1095,7 +1095,10 @@ input:focus-visible, tbody tr.clickable:focus-visible {
 .clamp-more:hover { text-decoration: underline; }
 .clamp-more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .stamp-row.compact { gap: 6px 8px; align-items: center; }
-.stamp-row.compact .stamp .dim { display: none; }
+.stamp-row.compact .stamp .dim, .stamp-row.compact .stamp.dup { display: none; }
+.head-acts { display: inline-flex; align-items: center; gap: 8px; }
+/* 總覽的聯賽卡:三個數字固定一列三格。原本走 .g3(一格至少 250px),手機上疊成三列,六張卡佔兩屏半 */
+.lg-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0 10px; }
 .stamp-row .clamp-more { padding: 0 4px; }
 @media (max-width: 640px) {
   /* 手機上數字卡一張佔一列,四張就用掉整個第一屏(球隊詳情、國家隊、模型頁);改兩欄 */

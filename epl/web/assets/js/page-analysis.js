@@ -1,10 +1,9 @@
-import * as C from './core.js?v=e16c2d1a';
+import * as C from './core.js?v=1359de97';
 import { matchCardSpec, shareCard } from './share-card.js?v=0157ec35';
 
 const app = document.getElementById('app');
 
 try {
-  // prob-history 的鍵帶連字號,解構拿不到,所以先收整包再取
   /* 球員讀 players-list(2026-09-27,A6 第二段):這一頁只用 code / sportmonksId → 頭貼、關鍵球員的幾個數字、傷停,
      整份 players.json(1.2 MB)沒有地方用。形狀同名同層,下面的 playerEntries / squadCard / squadHtml 一個字沒改。 */
   /* 單場頁的摘要(2026-09-27):
@@ -13,19 +12,11 @@ try {
      - 官方逐場資料只讀索引 official.json,這一場的本體(先發 / 進球 / 時間軸)另外 loadFrom 一檔(official/{HOME}-{AWAY})。
      - 即時快照讀 live-lite.json(live.json 去掉每場 41 KB 的 advanced —— 那是實時頁報告抽屜用的,這一頁只用 sides 的先發與場上數據):
        646 KB → 兩百多 KB;即時面板之後照舊走 feed(C.liveFeeds)覆蓋。 */
-  const data = await C.load('meta', 'clubs', 'overview', 'fixtures', 'h2h', 'players-list', 'tactics', 'analysis', 'reports', 'experts', 'lineups', 'live-lite', 'shapes', 'official', 'form', 'prob-history', 'news', 'fixture-grids');
-  const { meta, clubs, overview, fixtures, h2h, 'players-list': players, tactics, analysis, reports, experts, lineups, 'live-lite': live, shapes, official, form } = data;
+  const data = await C.load('meta', 'clubs', 'overview', 'fixtures', 'players-list', 'tactics', 'reports', 'experts', 'lineups', 'live-lite', 'shapes', 'official', 'form', 'news');
+  const { meta, clubs, overview, fixtures, 'players-list': players, tactics, reports, experts, lineups, 'live-lite': live, shapes, official, form } = data;
   const teams = overview?.teams ?? [];
   /* 賽前缺陣名單:只有 meta.unavailable 有值的聯賽(英冠、德義法)才去載,其他聯賽不發這個請求 */
   const unavail = meta.unavailable ? (await C.loadFrom(C.league(), ['unavailable'])).data.unavailable ?? null : null;
-  /* 比分機率格(2026-09-30,A9):fixtures.json 不再帶 grid,另存 fixture-grids.json(首頁那幾頁不用載它)。
-     掛回 prediction.grid / postFit.grid,下面的熱圖一個字沒改;缺檔就沒有熱圖(本來 p.grid 沒有就不畫)。 */
-  for (const f of fixtures ?? []) {
-    const g = data['fixture-grids']?.[f.id];
-    if (!g) continue;
-    if (g.prediction && f.prediction) f.prediction.grid = g.prediction;
-    if (g.postFit && f.postFit) f.postFit.grid = g.postFit;
-  }
   C.registerTeams(clubs); C.registerTeams(teams);
   C.nav();
   /* 完整版(renderMatch)吃的是英超才有的東西:FPL 球員欄位、傷停、預估先發、官方事件。
@@ -63,6 +54,18 @@ try {
   const hq = C.qs('home'), aq = C.qs('away');
   const target = id ? fixtures.find(f => f.id === id)
     : hq && aq ? fixtures.find(f => f.home === hq && f.away === aq) : null;
+  /* 這一場的逐場包(2027-01-02):AI 文章、歷來交手、勝率曲線、比分機率格原本是四份整季的檔(約 580 KB),這一頁只用一場。
+     包裡維持四份原本的形狀、只留這一場的鍵,所以下面的查法都沒變;往季的場次沒有包,四樣本來就查不到。 */
+  const pack = target
+    ? (await C.loadFrom(C.league(), [`match-pack/${target.id}`]).catch(() => null))?.data[`match-pack/${target.id}`] ?? {} : {};
+  const analysis = pack.analysis ?? { pre: {}, post: {} };
+  const h2h = pack.h2h ?? {};
+  {
+    // 比分機率格掛回 prediction.grid / postFit.grid(2026-09-30 起 fixtures.json 不帶);沒有就不畫熱圖
+    const g = target && pack['fixture-grids']?.[target.id];
+    if (g?.prediction && target.prediction) target.prediction.grid = g.prediction;
+    if (g?.postFit && target.postFit) target.postFit.grid = g.postFit;
+  }
   /* 往季的場次**不在 `fixtures` 裡**(那一份只有本季),但 2026-09-16 起它們有賽後報告。
      索引在 `reports.archive.ids`(只有 id —— 報告本身是 `match-reports/{季}/{id}.json`
      逐場檔,點開這一場才載;整份內嵌的話首頁會從 1.6 MB 變成二十幾 MB)。
@@ -172,13 +175,12 @@ try {
           : `<span class="pill warn tiny" id="headPhase">${C.elapsedText(state.elapsed)}</span>`}</span>
         ${/* 實時戰況 2026-11-07 併進聯賽頁(每個聯賽都有,沒有即時來源的照樣有依賽程推的進行中與開賽倒數),
               所以不用再問 closedPage(…'live') —— 連到聯賽頁的「比賽現況」那一區。 */''}
-        ${f.played
+        <span class="head-acts">${f.played
           ? `<a class="pill info tiny" href="#panel-post" data-view="post">看賽後分析 ↓</a>`
           : `<a class="pill info tiny" href="${C.link('index')}#live">看本輪比賽現況 →</a>`}
+        <button class="pill" type="button" id="shareCardBtn">分享圖卡</button></span>
       </div>
-      <div class="row" style="justify-content:flex-end;gap:8px;margin-top:10px">
-        <span class="tiny dim" id="shareMsg" aria-live="polite"></span>
-        <button class="pill" type="button" id="shareCardBtn">分享圖卡</button></div>
+      <div class="tiny dim" id="shareMsg" aria-live="polite" style="text-align:right"></div>
     </div>
 
     ${/* **比賽進行中也要看得到事件。** 時間軸原本只畫在 f.played 的賽後分頁裡,
@@ -904,7 +906,7 @@ try {
   }
 
   function probCurveCard(f) {
-    const rec = data['prob-history']?.matches?.[C.pairKey(f)];
+    const rec = pack['prob-history']?.matches?.[C.pairKey(f)];
     if (!rec) return '';
     return `<div class="section"><h2>勝率變化</h2>
         <span class="hint">本站模型的即時機率・比賽中約每 2 分鐘一點</span></div>

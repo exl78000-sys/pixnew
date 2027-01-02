@@ -29,7 +29,9 @@ export function overviewFrom({ meta, teams, fixtures, news, live, table = null }
     meta,
     /* colors 與 elo 是單場頁(2026-09-27 起也讀這一份當名冊)要的:隊色給徽章與雷達、Elo 給賽前對比。都很小。 */
     teams: teams.map(t => ({ code: t.code, en: t.en, zh: t.zh ?? null, of: t.of ?? null, crest: t.crest ?? null,
-      colors: t.colors ?? null, elo: t.elo ?? null })),
+      colors: t.colors ?? null, elo: t.elo ?? null,
+      /* 單場頁的「上季名次 / 場均勝點」。2026-09-27 名冊從 teams.json 換成這一份時漏了它,那兩列從那天起兩隊都印「—」。 */
+      lastSeason: t.lastSeason ? { pos: t.lastSeason.pos, ppg: t.lastSeason.ppg } : null })),
     /* 已完賽的比分(2026-11-07,使用者:「即將到來比賽分左右邊 右邊顯示已完賽比分」)。
        只在有值時寫,沒踢的場次一個鍵都不多;暫定比分(FotMob 補的、社群賽果檔還沒到)要帶旗標,
        右邊那一欄才講得出「暫定」—— 不帶的話它看起來跟核對過的比分一模一樣。

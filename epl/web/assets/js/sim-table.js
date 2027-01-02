@@ -1,4 +1,4 @@
-import * as C from './core.js?v=e16c2d1a';
+import * as C from './core.js?v=1359de97';
 import { followedIn, followStar, bindFollowStars } from './follow.js?v=02130043';
 
 /* ── 本季預測積分榜(共用模組) ─────────────────────────

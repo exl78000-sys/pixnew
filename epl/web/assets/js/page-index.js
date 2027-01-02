@@ -1,8 +1,8 @@
-import * as C from './core.js?v=e16c2d1a';
-import { mountFixtureList } from './fixture-list.js?v=cbb3b8b8';
+import * as C from './core.js?v=1359de97';
+import { mountFixtureList } from './fixture-list.js?v=c8c695ea';
 import { followedIn, bindFollowStars, followStar } from './follow.js?v=02130043';
-import { mountLiveBoard } from './live-board.js?v=5099efe8';
-import { renderNewsView } from './news-view.js?v=efe446f1';
+import { mountLiveBoard } from './live-board.js?v=9c92c8fb';
+import { renderNewsView } from './news-view.js?v=aa29204c';
 
 const app = document.getElementById('app');
 
@@ -147,8 +147,8 @@ try {
      11-07 把實時戰況併進這一頁時載的是整份,11-08 那一輪踢完首頁就超過 1.5 MB 的資料預算,部署連紅九輪。
      卡片只用比分、分鐘、勝率與進球者,瘦版都有;畫完之後 live-board 照舊走 feed 覆蓋(那一份是整份),抽屜要 advanced 時自己補抓。
      跟單場頁 2026-09-27 的做法同一條。 */
-  const { fixtures, news, results, reports, analysis, 'live-lite': live, table, sim } =
-    await C.load('fixtures', 'news', 'results', 'reports', 'analysis', 'live-lite', 'table', 'sim');
+  const { fixtures, news, results, reports, 'analysis-index': analysis, 'live-lite': live, table, sim } =
+    await C.load('fixtures', 'news', 'results', 'reports', 'analysis-index', 'live-lite', 'table', 'sim');
   fixturesAll = fixtures;
 
   /* 比賽現況與積分榜(原實時戰況頁):輪詢、先畫再覆蓋、走鐘都在 live-board.js 裡 */

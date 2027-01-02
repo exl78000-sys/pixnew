@@ -821,10 +821,23 @@ export function tidyPage(root = typeof document !== 'undefined' ? document.getEl
     row.dataset.tidy = '1';
     if (row.querySelectorAll('.stamp').length < 2) continue;
     row.classList.add('compact');
+    // 收起來只剩種類,同一種只留一顆(「每日更新 每日更新」講的是同一句話);點「時效明細」照樣全列
+    const kinds = new Set();
+    for (const st of row.querySelectorAll('.stamp')) {
+      const k = st.querySelector('.pill')?.textContent.trim();
+      if (kinds.has(k)) st.classList.add('dup'); else kinds.add(k);
+    }
     const b = document.createElement('button');
     b.type = 'button'; b.className = 'clamp-more'; b.dataset.tidyStamps = '1'; b.setAttribute('aria-expanded', 'false');
     b.textContent = '時效明細';
     row.appendChild(b);
+  }
+  // 分頁列比畫面寬時,選中的那一格要看得到(手機上盃賽的「國家隊」原本被切掉一半)。同一格只捲一次,不跟讀者的手搶
+  for (const seg of root.querySelectorAll('.seg')) {
+    const on = seg.querySelector(':scope > .on');
+    if (!on || seg.scrollWidth <= seg.clientWidth + 2 || seg.dataset.shown === on.textContent) continue;
+    seg.dataset.shown = on.textContent;
+    seg.scrollLeft += on.getBoundingClientRect().right - seg.getBoundingClientRect().right + 24;
   }
   for (const el of root.querySelectorAll('.note:not(.warn):not(.bad):not([data-tidy]), p.small:not([data-tidy])')) tidyClamp(el, 2);
   /* 頁首標了 data-fold-detail 的頁(模型驗證:14 張表、手機 13,898px):每一區先給結論與圖,明細點了才展開 ——

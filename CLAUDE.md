@@ -644,6 +644,10 @@ page-players.js」。要在哪一頁多用一個球員欄位,先去 players-list
 **fixtures.json 不帶比分機率格(2026-09-30 起,A9)。** `prediction.grid` / `postFit.grid` 在 `fixture-grids.json`(`lib/fixture-grids.mjs`,
 場次 id → { prediction?, postFit? }),只有單場頁載、載完掛回原位。Node 端要讀 grid 走 `attachFixtureGrids`;其餘預測欄位照舊留在 fixtures.json。
 
+**單場頁的整季資料走逐場包(2027-01-02 起)。** AI 文章、歷來交手、勝率曲線、比分機率格由 `lib/match-pack.mjs` 拆成 `match-pack/{場次 id}.json`
+(`npm run build` 產生,不進版控),首頁只讀 `analysis-index.json`。單場頁要多用一份「整季一包」的資料時加進逐場包,**不要加回 C.load 主清單** ——
+它隨賽季長大,一輪踢完就超過資料預算、擋住部署(12-31 連三輪)。
+
 **官方逐場資料是索引 + 逐場檔(2026-09-27 起)。** `official.json` 只有索引與 managers,本體在 `official/{HOME}-{AWAY}.json`
 (`lib/official-files.mjs`);Node 端要讀先發或時間軸一律走 `readOfficialMatches(dir)`,不要自己讀 official.json 找 timeline —— 那裡已經沒有了。
 單場頁與聯賽首頁(2026-11-12 起)的第一次畫面讀 `live-lite.json`(沒有 advanced),之後走 feed 覆蓋;比賽現況的報告抽屜缺 advanced 才補抓整份 live。**整份 `live.json` 不准進任何一頁的主清單** —— 它一輪踢完會長到六百多 KB,合併當天量不出來(首頁因此超預算、部署連紅四天)。依 league 的預載只給那一頁真的載的那幾份
