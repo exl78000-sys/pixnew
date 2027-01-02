@@ -129182,7 +129182,26 @@
       "kind": "黃牌"
      }
     ],
-    "subs": [],
+    "subs": [
+     {
+      "person": 72239,
+      "team": 131,
+      "min": 66,
+      "label": "66'00",
+      "phase": "2",
+      "dirRaw": "ON",
+      "dir": "on"
+     },
+     {
+      "person": 129259,
+      "team": 131,
+      "min": 66,
+      "label": "66'00",
+      "phase": "2",
+      "dirRaw": "OFF",
+      "dir": "off"
+     }
+    ],
     "periods": [
      {
       "type": "PE",
@@ -129210,7 +129229,7 @@
      }
     ]
    },
-   "clock": "64'00"
+   "clock": "66'00"
   },
   "ARS|IPS": {
    "fixtureId": 129103,
@@ -131198,5 +131217,5 @@
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T13:52:09.896Z"
+ "fetchedAt": "2027-01-02T13:54:37.115Z"
 }
