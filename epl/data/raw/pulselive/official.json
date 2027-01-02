@@ -132976,7 +132976,7 @@
   "BOU|AVL": {
    "fixtureId": 129104,
    "kickoff": "2027-01-02T17:30:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -133410,10 +133410,23 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
    "clock": "00'00"
   }
  },
- "fetchedAt": "2027-01-02T17:29:39.531Z"
+ "fetchedAt": "2027-01-02T17:32:07.107Z"
 }
