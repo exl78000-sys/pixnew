@@ -129459,7 +129459,7 @@
   "ARS|IPS": {
    "fixtureId": 129103,
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -129468,9 +129468,31 @@
    "homeId": 1,
    "awayId": 8,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      7975
+     ],
+     [
+      14548,
+      13274,
+      50234,
+      69914
+     ],
+     [
+      64523,
+      19778
+     ],
+     [
+      141181,
+      11419,
+      21584
+     ],
+     [
+      32728
+     ]
+    ],
     "xi": [
      {
       "id": 13274,
@@ -129495,7 +129517,7 @@
       "playerId": null,
       "name": "Max Dowman",
       "shirt": 56,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -129657,9 +129679,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      8159
+     ],
+     [
+      15154,
+      49884,
+      49254,
+      51454
+     ],
+     [
+      63851,
+      49308
+     ],
+     [
+      127644,
+      125827,
+      64519
+     ],
+     [
+      75735
+     ]
+    ],
     "xi": [
      {
       "id": 51454,
@@ -129684,7 +129728,7 @@
       "playerId": null,
       "name": "Jaden Philogene",
       "shirt": 11,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -129738,7 +129782,7 @@
       "playerId": null,
       "name": "Abdul Fatawu Issahaku",
       "shirt": 7,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -129849,14 +129893,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "BRE|CRY": {
    "fixtureId": 129105,
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -129865,9 +129922,31 @@
    "homeId": 130,
    "awayId": 6,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "4-2-3-1",
+    "formationRaw": "4-2-3-1",
+    "rows": [
+     [
+      14723
+     ],
+     [
+      133460,
+      20113,
+      65987,
+      24369
+     ],
+     [
+      128891,
+      23194
+     ],
+     [
+      133890,
+      49731,
+      50460
+     ],
+     [
+      124052
+     ]
+    ],
     "xi": [
      {
       "id": 124052,
@@ -129883,7 +129962,7 @@
       "playerId": null,
       "name": "Dango Ouattara",
       "shirt": 11,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left/Right Winger",
       "captain": false
      },
@@ -129892,7 +129971,7 @@
       "playerId": null,
       "name": "Keane Lewis-Potter",
       "shirt": 23,
-      "pos": "F",
+      "pos": "D",
       "posInfo": "Striker",
       "captain": false
      },
@@ -129955,7 +130034,7 @@
       "playerId": null,
       "name": "Jaidon Anthony",
       "shirt": 19,
-      "pos": "F",
+      "pos": "M",
       "posInfo": "Left Winger",
       "captain": false
      },
@@ -130054,16 +130133,38 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      13988
+     ],
+     [
+      50842,
+      54893,
+      37776
+     ],
+     [
+      50909,
+      69595,
+      8589,
+      24334
+     ],
+     [
+      135512,
+      109117
+     ],
+     [
+      35670
+     ]
+    ],
     "xi": [
      {
       "id": 24334,
       "playerId": null,
       "name": "Tyrick Mitchell",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -130072,7 +130173,7 @@
       "playerId": null,
       "name": "Yéremy Pino",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -130090,7 +130191,7 @@
       "playerId": null,
       "name": "Jefferson Lerma",
       "shirt": 8,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Centre Central Midfielder",
       "captain": false
      },
@@ -130099,7 +130200,7 @@
       "playerId": null,
       "name": "Óscar Mingueza",
       "shirt": 30,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Central Defender",
       "captain": false
      },
@@ -130108,7 +130209,7 @@
       "playerId": null,
       "name": "Darío Osorio",
       "shirt": 24,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Right Winger",
       "captain": false
      },
@@ -130172,7 +130273,7 @@
       "id": 134819,
       "playerId": null,
       "name": "George King",
-      "shirt": 60,
+      "shirt": 37,
       "pos": "D",
       "posInfo": "Central Defender",
       "captain": false
@@ -130246,9 +130347,22 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "02'00"
   },
   "LIV|COV": {
    "fixtureId": 129109,
@@ -130486,13 +130600,13 @@
      ],
      [
       75413,
-      118036,
       337310,
+      118036,
       10438
      ],
      [
-      20361,
-      66304
+      66304,
+      20361
      ],
      [
       19694
@@ -130702,12 +130816,12 @@
      }
     ]
    },
-   "clock": "00'00"
+   "clock": "03'00"
   },
   "NFO|FUL": {
    "fixtureId": 129111,
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -130716,9 +130830,31 @@
    "homeId": 15,
    "awayId": 34,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      16723
+     ],
+     [
+      304238,
+      123299,
+      139648
+     ],
+     [
+      23811,
+      108816,
+      20335,
+      76426
+     ],
+     [
+      304123,
+      15259
+     ],
+     [
+      51813
+     ]
+    ],
     "xi": [
      {
       "id": 20335,
@@ -130770,7 +130906,7 @@
       "playerId": null,
       "name": "Morgan Gibbs-White",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Centre Central Midfielder",
       "captain": true
      },
@@ -130779,7 +130915,7 @@
       "playerId": null,
       "name": "Neco Williams",
       "shirt": 3,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -130815,7 +130951,7 @@
       "playerId": null,
       "name": "Luca Netz",
       "shirt": 25,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      }
@@ -130905,9 +131041,31 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      4985
+     ],
+     [
+      68651,
+      26151,
+      23793
+     ],
+     [
+      6712,
+      21614,
+      75201,
+      14624
+     ],
+     [
+      3894,
+      4717
+     ],
+     [
+      117763
+     ]
+    ],
     "xi": [
      {
       "id": 75201,
@@ -130959,7 +131117,7 @@
       "playerId": null,
       "name": "Tom Cairney",
       "shirt": 10,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Left/Centre/Right Attacking Midfielder",
       "captain": true
      },
@@ -130968,7 +131126,7 @@
       "playerId": null,
       "name": "Antonee Robinson",
       "shirt": 33,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -130986,7 +131144,7 @@
       "playerId": null,
       "name": "Timothy Castagne",
       "shirt": 21,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -131038,15 +131196,6 @@
       "captain": false
      },
      {
-      "id": 75203,
-      "playerId": null,
-      "name": "Alfie McNally",
-      "shirt": 31,
-      "pos": "G",
-      "posInfo": "Goalkeeper",
-      "captain": false
-     },
-     {
       "id": 4818,
       "playerId": null,
       "name": "Harrison Reed",
@@ -131090,6 +131239,15 @@
       "pos": "M",
       "posInfo": "Centre Attacking Midfielder",
       "captain": false
+     },
+     {
+      "id": 75203,
+      "playerId": null,
+      "name": "Alfie McNally",
+      "shirt": 31,
+      "pos": "G",
+      "posInfo": "Goalkeeper",
+      "captain": false
      }
     ]
    },
@@ -131097,14 +131255,27 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "01'00"
   },
   "SUN|HUL": {
    "fixtureId": 129112,
    "kickoff": "2027-01-02T15:00:00.000Z",
-   "status": "U",
+   "status": "L",
    "final": false,
    "score": {
     "home": 0,
@@ -131113,9 +131284,31 @@
    "homeId": 29,
    "awayId": 41,
    "home": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "3-4-2-1",
+    "formationRaw": "3-4-2-1",
+    "rows": [
+     [
+      75692
+     ],
+     [
+      51199,
+      25892,
+      10361
+     ],
+     [
+      122126,
+      308649,
+      124944,
+      63733
+     ],
+     [
+      138104,
+      115105
+     ],
+     [
+      52989
+     ]
+    ],
     "xi": [
      {
       "id": 124944,
@@ -131140,7 +131333,7 @@
       "playerId": null,
       "name": "Trai Hume",
       "shirt": 32,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Right Full Back",
       "captain": false
      },
@@ -131167,7 +131360,7 @@
       "playerId": null,
       "name": "Luke O'Nien",
       "shirt": 13,
-      "pos": "M",
+      "pos": "D",
       "posInfo": "Centre Central Midfielder",
       "captain": true
      },
@@ -131176,7 +131369,7 @@
       "playerId": null,
       "name": "Reinildo Mandava",
       "shirt": 17,
-      "pos": "D",
+      "pos": "M",
       "posInfo": "Left Full Back",
       "captain": false
      },
@@ -131212,7 +131405,7 @@
       "playerId": null,
       "name": "Enzo Le Fée",
       "shirt": 28,
-      "pos": "M",
+      "pos": "F",
       "posInfo": "Centre Central Midfielder",
       "captain": false
      }
@@ -131302,9 +131495,29 @@
     ]
    },
    "away": {
-    "formation": null,
-    "formationRaw": null,
-    "rows": null,
+    "formation": "5-3-2",
+    "formationRaw": "5-3-2",
+    "rows": [
+     [
+      55642
+     ],
+     [
+      108919,
+      337567,
+      10424,
+      4394,
+      13486
+     ],
+     [
+      8885,
+      21385,
+      75264
+     ],
+     [
+      126447,
+      21455
+     ]
+    ],
     "xi": [
      {
       "id": 10424,
@@ -131494,10 +131707,23 @@
    "timeline": {
     "cards": [],
     "subs": [],
-    "periods": []
+    "periods": [
+     {
+      "type": "PE",
+      "min": null,
+      "label": null,
+      "phase": "1"
+     },
+     {
+      "type": "PS",
+      "min": 0,
+      "label": "00'00",
+      "phase": "1"
+     }
+    ]
    },
-   "clock": "00'00"
+   "clock": "01'00"
   }
  },
- "fetchedAt": "2027-01-02T15:00:51.437Z"
+ "fetchedAt": "2027-01-02T15:03:21.217Z"
 }
